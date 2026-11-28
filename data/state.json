@@ -1,37 +1,38 @@
 {
-  "lastRun": "2026-11-28T19:28:07.528Z",
+  "lastRun": "2026-11-28T23:37:02.892Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "ecrl-trial-2000-free-seats-gombak-kota-bharu-december-2026",
-  "runs": 75,
+  "lastArticle": "bantuan-awal-persekolahan-rm200-2027-parent-teacher-meeting",
+  "runs": 76,
   "published": 0,
   "lastUsage": {
-    "calls": 7,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0299,
-    "promptTokens": 91435,
-    "completionTokens": 14216
+    "usd": 0.0124,
+    "promptTokens": 47497,
+    "completionTokens": 4489
   },
-  "lastFinalizedRunId": "46181022274",
+  "lastFinalizedRunId": "46201807828",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "46181022274:1",
+  "lastFinalizedKey": "46201807828:1",
   "finalizedRuns": {
-    "46181022274": {
+    "46201807828": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "46181022274:1"
+      "finalizationKey": "46201807828:1"
     }
   },
   "publishedRunIds": [],
   "lastCommit": null,
   "lastReviewer": {
-    "status": "NOT_RUN"
+    "status": "UNAVAILABLE",
+    "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "NOT_APPLICABLE",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }

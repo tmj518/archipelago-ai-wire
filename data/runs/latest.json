@@ -1,10 +1,10 @@
 {
-  "at": "2026-11-28T19:26:48.314Z",
-  "runId": "46181022274",
+  "at": "2026-11-28T23:31:14.251Z",
+  "runId": "46201807828",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "32b7a230e718c51c31d90349d7d219daf692d5bd",
+  "executionSha": "4c220f05254fcd40fb865e7f4058adb67e6429d4",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "74 previous run(s), last 2026-11-28T11:20:39.027Z (FAILED)"
+      "detail": "75 previous run(s), last 2026-11-28T19:28:07.528Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,53 +33,66 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "kindle-2026-price-increase-malaysia-e-reader-cost from /data/directive.json"
+      "detail": "bantuan-awal-persekolahan-rm200-2027-parent-teacher-meeting from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "7 sourced figure(s)"
+      "detail": "3 sourced figure(s)"
     },
     {
       "name": "writer",
-      "ok": false,
-      "detail": "refused: the draft violates the content schema and would fail the whole build"
+      "ok": true,
+      "detail": "draft at /data/drafts/bantuan-awal-persekolahan-rm200-2027-parent-teacher-meeting.md"
     },
     {
-      "name": "writer (revision 1)",
+      "name": "reviewer",
       "ok": false,
-      "detail": "refused: the draft violates the content schema and would fail the whole build"
+      "detail": "no parseable verdict"
     },
     {
-      "name": "writer (revision 2)",
-      "ok": false,
-      "detail": "refused: the draft violates the content schema and would fail the whole build"
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/bantuan-awal-persekolahan-rm200-2027-parent-teacher-meeting.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
       "ok": true,
-      "detail": "verdict WRITE-FAILED"
+      "detail": "verdict READY_FOR_PUBLISH"
     }
   ],
   "verdict": "FAILED",
   "reasons": [
-    "the writer's draft violates the content schema on every attempt (3), so the limits are not reaching the model"
+    "review unavailable and published anyway: no usable reviewer result",
+    "the reviewer did not approve",
+    "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": null,
-  "commit": null,
+  "article": "bantuan-awal-persekolahan-rm200-2027-parent-teacher-meeting",
+  "commit": "559c1d70c578d4246772a862e201b4d548a157c2",
   "publicationStatus": "FAILED",
   "reviewer": {
-    "status": "NOT_RUN"
+    "status": "UNAVAILABLE",
+    "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
-    "calls": 7,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0299,
-    "promptTokens": 91435,
-    "completionTokens": 14216
+    "usd": 0.0124,
+    "promptTokens": 47497,
+    "completionTokens": 4489
   },
   "route": "script",
   "categoryActivity": {
@@ -92,19 +105,28 @@
     "tech-ai": 3
   },
   "uncoveredSections": [],
-  "seconds": 73,
-  "orchestratorVerdict": "WRITE-FAILED",
-  "finalizationKey": "46181022274:1",
-  "finalizedAt": "2026-11-28T19:28:07.528Z",
-  "productionUrl": null,
-  "executionConclusion": "failure",
-  "verifyOutcome": "skipped",
+  "attempts": [
+    {
+      "attempt": 1,
+      "score": null,
+      "verdict": null,
+      "issues": []
+    }
+  ],
+  "qa": null,
+  "seconds": 25,
+  "orchestratorVerdict": "READY_FOR_PUBLISH",
+  "finalizationKey": "46201807828:1",
+  "finalizedAt": "2026-11-28T23:37:02.892Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/bantuan-awal-persekolahan-rm200-2027-parent-teacher-meeting/",
+  "executionConclusion": "success",
+  "verifyOutcome": "failure",
   "liveChecks": {
-    "status": "skipped"
+    "status": "failure"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "NOT_APPLICABLE",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   },

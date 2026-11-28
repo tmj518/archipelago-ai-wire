@@ -1,13 +1,13 @@
 {
-  "at": "2026-11-26T11:52:44Z",
-  "sha": "d84a5e2804d6194d7b8ebd04f61491902acbb228",
-  "run": "45813295781",
+  "at": "2026-11-28T23:37:02Z",
+  "sha": "4c220f05254fcd40fb865e7f4058adb67e6429d4",
+  "run": "46201807828",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "budget-2027-supply-bill-passed-rm459-8-billion-csa",
-  "commit": "f283b5cae2f8d82ac04aa8b17b4b85b14a5c2c6c",
+  "article": "bantuan-awal-persekolahan-rm200-2027-parent-teacher-meeting",
+  "commit": "559c1d70c578d4246772a862e201b4d548a157c2",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
