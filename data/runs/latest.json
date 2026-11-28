@@ -1,10 +1,10 @@
 {
-  "at": "2026-11-28T11:14:45.102Z",
-  "runId": "46138841057",
+  "at": "2026-11-28T19:26:48.314Z",
+  "runId": "46181022274",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "106a95c561399b6e77c36faf0da2bf5a320b1d7f",
+  "executionSha": "32b7a230e718c51c31d90349d7d219daf692d5bd",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "73 previous run(s), last 2026-11-28T01:18:57.135Z (FAILED)"
+      "detail": "74 previous run(s), last 2026-11-28T11:20:39.027Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "15 of 25 net-new this week"
+      "detail": "16 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,70 +33,57 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "ecrl-trial-2000-free-seats-gombak-kota-bharu-december-2026 from /data/directive.json"
+      "detail": "kindle-2026-price-increase-malaysia-e-reader-cost from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "7 sourced figure(s)"
     },
     {
       "name": "writer",
-      "ok": true,
-      "detail": "draft at /data/drafts/ecrl-trial-2000-free-seats-gombak-kota-bharu-december-2026.md"
-    },
-    {
-      "name": "reviewer",
       "ok": false,
-      "detail": "no parseable verdict"
+      "detail": "refused: the draft violates the content schema and would fail the whole build"
     },
     {
-      "name": "publish",
-      "ok": true,
-      "detail": "staged at src/content/blog/ecrl-trial-2000-free-seats-gombak-kota-bharu-december-2026.md"
+      "name": "writer (revision 1)",
+      "ok": false,
+      "detail": "refused: the draft violates the content schema and would fail the whole build"
     },
     {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
-    },
-    {
-      "name": "inbound links",
-      "ok": true,
-      "detail": "2 older article(s) now link here"
+      "name": "writer (revision 2)",
+      "ok": false,
+      "detail": "refused: the draft violates the content schema and would fail the whole build"
     },
     {
       "name": "state written",
       "ok": true,
-      "detail": "verdict READY_FOR_PUBLISH"
+      "detail": "verdict WRITE-FAILED"
     }
   ],
   "verdict": "FAILED",
   "reasons": [
-    "review unavailable and published anyway: no usable reviewer result",
-    "the reviewer did not approve",
-    "publication not finalized: independent reviewer approval is missing"
+    "the writer's draft violates the content schema on every attempt (3), so the limits are not reaching the model"
   ],
-  "article": "ecrl-trial-2000-free-seats-gombak-kota-bharu-december-2026",
-  "commit": "2dbd20503a04a028d6ee4a388b812fea6b977832",
+  "article": null,
+  "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
-    "status": "UNAVAILABLE",
-    "detail": "no usable reviewer result"
+    "status": "NOT_RUN"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "usage": {
-    "calls": 2,
+    "calls": 7,
     "failed": 0,
-    "usd": 0.0112,
-    "promptTokens": 40668,
-    "completionTokens": 5460
+    "usd": 0.0299,
+    "promptTokens": 91435,
+    "completionTokens": 14216
   },
   "route": "script",
   "categoryActivity": {
-    "malaysia-impact": 4,
+    "malaysia-impact": 5,
     "success-cases": 2,
     "work-education-family": 3,
     "business-opportunities-risks": 1,
@@ -105,28 +92,19 @@
     "tech-ai": 3
   },
   "uncoveredSections": [],
-  "attempts": [
-    {
-      "attempt": 1,
-      "score": null,
-      "verdict": null,
-      "issues": []
-    }
-  ],
-  "qa": null,
-  "seconds": 29,
-  "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "46138841057:1",
-  "finalizedAt": "2026-11-28T11:20:39.027Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/ecrl-trial-2000-free-seats-gombak-kota-bharu-december-2026/",
-  "executionConclusion": "success",
-  "verifyOutcome": "failure",
+  "seconds": 73,
+  "orchestratorVerdict": "WRITE-FAILED",
+  "finalizationKey": "46181022274:1",
+  "finalizedAt": "2026-11-28T19:28:07.528Z",
+  "productionUrl": null,
+  "executionConclusion": "failure",
+  "verifyOutcome": "skipped",
   "liveChecks": {
-    "status": "failure"
+    "status": "skipped"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "NOT_APPLICABLE",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   },

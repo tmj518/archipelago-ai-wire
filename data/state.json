@@ -1,38 +1,37 @@
 {
-  "lastRun": "2026-11-28T11:20:39.027Z",
+  "lastRun": "2026-11-28T19:28:07.528Z",
   "lastVerdict": "FAILED",
   "lastArticle": "ecrl-trial-2000-free-seats-gombak-kota-bharu-december-2026",
-  "runs": 74,
+  "runs": 75,
   "published": 0,
   "lastUsage": {
-    "calls": 2,
+    "calls": 7,
     "failed": 0,
-    "usd": 0.0112,
-    "promptTokens": 40668,
-    "completionTokens": 5460
+    "usd": 0.0299,
+    "promptTokens": 91435,
+    "completionTokens": 14216
   },
-  "lastFinalizedRunId": "46138841057",
+  "lastFinalizedRunId": "46181022274",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "46138841057:1",
+  "lastFinalizedKey": "46181022274:1",
   "finalizedRuns": {
-    "46138841057": {
+    "46181022274": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "46138841057:1"
+      "finalizationKey": "46181022274:1"
     }
   },
   "publishedRunIds": [],
   "lastCommit": null,
   "lastReviewer": {
-    "status": "UNAVAILABLE",
-    "detail": "no usable reviewer result"
+    "status": "NOT_RUN"
   },
   "lastRegistry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "NOT_APPLICABLE",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
