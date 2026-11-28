@@ -175,6 +175,8 @@ The averages differ by a factor of roughly 2.6 between the two years. That gap i
 
 > Also read: [ASEAN families report: Malaysians marrying later, having fewer children, but family ties remain strong](/blog/asean-families-report-2026-malaysia-households/)
 
+> Also read: [Bantuan Awal Persekolahan rises to RM200 for 2027, with parents asked to collect it in person at school](/blog/bantuan-awal-persekolahan-rm200-2027-parent-teacher-meeting/)
+
 ## For you
 
 - **A parent weighing a pondok place for a child:** the published figures tell you the size of the federal envelope and the number of institutions sharing it, not what your child's school receives. Ask the school administration directly what it was allocated and what it spends it on.
