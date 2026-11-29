@@ -1,0 +1,105 @@
+{
+  "at": "2026-11-29T11:19:46.262Z",
+  "runId": "46256539912",
+  "runAttempt": 1,
+  "workflow": "Content day",
+  "event": "schedule",
+  "executionSha": "da5175aa7f45058126600114f210ab54b28fb5e9",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "77 previous run(s), last 2026-11-29T01:54:26.357Z (FAILED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "18 of 25 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (7 sections)"
+    },
+    {
+      "name": "directive",
+      "ok": true,
+      "detail": "none at /data/directive.json"
+    },
+    {
+      "name": "research",
+      "ok": false,
+      "detail": "no verified subject today (exit 0)"
+    }
+  ],
+  "verdict": "NO-SUBJECT",
+  "reasons": [],
+  "article": null,
+  "commit": null,
+  "publicationStatus": "NOT_STAGED",
+  "reviewer": {
+    "status": "NOT_RUN"
+  },
+  "registry": {
+    "status": "NOT_RUN"
+  },
+  "usage": null,
+  "route": "script",
+  "categoryActivity": {
+    "malaysia-impact": 5,
+    "success-cases": 2,
+    "work-education-family": 5,
+    "business-opportunities-risks": 1,
+    "economy": 1,
+    "world": 1,
+    "tech-ai": 3
+  },
+  "uncoveredSections": [],
+  "researchLog": [
+    "RESEARCH  2026-11-29T11:19:46.297Z",
+    "====================================================================================",
+    "  providers usable: volces, deepseek",
+    "    volces    writer=ARK_API_KEY              reviewer=ARK_REVIEW_API_KEY         ep-20251220173606-gzxdg",
+    "    deepseek  writer=DEEPSEEK_API_KEY         reviewer=DEEPSEEK_API_KEY           deepseek-chat",
+    "    roles: deepseek writes, volces reviews",
+    "    review independent: yes - deepseek writes, volces reviews",
+    "  budget   : $0.40",
+    "  fetches  : up to 4",
+    "  rotation : starting at ecb",
+    "  ok    ecb                         99867B  archived",
+    "  ok    wto                         15127B  archived",
+    "  ok    iseas                      141261B  archived",
+    "  ok    isis-malaysia             1648242B  archived",
+    "  ok    ecb-article                111548B  article archived",
+    "  ok    ecb-article                102387B  article archived",
+    "       rejected: 3776 chars, 12 numbers, nav 2.4/1k",
+    "  ok    ecb-article                106181B  article archived",
+    "  ok    iseas-article              154834B  article archived",
+    "  ok    iseas-article              138480B  article archived",
+    "  ok    iseas-article              142061B  article archived",
+    "  ok    iseas-article              142951B  article archived",
+    "  ok    isis-malaysia-article     1567737B  article archived",
+    "  ok    isis-malaysia-article     1563459B  article archived",
+    "  articles : 8 followed from the listings",
+    "  ledger: 87 published subject(s) to avoid repeating",
+    "  corpus   : 7 article(s) from 3 source(s)",
+    "  proposing a subject from 7 archived article(s)...",
+    "  stream      : the endpoint answered as SSE, 70 delta(s) joined",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 319 characters but no document structure, trying the next one",
+    "  spent   : ~0.0019  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
+    "  feasible: false",
+    "  reason  : The documents provided contain no dated change, no named official document with a policy change, and no figures that can be tied to a Malaysian consequence; the only quotable numbers are historical dates and contact details, none of which support a new article.",
+    "  The documents do not support an article today. That is the answer, and no directive was",
+    "  written. A day without a qualifying subject is a day without an article."
+  ]
+}

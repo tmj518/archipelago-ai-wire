@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-11-29T01:54:26.357Z",
-  "lastVerdict": "FAILED",
+  "lastRun": "2026-11-29T11:20:29.963Z",
+  "lastVerdict": "QUIET",
   "lastArticle": "pac-unused-research-funds-rm225m-rm183m-rd-spending",
   "runs": 77,
   "published": 0,
@@ -11,28 +11,32 @@
     "promptTokens": 76310,
     "completionTokens": 6862
   },
-  "lastFinalizedRunId": "46212724808",
+  "lastFinalizedRunId": "46256539912",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "46212724808:1",
+  "lastFinalizedKey": "46256539912:1",
   "finalizedRuns": {
     "46212724808": {
       "runAttempt": 1,
       "verdict": "FAILED",
       "finalizationKey": "46212724808:1"
+    },
+    "46256539912": {
+      "runAttempt": 1,
+      "verdict": "QUIET",
+      "finalizationKey": "46256539912:1"
     }
   },
   "publishedRunIds": [],
   "lastCommit": null,
   "lastReviewer": {
-    "status": "UNAVAILABLE",
-    "detail": "no usable reviewer result"
+    "status": "NOT_RUN"
   },
   "lastRegistry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "NOT_APPLICABLE",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
