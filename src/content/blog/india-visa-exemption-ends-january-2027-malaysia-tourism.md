@@ -119,6 +119,8 @@ Readers tracking how movement rules change costs for Malaysian households have s
 
 **What would change my mind.** A published fee schedule, a stated processing time, or a statement from the Immigration Department that a grace period applies to visits booked before 31 December 2026 would each change the practical advice in this article. So would a statement that the visa permits a different length of stay from the 30-day social visit it replaces, because a shorter permitted stay changes what a family visit can be planned around. None of those appears in the source, and this article does not supply them.
 
+> Also read: [Over half of Malaysian scam victims are cheated again — and the bill can run to RM19.7 billion](/blog/malaysia-scam-repeat-victimisation-53-percent-rm19-7-billion/)
+
 ## For you
 
 - **A household hosting relatives from India:** a visit that ends by 31 December 2026 sits inside the exemption; a visit from 1 January 2027 needs an application lodged on MyVISA from 1 December 2026, and the fee is non-refundable even if the plan changes.
