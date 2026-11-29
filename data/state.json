@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-11-28T23:37:02.892Z",
+  "lastRun": "2026-11-29T01:54:26.357Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "bantuan-awal-persekolahan-rm200-2027-parent-teacher-meeting",
-  "runs": 76,
+  "lastArticle": "pac-unused-research-funds-rm225m-rm183m-rd-spending",
+  "runs": 77,
   "published": 0,
   "lastUsage": {
-    "calls": 3,
+    "calls": 4,
     "failed": 0,
-    "usd": 0.0124,
-    "promptTokens": 47497,
-    "completionTokens": 4489
+    "usd": 0.0177,
+    "promptTokens": 76310,
+    "completionTokens": 6862
   },
-  "lastFinalizedRunId": "46201807828",
+  "lastFinalizedRunId": "46212724808",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "46201807828:1",
+  "lastFinalizedKey": "46212724808:1",
   "finalizedRuns": {
-    "46201807828": {
+    "46212724808": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "46201807828:1"
+      "finalizationKey": "46212724808:1"
     }
   },
   "publishedRunIds": [],

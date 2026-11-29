@@ -1,13 +1,13 @@
 {
-  "at": "2026-11-26T20:53:11Z",
-  "sha": "fa4b6f1a9ef4ea9b30097cb17562302dde0c175a",
-  "run": "45893368519",
+  "at": "2026-11-29T01:54:26Z",
+  "sha": "f2079cdd5c01550cd8194a8c251a171211ef4076",
+  "run": "46212724808",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "mida-expatriate-system-mes-closure-november-2026",
-  "commit": "ebb469c1be30e9ec560f0006b5dcff87349c21f9",
+  "article": "pac-unused-research-funds-rm225m-rm183m-rd-spending",
+  "commit": "5d57d9009e143ef9bfd7e721946f3ffe69484954",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
