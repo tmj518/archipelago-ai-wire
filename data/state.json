@@ -1,29 +1,24 @@
 {
-  "lastRun": "2026-11-29T11:20:29.963Z",
-  "lastVerdict": "QUIET",
+  "lastRun": "2026-11-29T19:50:02.848Z",
+  "lastVerdict": "FAILED",
   "lastArticle": "pac-unused-research-funds-rm225m-rm183m-rd-spending",
-  "runs": 77,
+  "runs": 78,
   "published": 0,
   "lastUsage": {
-    "calls": 4,
+    "calls": 6,
     "failed": 0,
-    "usd": 0.0177,
-    "promptTokens": 76310,
-    "completionTokens": 6862
+    "usd": 0.0327,
+    "promptTokens": 64478,
+    "completionTokens": 13885
   },
-  "lastFinalizedRunId": "46256539912",
+  "lastFinalizedRunId": "46302757187",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "46256539912:1",
+  "lastFinalizedKey": "46302757187:1",
   "finalizedRuns": {
-    "46212724808": {
+    "46302757187": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "46212724808:1"
-    },
-    "46256539912": {
-      "runAttempt": 1,
-      "verdict": "QUIET",
-      "finalizationKey": "46256539912:1"
+      "finalizationKey": "46302757187:1"
     }
   },
   "publishedRunIds": [],

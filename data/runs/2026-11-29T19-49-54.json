@@ -1,0 +1,96 @@
+{
+  "at": "2026-11-29T19:48:38.002Z",
+  "runId": "46302757187",
+  "runAttempt": 1,
+  "workflow": "Content day",
+  "event": "schedule",
+  "executionSha": "60943737e5c860dd0d3055fd225bef8b50845fe7",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "77 previous run(s), last 2026-11-29T11:20:29.963Z (QUIET)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "18 of 25 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (7 sections)"
+    },
+    {
+      "name": "directive",
+      "ok": true,
+      "detail": "opec-plus-2027-output-quotas-expire-2026-malaysia-oil-price from /data/directive.json"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "6 sourced figure(s)"
+    },
+    {
+      "name": "writer",
+      "ok": false,
+      "detail": "refused: the draft violates the content schema and would fail the whole build"
+    },
+    {
+      "name": "writer (revision 1)",
+      "ok": false,
+      "detail": "refused: the draft violates the content schema and would fail the whole build"
+    },
+    {
+      "name": "writer (revision 2)",
+      "ok": false,
+      "detail": "refused: the draft violates the content schema and would fail the whole build"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict WRITE-FAILED"
+    }
+  ],
+  "verdict": "WRITE-FAILED",
+  "reasons": [
+    "the writer's draft violates the content schema on every attempt (3), so the limits are not reaching the model"
+  ],
+  "article": null,
+  "commit": null,
+  "publicationStatus": "NOT_STAGED",
+  "reviewer": {
+    "status": "NOT_RUN"
+  },
+  "registry": {
+    "status": "NOT_RUN"
+  },
+  "usage": {
+    "calls": 6,
+    "failed": 0,
+    "usd": 0.0327,
+    "promptTokens": 64478,
+    "completionTokens": 13885
+  },
+  "route": "script",
+  "categoryActivity": {
+    "malaysia-impact": 5,
+    "success-cases": 2,
+    "work-education-family": 5,
+    "business-opportunities-risks": 1,
+    "economy": 1,
+    "world": 1,
+    "tech-ai": 3
+  },
+  "uncoveredSections": [],
+  "seconds": 77
+}
