@@ -1,0 +1,27 @@
+{
+  "at": "2026-11-29T23:59:03Z",
+  "sha": "06c3df39714047f14d90bceefb4e8070ce0880e9",
+  "run": "46325449086",
+  "run_attempt": "1",
+  "workflow_status": "success",
+  "verdict": "FAILED",
+  "publication_status": "FAILED",
+  "article": "malaysia-scam-repeat-victimisation-53-percent-rm19-7-billion",
+  "commit": "bf4c527fec13d86ad3507c0b33d517e000657e57",
+  "reviewer": {
+    "status": "UNAVAILABLE",
+    "detail": "no usable reviewer result"
+  },
+  "registry": {
+    "status": "REBUILT"
+  },
+  "live_checks": {
+    "status": "failure"
+  },
+  "recording": {
+    "rejectionReport": "RECORDED",
+    "feishuRelease": "RECORDED",
+    "feishuRunLedger": "RECORDED",
+    "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
+  }
+}

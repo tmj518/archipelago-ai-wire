@@ -1,10 +1,10 @@
 {
-  "at": "2026-11-29T19:48:38.002Z",
-  "runId": "46302757187",
+  "at": "2026-11-29T23:53:06.702Z",
+  "runId": "46325449086",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "60943737e5c860dd0d3055fd225bef8b50845fe7",
+  "executionSha": "06c3df39714047f14d90bceefb4e8070ce0880e9",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "77 previous run(s), last 2026-11-29T11:20:29.963Z (QUIET)"
+      "detail": "78 previous run(s), last 2026-11-29T19:50:02.848Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,53 +33,66 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "opec-plus-2027-output-quotas-expire-2026-malaysia-oil-price from /data/directive.json"
+      "detail": "malaysia-scam-repeat-victimisation-53-percent-rm19-7-billion from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "8 sourced figure(s)"
     },
     {
       "name": "writer",
-      "ok": false,
-      "detail": "refused: the draft violates the content schema and would fail the whole build"
+      "ok": true,
+      "detail": "draft at /data/drafts/malaysia-scam-repeat-victimisation-53-percent-rm19-7-billion.md"
     },
     {
-      "name": "writer (revision 1)",
+      "name": "reviewer",
       "ok": false,
-      "detail": "refused: the draft violates the content schema and would fail the whole build"
+      "detail": "no parseable verdict"
     },
     {
-      "name": "writer (revision 2)",
-      "ok": false,
-      "detail": "refused: the draft violates the content schema and would fail the whole build"
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/malaysia-scam-repeat-victimisation-53-percent-rm19-7-billion.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
       "ok": true,
-      "detail": "verdict WRITE-FAILED"
+      "detail": "verdict READY_FOR_PUBLISH"
     }
   ],
   "verdict": "FAILED",
   "reasons": [
-    "the writer's draft violates the content schema on every attempt (3), so the limits are not reaching the model"
+    "review unavailable and published anyway: no usable reviewer result",
+    "the reviewer did not approve",
+    "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": null,
-  "commit": null,
+  "article": "malaysia-scam-repeat-victimisation-53-percent-rm19-7-billion",
+  "commit": "bf4c527fec13d86ad3507c0b33d517e000657e57",
   "publicationStatus": "FAILED",
   "reviewer": {
-    "status": "NOT_RUN"
+    "status": "UNAVAILABLE",
+    "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
-    "calls": 6,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0327,
-    "promptTokens": 64478,
-    "completionTokens": 13885
+    "usd": 0.0173,
+    "promptTokens": 39348,
+    "completionTokens": 6104
   },
   "route": "script",
   "categoryActivity": {
@@ -92,19 +105,28 @@
     "tech-ai": 3
   },
   "uncoveredSections": [],
-  "seconds": 77,
-  "orchestratorVerdict": "WRITE-FAILED",
-  "finalizationKey": "46302757187:1",
-  "finalizedAt": "2026-11-29T19:50:02.848Z",
-  "productionUrl": null,
-  "executionConclusion": "failure",
-  "verifyOutcome": "skipped",
+  "attempts": [
+    {
+      "attempt": 1,
+      "score": null,
+      "verdict": null,
+      "issues": []
+    }
+  ],
+  "qa": null,
+  "seconds": 30,
+  "orchestratorVerdict": "READY_FOR_PUBLISH",
+  "finalizationKey": "46325449086:1",
+  "finalizedAt": "2026-11-29T23:59:03.869Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/malaysia-scam-repeat-victimisation-53-percent-rm19-7-billion/",
+  "executionConclusion": "success",
+  "verifyOutcome": "failure",
   "liveChecks": {
-    "status": "skipped"
+    "status": "failure"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "NOT_APPLICABLE",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   },

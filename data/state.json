@@ -1,37 +1,38 @@
 {
-  "lastRun": "2026-11-29T19:50:02.848Z",
+  "lastRun": "2026-11-29T23:59:03.869Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "pac-unused-research-funds-rm225m-rm183m-rd-spending",
-  "runs": 78,
+  "lastArticle": "malaysia-scam-repeat-victimisation-53-percent-rm19-7-billion",
+  "runs": 79,
   "published": 0,
   "lastUsage": {
-    "calls": 6,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0327,
-    "promptTokens": 64478,
-    "completionTokens": 13885
+    "usd": 0.0173,
+    "promptTokens": 39348,
+    "completionTokens": 6104
   },
-  "lastFinalizedRunId": "46302757187",
+  "lastFinalizedRunId": "46325449086",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "46302757187:1",
+  "lastFinalizedKey": "46325449086:1",
   "finalizedRuns": {
-    "46302757187": {
+    "46325449086": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "46302757187:1"
+      "finalizationKey": "46325449086:1"
     }
   },
   "publishedRunIds": [],
   "lastCommit": null,
   "lastReviewer": {
-    "status": "NOT_RUN"
+    "status": "UNAVAILABLE",
+    "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "NOT_APPLICABLE",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
