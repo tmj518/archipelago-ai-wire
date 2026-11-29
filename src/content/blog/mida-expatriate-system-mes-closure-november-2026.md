@@ -99,6 +99,8 @@ The third carrier is the hiring pipeline itself. A firm that planned to onboard 
 
 **What would change my mind.** A statement from MIDA that applications already in the system continue to be processed during the blackout, or that deadlines falling inside 26 to 28 November are automatically extended, would change the practical advice in this article. So would a notice that the closure affects only part of the system. None of those statements appears in the document retrieved on 26 November 2026.
 
+> Also read: [RM225 million in research funds sat idle for two decades — what it means for Malaysia's R&D target](/blog/pac-unused-research-funds-rm225m-rm183m-rd-spending/)
+
 ## For you
 
 - **An employer with a foreign hire not yet filed:** the filing window before the blackout has closed as of 26 November. Plan the submission for 29 November or later, and tell the candidate the start date moves.

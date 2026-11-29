@@ -146,6 +146,8 @@ The third carrier is the organ donor pledge. A digital pledge inside a health ap
 
 > Also read: [MIDA's expatriate application system goes dark for three days, from 26 to 28 November 2026](/blog/mida-expatriate-system-mes-closure-november-2026/)
 
+> Also read: [RM225 million in research funds sat idle for two decades — what it means for Malaysia's R&D target](/blog/pac-unused-research-funds-rm225m-rm183m-rd-spending/)
+
 ## For you
 
 - **A patient with a chronic condition:** open MySejahtera before your next appointment and check whether your prescription list matches what you are actually taking. If a clinic is not on the network, carry your last prescription slip; the app cannot show what was never entered.
