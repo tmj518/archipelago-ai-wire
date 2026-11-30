@@ -138,6 +138,8 @@ For the wider regional picture of how conflict reshapes supply chains, see our r
 
 > Also read: [GLP-1 weight-loss drugs can free farmland larger than Italy — and change what Malaysia exports](/blog/glp1-drugs-farmland-food-prices-malaysia-palm-oil/)
 
+> Also read: [Straits Times editor Jaime Ho resigns, last day 31 March 2027; Karamjit Kaur takes day-to-day control](/blog/straits-times-editor-jaime-ho-resigns-march-2027/)
+
 ## For you
 
 - **A Malaysian student following Southeast Asia:** the date to note is April 4, 2027. What to watch is not the result but whether voting actually takes place in the one-third of seats where the last poll was cancelled for security reasons.

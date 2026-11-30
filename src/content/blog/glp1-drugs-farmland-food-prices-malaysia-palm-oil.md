@@ -114,6 +114,8 @@ The fourth carrier is land use inside Malaysia. If 32 million hectares of farmla
 
 **What would change my mind.** A published version of the Henry and Alexander study that names the crops and countries modelled, or that shows palm oil demand rising rather than falling under GLP-1 use, would break the inference. So would Malaysian Palm Oil Board export data showing volumes and prices holding up through a period of falling global calorie intake. Neither is in the material available for this piece, and until one appears the Malaysian consequence is a direction to watch, not a number to budget against.
 
+> Also read: [Straits Times editor Jaime Ho resigns, last day 31 March 2027; Karamjit Kaur takes day-to-day control](/blog/straits-times-editor-jaime-ho-resigns-march-2027/)
+
 ## For you
 
 - **A household buying cooking oil and instant noodles:** a softer global palm oil price is a cost input that moves toward the shelf, so the same mechanism that pressures a farm income is the one that eases a grocery bill. Watch the retail price of cooking oil over the next few quarters rather than the headline about the study.
