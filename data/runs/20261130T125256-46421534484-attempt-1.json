@@ -1,26 +1,26 @@
 {
-  "at": "2026-11-28T01:18:57Z",
-  "sha": "8ae6bdec1974ffaa3ed136890ddc1dd6bb3185c5",
-  "run": "46092181521",
+  "at": "2026-11-30T12:52:56Z",
+  "sha": "8956f988861fa20e68b6b244ae706c8cfe9eb159",
+  "run": "46421534484",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
-  "commit": "7e6799891b3efdc672826f8e5cf407a768c90642",
+  "article": "nepal-worker-recruitment-rm45m-malaysia-arrests",
+  "commit": "84d981f9d65c96a993768b2ade6a22e40940022c",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "failure"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "FAILED",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
