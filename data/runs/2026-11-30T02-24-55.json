@@ -1,10 +1,10 @@
 {
-  "at": "2026-11-29T23:53:06.702Z",
-  "runId": "46325449086",
+  "at": "2026-11-30T02:24:27.165Z",
+  "runId": "46340382929",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "06c3df39714047f14d90bceefb4e8070ce0880e9",
+  "executionSha": "0a12f117ba5aa5c434c3074ce7ec20085dec0a26",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "78 previous run(s), last 2026-11-29T19:50:02.848Z (FAILED)"
+      "detail": "79 previous run(s), last 2026-11-29T23:59:03.869Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "18 of 25 net-new this week"
+      "detail": "2 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "malaysia-scam-repeat-victimisation-53-percent-rm19-7-billion from /data/directive.json"
+      "detail": "straits-times-editor-jaime-ho-resigns-march-2027 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "8 sourced figure(s)"
+      "detail": "5 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/malaysia-scam-repeat-victimisation-53-percent-rm19-7-billion.md"
+      "detail": "draft at /data/drafts/straits-times-editor-jaime-ho-resigns-march-2027.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/malaysia-scam-repeat-victimisation-53-percent-rm19-7-billion.md"
+      "detail": "staged at src/content/blog/straits-times-editor-jaime-ho-resigns-march-2027.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "malaysia-scam-repeat-victimisation-53-percent-rm19-7-billion",
+  "article": "straits-times-editor-jaime-ho-resigns-march-2027",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -87,21 +87,21 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 2,
+    "calls": 6,
     "failed": 0,
-    "usd": 0.0173,
-    "promptTokens": 39348,
-    "completionTokens": 6104
+    "usd": 0.0533,
+    "promptTokens": 158951,
+    "completionTokens": 9420
   },
   "route": "script",
   "categoryActivity": {
-    "malaysia-impact": 5,
-    "success-cases": 2,
-    "work-education-family": 5,
-    "business-opportunities-risks": 1,
-    "economy": 1,
-    "world": 1,
-    "tech-ai": 3
+    "malaysia-impact": 1,
+    "success-cases": 0,
+    "work-education-family": 1,
+    "business-opportunities-risks": 0,
+    "economy": 0,
+    "world": 0,
+    "tech-ai": 0
   },
   "uncoveredSections": [],
   "attempts": [
@@ -113,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 30
+  "seconds": 28
 }

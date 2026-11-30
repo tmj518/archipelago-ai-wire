@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-11-29T23:59:03.869Z",
+  "lastRun": "2026-11-30T02:30:30.656Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "malaysia-scam-repeat-victimisation-53-percent-rm19-7-billion",
-  "runs": 79,
+  "lastArticle": "straits-times-editor-jaime-ho-resigns-march-2027",
+  "runs": 80,
   "published": 0,
   "lastUsage": {
-    "calls": 2,
+    "calls": 6,
     "failed": 0,
-    "usd": 0.0173,
-    "promptTokens": 39348,
-    "completionTokens": 6104
+    "usd": 0.0533,
+    "promptTokens": 158951,
+    "completionTokens": 9420
   },
-  "lastFinalizedRunId": "46325449086",
+  "lastFinalizedRunId": "46340382929",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "46325449086:1",
+  "lastFinalizedKey": "46340382929:1",
   "finalizedRuns": {
-    "46325449086": {
+    "46340382929": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "46325449086:1"
+      "finalizationKey": "46340382929:1"
     }
   },
   "publishedRunIds": [],
