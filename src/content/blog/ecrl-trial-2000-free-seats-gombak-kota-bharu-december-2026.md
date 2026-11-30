@@ -144,6 +144,8 @@ That is an average, not a schedule. The report does not say how the seats are di
 
 **What would change my mind.** A statement from the operator or the Transport Ministry setting out how seats are allocated across the five Yakin Madani sites, whether a seat covers a single journey or a return, and the timetable for the three days would settle the questions this article leaves open. A published fare for the commercial service would change the reader's decision far more than the free offer does. If the trial dates move, or if the allocation is widened beyond the programme sites, the practical advice below changes with it.
 
+> Also read: [Nepal arrests 11 ex-officials over RM45m worker-recruitment funds sent to Malaysia](/blog/nepal-worker-recruitment-rm45m-malaysia-arrests/)
+
 ## For you
 
 - **A household in the Klang Valley with relatives in Kelantan:** the booth is inside a Yakin Madani site, not at a station, and the report places the one it observed in Negeri Sembilan. Check where the five locations are before travelling to any of them, and treat the 2,000 seats as a fixed pool that is being claimed now.
