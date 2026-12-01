@@ -101,6 +101,8 @@ The third carrier is the hiring pipeline itself. A firm that planned to onboard 
 
 > Also read: [RM225 million in research funds sat idle for two decades — what it means for Malaysia's R&D target](/blog/pac-unused-research-funds-rm225m-rm183m-rd-spending/)
 
+> Also read: [Malaysia to finalise minimum pay rates for gig workers next year, says Anwar](/blog/gig-workers-act-minimum-pay-2027-delivery-riders/)
+
 ## For you
 
 - **An employer with a foreign hire not yet filed:** the filing window before the blackout has closed as of 26 November. Plan the submission for 29 November or later, and tell the candidate the start date moves.

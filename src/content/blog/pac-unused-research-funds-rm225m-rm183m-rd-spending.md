@@ -126,6 +126,8 @@ The third carrier is the taxpayer and the MP. The money was approved by Parliame
 
 **What would change my mind.** A published breakdown of the RM225 million by year of allocation and by institution, and a statement from the higher education ministry on whether the funds have been returned since 24 November 2026, would settle whether this is a live recovery or a closed file. If the ministry shows that the money was reallocated to active grants in the same period, the "idle" framing weakens. If the 11 agencies are named and their balances published, the enforcement question becomes checkable rather than rhetorical.
 
+> Also read: [Malaysia to finalise minimum pay rates for gig workers next year, says Anwar](/blog/gig-workers-act-minimum-pay-2027-delivery-riders/)
+
 ## For you
 
 - **A postgraduate student or research assistant:** ask your supervisor and your university's research management office how much of the grant your project sits under has actually been disbursed this year, and whether any portion is held back. A grant that exists on paper and not in the laboratory is the thing the PAC found at national scale.
