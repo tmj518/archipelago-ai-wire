@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-01T05:29:35.241Z",
+  "lastRun": "2026-12-01T08:33:56.020Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "gig-workers-act-minimum-pay-2027-delivery-riders",
-  "runs": 82,
+  "lastArticle": "vmware-hyper-v-migration-cost-savings-malaysia-it",
+  "runs": 83,
   "published": 0,
   "lastUsage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0116,
-    "promptTokens": 41732,
-    "completionTokens": 5336
+    "usd": 0.0113,
+    "promptTokens": 41614,
+    "completionTokens": 5047
   },
-  "lastFinalizedRunId": "46582342734",
+  "lastFinalizedRunId": "46606811813",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "46582342734:1",
+  "lastFinalizedKey": "46606811813:1",
   "finalizedRuns": {
-    "46582342734": {
+    "46606811813": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "46582342734:1"
+      "finalizationKey": "46606811813:1"
     }
   },
   "publishedRunIds": [],

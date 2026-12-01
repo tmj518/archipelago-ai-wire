@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-01T05:23:27.207Z",
-  "runId": "46582342734",
+  "at": "2026-12-01T08:27:50.602Z",
+  "runId": "46606811813",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "c012b7d1005e80bf9e7f8710f951111c36c0055b",
+  "executionSha": "85e67d81df3657ee7a83aa4784fedab3a6036bff",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "81 previous run(s), last 2026-11-30T12:52:56.967Z (FAILED)"
+      "detail": "82 previous run(s), last 2026-12-01T05:29:35.241Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "4 of 25 net-new this week"
+      "detail": "5 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "gig-workers-act-minimum-pay-2027-delivery-riders from /data/directive.json"
+      "detail": "vmware-hyper-v-migration-cost-savings-malaysia-it from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/gig-workers-act-minimum-pay-2027-delivery-riders.md"
+      "detail": "draft at /data/drafts/vmware-hyper-v-migration-cost-savings-malaysia-it.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/gig-workers-act-minimum-pay-2027-delivery-riders.md"
+      "detail": "staged at src/content/blog/vmware-hyper-v-migration-cost-savings-malaysia-it.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "gig-workers-act-minimum-pay-2027-delivery-riders",
+  "article": "vmware-hyper-v-migration-cost-savings-malaysia-it",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -89,15 +89,15 @@
   "usage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0116,
-    "promptTokens": 41732,
-    "completionTokens": 5336
+    "usd": 0.0113,
+    "promptTokens": 41614,
+    "completionTokens": 5047
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 2,
     "success-cases": 0,
-    "work-education-family": 1,
+    "work-education-family": 2,
     "business-opportunities-risks": 0,
     "economy": 0,
     "world": 1,
@@ -113,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 42
+  "seconds": 40
 }

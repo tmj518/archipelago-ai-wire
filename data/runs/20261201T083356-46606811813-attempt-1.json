@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-01T08:33:56Z",
+  "sha": "85e67d81df3657ee7a83aa4784fedab3a6036bff",
+  "run": "46606811813",
+  "run_attempt": "1",
+  "workflow_status": "success",
+  "verdict": "FAILED",
+  "publication_status": "FAILED",
+  "article": "vmware-hyper-v-migration-cost-savings-malaysia-it",
+  "commit": "d1a35051bca2236d29f91585a33841e89892557e",
+  "reviewer": {
+    "status": "UNAVAILABLE",
+    "detail": "no usable reviewer result"
+  },
+  "registry": {
+    "status": "REBUILT"
+  },
+  "live_checks": {
+    "status": "failure"
+  },
+  "recording": {
+    "rejectionReport": "RECORDED",
+    "feishuRelease": "RECORDED",
+    "feishuRunLedger": "RECORDED",
+    "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
+  }
+}
