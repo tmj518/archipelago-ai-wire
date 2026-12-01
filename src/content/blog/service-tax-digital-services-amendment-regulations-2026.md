@@ -133,6 +133,8 @@ The third carrier is the local reseller. Many Malaysian firms buy foreign softwa
 
 > Also read: [Sony revives 1979 Walkman headphones with USB-C — nostalgia meets modern audio in Malaysia](/blog/sony-mdr-3r-usb-c-walkman-headphones-malaysia-retro-audio/)
 
+> Also read: [VMware to Hyper-V migration cuts IT costs by 40 percent: what Malaysian firms can learn](/blog/vmware-hyper-v-migration-cost-savings-malaysia-it/)
+
 ## For you
 
 - **A household paying for streaming or music:** open your latest receipt from the provider and look for a Malaysian tax line. If there is one, the provider is registered and charging; if there is none, ask the provider's support desk whether Malaysian service tax applies to your plan.

@@ -131,6 +131,8 @@ For Malaysian audio retailers, the MDR-3R is a niche product with a clear audien
 
 > Also read: [MCMC takedown of 13,883 deepfakes since 2024: what it means for Malaysian users and platforms](/blog/mcmc-deepfake-takedowns-13883-2026/)
 
+> Also read: [VMware to Hyper-V migration cuts IT costs by 40 percent: what Malaysian firms can learn](/blog/vmware-hyper-v-migration-cost-savings-malaysia-it/)
+
 ## For you
 
 - **A buyer nostalgic for the Walkman era:** the MDR-3R is a direct purchase at $60, and the ringgit cost will be higher once shipping and duties are added.
