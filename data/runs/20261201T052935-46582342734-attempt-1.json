@@ -1,13 +1,13 @@
 {
-  "at": "2026-11-28T11:20:39Z",
-  "sha": "106a95c561399b6e77c36faf0da2bf5a320b1d7f",
-  "run": "46138841057",
+  "at": "2026-12-01T05:29:35Z",
+  "sha": "c012b7d1005e80bf9e7f8710f951111c36c0055b",
+  "run": "46582342734",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "ecrl-trial-2000-free-seats-gombak-kota-bharu-december-2026",
-  "commit": "2dbd20503a04a028d6ee4a388b812fea6b977832",
+  "article": "gig-workers-act-minimum-pay-2027-delivery-riders",
+  "commit": "da7bdfc172aa26ae5caa40c0047ac8ce316725bc",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
