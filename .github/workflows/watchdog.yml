@@ -9,7 +9,7 @@ name: Watchdog
 
 on:
   schedule:
-    # DISABLED 2026-12-02 by operator: - cron: "0 */4 * * *"
+    - cron: "0 */4 * * *"
   workflow_dispatch:
 
 permissions:

@@ -15,7 +15,7 @@ name: Weekly deep checks
 on:
   schedule:
     # Monday 04:20 UTC, an hour ahead of the source probe so the two do not contend for a runner.
-    # DISABLED 2026-12-02 by operator: - cron: "20 4 * * 1"
+    - cron: "20 4 * * 1"
   workflow_dispatch:
 
 permissions:

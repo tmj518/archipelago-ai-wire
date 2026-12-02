@@ -13,7 +13,7 @@ name: Data refresh
 on:
   schedule:
     # 21:30 UTC = 05:30 Asia/Kuala_Lumpur the next morning.
-    # DISABLED 2026-12-02 by operator: - cron: "30 21 * * *"
+    - cron: "30 21 * * *"
   workflow_dispatch:
 
 permissions:
