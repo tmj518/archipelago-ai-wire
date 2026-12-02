@@ -151,6 +151,19 @@ function check(file) {
     results.push({ level, rule, detail, want: g?.want, how: g?.how, example: g?.example, unguided: level === "block" && !g });
   };
 
+  /*
+   * A page a crawler cannot follow is a page with no citation.
+   *
+   * Ten articles published in five days carried not one link to the document they cited - the figures
+   * were named in prose and unclickable. A reader could not check them and a crawler had no reason to
+   * treat the page as reporting rather than filler. Advisory while the writer learns the habit.
+   */
+  {
+    const ext = (body.match(/\]\(https?:\/\//g) || []).length;
+    const int = (body.match(/\]\(\/(blog|topic|category)\//g) || []).length;
+    if (ext < 3 || int < 2) add("warn", "LINK_DENSITY", `${ext} external, ${int} internal link(s); want 3+ and 2+`);
+  }
+
   const fmLine = (key) => new RegExp(`^${key}:\\s*(.+)$`, "m").exec(fm)?.[1]?.trim();
 
   // ---- encoding integrity -------------------------------------------

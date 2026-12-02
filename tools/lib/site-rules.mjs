@@ -13,6 +13,8 @@ export const SITE_RULES = [
   "No first-person results. Never 'I built', 'I made', 'my business', 'we tested'.",
   "No invented quotes, people, products or figures. If a price is uncertain, write 'see official pricing'.",
   "Explain the transmission path rather than the headline: how a decision abroad reaches a cost, a job or a choice in Malaysia.",
+  "Link to the primary document: at least three inline links to the pages you cite, and two links"
+     + " to related articles on this site. A claim nobody can click is a claim nobody can check.",
 ];
 
 export const SITE_RULES_TEXT = SITE_RULES.map((rule, i) => `${i + 1}. ${rule}`).join("\n");
