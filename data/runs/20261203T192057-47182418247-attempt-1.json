@@ -1,13 +1,13 @@
 {
-  "at": "2026-11-29T01:54:26Z",
-  "sha": "f2079cdd5c01550cd8194a8c251a171211ef4076",
-  "run": "46212724808",
+  "at": "2026-12-03T19:20:57Z",
+  "sha": "ad00bfee2da8bd90021488fa7fd182f1d2956021",
+  "run": "47182418247",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "pac-unused-research-funds-rm225m-rm183m-rd-spending",
-  "commit": "5d57d9009e143ef9bfd7e721946f3ffe69484954",
+  "article": "sarawak-lubok-punggor-mechanised-rice-yields-54-hectares",
+  "commit": "716360e1b19d3610fc3bce81dd147e1fd8bbb71d",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"

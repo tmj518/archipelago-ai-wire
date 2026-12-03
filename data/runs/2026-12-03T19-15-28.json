@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-03T01:29:26.790Z",
-  "runId": "47011716017",
+  "at": "2026-12-03T19:15:01.648Z",
+  "runId": "47182418247",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "0a0a7dec5af512da9795749c560ffa562c8edfdf",
+  "executionSha": "ad00bfee2da8bd90021488fa7fd182f1d2956021",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "83 previous run(s), last 2026-12-01T08:33:56.020Z (FAILED)"
+      "detail": "84 previous run(s), last 2026-12-03T01:35:23.684Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "6 of 25 net-new this week"
+      "detail": "7 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "miyoshi-johor-oleochemical-rm132m-jobs from /data/directive.json"
+      "detail": "sarawak-lubok-punggor-mechanised-rice-yields-54-hectares from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "8 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/miyoshi-johor-oleochemical-rm132m-jobs.md"
+      "detail": "draft at /data/drafts/sarawak-lubok-punggor-mechanised-rice-yields-54-hectares.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/miyoshi-johor-oleochemical-rm132m-jobs.md"
+      "detail": "staged at src/content/blog/sarawak-lubok-punggor-mechanised-rice-yields-54-hectares.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "miyoshi-johor-oleochemical-rm132m-jobs",
+  "article": "sarawak-lubok-punggor-mechanised-rice-yields-54-hectares",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -87,18 +87,18 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 3,
+    "calls": 4,
     "failed": 0,
-    "usd": 0.0111,
-    "promptTokens": 40454,
-    "completionTokens": 4941
+    "usd": 0.0159,
+    "promptTokens": 73265,
+    "completionTokens": 6936
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 2,
     "success-cases": 0,
     "work-education-family": 2,
-    "business-opportunities-risks": 0,
+    "business-opportunities-risks": 1,
     "economy": 0,
     "world": 1,
     "tech-ai": 1
@@ -113,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 30
+  "seconds": 27
 }

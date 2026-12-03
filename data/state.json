@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-03T01:35:23.684Z",
+  "lastRun": "2026-12-03T19:20:57.089Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "miyoshi-johor-oleochemical-rm132m-jobs",
-  "runs": 84,
+  "lastArticle": "sarawak-lubok-punggor-mechanised-rice-yields-54-hectares",
+  "runs": 85,
   "published": 0,
   "lastUsage": {
-    "calls": 3,
+    "calls": 4,
     "failed": 0,
-    "usd": 0.0111,
-    "promptTokens": 40454,
-    "completionTokens": 4941
+    "usd": 0.0159,
+    "promptTokens": 73265,
+    "completionTokens": 6936
   },
-  "lastFinalizedRunId": "47011716017",
+  "lastFinalizedRunId": "47182418247",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "47011716017:1",
+  "lastFinalizedKey": "47182418247:1",
   "finalizedRuns": {
-    "47011716017": {
+    "47182418247": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "47011716017:1"
+      "finalizationKey": "47182418247:1"
     }
   },
   "publishedRunIds": [],
