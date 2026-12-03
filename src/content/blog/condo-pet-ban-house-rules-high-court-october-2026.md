@@ -197,6 +197,8 @@ For readers tracking how Malaysian institutions handle rules that overreach, the
 
 > Also read: [Nepal arrests 11 ex-officials over RM45m worker-recruitment funds sent to Malaysia](/blog/nepal-worker-recruitment-rm45m-malaysia-arrests/)
 
+> Also read: [Sarawak's Lubok Punggor rice project: from 2 to 54 hectares, mechanisation cuts planting time from a month to half a day](/blog/sarawak-lubok-punggor-mechanised-rice-yields-54-hectares/)
+
 ## For you
 
 - **A strata owner who keeps a cat or dog:** ask your JMB in writing which by-law it is relying on and what evidence it holds about your specific animal. A house rule number alone does not meet the standard set on 30 October 2026.

@@ -146,6 +146,8 @@ That is an average, not a schedule. The report does not say how the seats are di
 
 > Also read: [Nepal arrests 11 ex-officials over RM45m worker-recruitment funds sent to Malaysia](/blog/nepal-worker-recruitment-rm45m-malaysia-arrests/)
 
+> Also read: [Sarawak's Lubok Punggor rice project: from 2 to 54 hectares, mechanisation cuts planting time from a month to half a day](/blog/sarawak-lubok-punggor-mechanised-rice-yields-54-hectares/)
+
 ## For you
 
 - **A household in the Klang Valley with relatives in Kelantan:** the booth is inside a Yakin Madani site, not at a station, and the report places the one it observed in Negeri Sembilan. Check where the five locations are before travelling to any of them, and treat the 2,000 seats as a fixed pool that is being claimed now.
