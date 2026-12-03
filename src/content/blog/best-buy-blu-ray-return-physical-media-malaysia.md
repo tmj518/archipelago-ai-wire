@@ -123,6 +123,8 @@ The third carrier is the secondhand market. Discs hold resale value in a way tha
 
 > Also read: [Britain told households to stock three days of food; Malaysia's tinned-food and UHT exporters just got a demand signal](/blog/uk-be-ready-stockpile-campaign-malaysia-food-exporters/)
 
+> Also read: [Japan's Miyoshi opens first overseas plant in Johor with RM132 million investment](/blog/miyoshi-johor-oleochemical-rm132m-jobs/)
+
 ## For you
 
 - **A Malaysian household with a 4K television:** the disc you buy is imported, so watch local specialist shop listings and online importers for new 4K titles rather than assuming a wide release reaches Malaysia on the same week as the US.

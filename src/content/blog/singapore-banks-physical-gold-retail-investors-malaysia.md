@@ -130,6 +130,8 @@ A buyer entering after January 2026 is buying at or below a record the source pu
 
 **What would change my mind.** A published price list from DBS, OCBC or UOB showing the buy and sell spread on the new products would replace the inference with a number. A statement from any of the banks on eligibility for non-resident customers would settle whether a Malaysian without a Singapore account can use the route at all. And a later gold price below the January 2026 high would show that the record was a peak rather than a floor.
 
+> Also read: [Japan's Miyoshi opens first overseas plant in Johor with RM132 million investment](/blog/miyoshi-johor-oleochemical-rm132m-jobs/)
+
 ## For you
 
 - **A household that buys gold jewellery or small bars from a local dealer:** the Singapore app products do not change your dealer's spread or making charge. Ask your dealer for the buy-back price on the same day you buy, and compare it with the price you paid.
