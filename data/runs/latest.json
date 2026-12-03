@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-01T08:27:50.602Z",
-  "runId": "46606811813",
+  "at": "2026-12-03T01:29:26.790Z",
+  "runId": "47011716017",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "85e67d81df3657ee7a83aa4784fedab3a6036bff",
+  "executionSha": "0a0a7dec5af512da9795749c560ffa562c8edfdf",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "82 previous run(s), last 2026-12-01T05:29:35.241Z (FAILED)"
+      "detail": "83 previous run(s), last 2026-12-01T08:33:56.020Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "5 of 25 net-new this week"
+      "detail": "6 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "vmware-hyper-v-migration-cost-savings-malaysia-it from /data/directive.json"
+      "detail": "miyoshi-johor-oleochemical-rm132m-jobs from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/vmware-hyper-v-migration-cost-savings-malaysia-it.md"
+      "detail": "draft at /data/drafts/miyoshi-johor-oleochemical-rm132m-jobs.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/vmware-hyper-v-migration-cost-savings-malaysia-it.md"
+      "detail": "staged at src/content/blog/miyoshi-johor-oleochemical-rm132m-jobs.md"
     },
     {
       "name": "registry",
@@ -77,8 +77,8 @@
     "the reviewer did not approve",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "vmware-hyper-v-migration-cost-savings-malaysia-it",
-  "commit": "d1a35051bca2236d29f91585a33841e89892557e",
+  "article": "miyoshi-johor-oleochemical-rm132m-jobs",
+  "commit": "9456a006ca34a013516fc5c2ff6941b4591218a4",
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
@@ -90,9 +90,9 @@
   "usage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0113,
-    "promptTokens": 41614,
-    "completionTokens": 5047
+    "usd": 0.0111,
+    "promptTokens": 40454,
+    "completionTokens": 4941
   },
   "route": "script",
   "categoryActivity": {
@@ -102,7 +102,7 @@
     "business-opportunities-risks": 0,
     "economy": 0,
     "world": 1,
-    "tech-ai": 0
+    "tech-ai": 1
   },
   "uncoveredSections": [],
   "attempts": [
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 40,
+  "seconds": 30,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "46606811813:1",
-  "finalizedAt": "2026-12-01T08:33:56.020Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/vmware-hyper-v-migration-cost-savings-malaysia-it/",
+  "finalizationKey": "47011716017:1",
+  "finalizedAt": "2026-12-03T01:35:23.684Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/miyoshi-johor-oleochemical-rm132m-jobs/",
   "executionConclusion": "success",
   "verifyOutcome": "failure",
   "liveChecks": {

@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-01T08:33:56.020Z",
+  "lastRun": "2026-12-03T01:35:23.684Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "vmware-hyper-v-migration-cost-savings-malaysia-it",
-  "runs": 83,
+  "lastArticle": "miyoshi-johor-oleochemical-rm132m-jobs",
+  "runs": 84,
   "published": 0,
   "lastUsage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0113,
-    "promptTokens": 41614,
-    "completionTokens": 5047
+    "usd": 0.0111,
+    "promptTokens": 40454,
+    "completionTokens": 4941
   },
-  "lastFinalizedRunId": "46606811813",
+  "lastFinalizedRunId": "47011716017",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "46606811813:1",
+  "lastFinalizedKey": "47011716017:1",
   "finalizedRuns": {
-    "46606811813": {
+    "47011716017": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "46606811813:1"
+      "finalizationKey": "47011716017:1"
     }
   },
   "publishedRunIds": [],

@@ -1,13 +1,13 @@
 {
-  "at": "2026-11-28T23:37:02Z",
-  "sha": "4c220f05254fcd40fb865e7f4058adb67e6429d4",
-  "run": "46201807828",
+  "at": "2026-12-03T01:35:23Z",
+  "sha": "0a0a7dec5af512da9795749c560ffa562c8edfdf",
+  "run": "47011716017",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "bantuan-awal-persekolahan-rm200-2027-parent-teacher-meeting",
-  "commit": "559c1d70c578d4246772a862e201b4d548a157c2",
+  "article": "miyoshi-johor-oleochemical-rm132m-jobs",
+  "commit": "9456a006ca34a013516fc5c2ff6941b4591218a4",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
