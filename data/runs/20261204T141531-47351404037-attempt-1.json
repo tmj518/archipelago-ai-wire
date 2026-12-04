@@ -1,25 +1,26 @@
 {
-  "at": "2026-11-29T19:50:02Z",
-  "sha": "60943737e5c860dd0d3055fd225bef8b50845fe7",
-  "run": "46302757187",
+  "at": "2026-12-04T14:15:31Z",
+  "sha": "b5ed2b6902043b0633f85724b3954f6e8e62801a",
+  "run": "47351404037",
   "run_attempt": "1",
-  "workflow_status": "failure",
+  "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
   "article": null,
-  "commit": null,
+  "commit": "2db3fc6f2d3bcbd8f94315756757580ee9c6b76f",
   "reviewer": {
-    "status": "NOT_RUN"
+    "status": "UNAVAILABLE",
+    "detail": "no usable reviewer result"
   },
   "registry": {
     "status": "NOT_RUN"
   },
   "live_checks": {
-    "status": "skipped"
+    "status": "failure"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "NOT_APPLICABLE",
+    "feishuRelease": "FAILED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }

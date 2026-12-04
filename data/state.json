@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-04T03:57:29.083Z",
+  "lastRun": "2026-12-04T14:15:31.954Z",
   "lastVerdict": "FAILED",
   "lastArticle": "nvidia-chip-smuggling-johor-remote-access-loophole-2026",
-  "runs": 86,
+  "runs": 87,
   "published": 0,
   "lastUsage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.016,
-    "promptTokens": 39489,
-    "completionTokens": 4879
+    "usd": 0.0118,
+    "promptTokens": 42405,
+    "completionTokens": 5531
   },
-  "lastFinalizedRunId": "47261987819",
+  "lastFinalizedRunId": "47351404037",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "47261987819:1",
+  "lastFinalizedKey": "47351404037:1",
   "finalizedRuns": {
-    "47261987819": {
+    "47351404037": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "47261987819:1"
+      "finalizationKey": "47351404037:1"
     }
   },
   "publishedRunIds": [],
@@ -28,11 +28,11 @@
     "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "FAILED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
