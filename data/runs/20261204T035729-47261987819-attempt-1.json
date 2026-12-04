@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-04T03:57:29Z",
+  "sha": "4b873492471f243bc760206f82fefb7beaced1c7",
+  "run": "47261987819",
+  "run_attempt": "1",
+  "workflow_status": "success",
+  "verdict": "FAILED",
+  "publication_status": "FAILED",
+  "article": "nvidia-chip-smuggling-johor-remote-access-loophole-2026",
+  "commit": "1136e714730f891d961764b29d4ffeedddd2e74f",
+  "reviewer": {
+    "status": "UNAVAILABLE",
+    "detail": "no usable reviewer result"
+  },
+  "registry": {
+    "status": "REBUILT"
+  },
+  "live_checks": {
+    "status": "failure"
+  },
+  "recording": {
+    "rejectionReport": "RECORDED",
+    "feishuRelease": "RECORDED",
+    "feishuRunLedger": "RECORDED",
+    "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
+  }
+}

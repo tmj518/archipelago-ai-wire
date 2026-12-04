@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-03T19:15:01.648Z",
-  "runId": "47182418247",
+  "at": "2026-12-04T03:51:32.227Z",
+  "runId": "47261987819",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "ad00bfee2da8bd90021488fa7fd182f1d2956021",
+  "executionSha": "4b873492471f243bc760206f82fefb7beaced1c7",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "84 previous run(s), last 2026-12-03T01:35:23.684Z (FAILED)"
+      "detail": "85 previous run(s), last 2026-12-03T19:20:57.089Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "7 of 25 net-new this week"
+      "detail": "8 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "sarawak-lubok-punggor-mechanised-rice-yields-54-hectares from /data/directive.json"
+      "detail": "nvidia-chip-smuggling-johor-remote-access-loophole-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "8 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/sarawak-lubok-punggor-mechanised-rice-yields-54-hectares.md"
+      "detail": "draft at /data/drafts/nvidia-chip-smuggling-johor-remote-access-loophole-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/sarawak-lubok-punggor-mechanised-rice-yields-54-hectares.md"
+      "detail": "staged at src/content/blog/nvidia-chip-smuggling-johor-remote-access-loophole-2026.md"
     },
     {
       "name": "registry",
@@ -77,8 +77,8 @@
     "the reviewer did not approve",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "sarawak-lubok-punggor-mechanised-rice-yields-54-hectares",
-  "commit": "716360e1b19d3610fc3bce81dd147e1fd8bbb71d",
+  "article": "nvidia-chip-smuggling-johor-remote-access-loophole-2026",
+  "commit": "1136e714730f891d961764b29d4ffeedddd2e74f",
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
@@ -88,15 +88,15 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 4,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0159,
-    "promptTokens": 73265,
-    "completionTokens": 6936
+    "usd": 0.016,
+    "promptTokens": 39489,
+    "completionTokens": 4879
   },
   "route": "script",
   "categoryActivity": {
-    "malaysia-impact": 2,
+    "malaysia-impact": 3,
     "success-cases": 0,
     "work-education-family": 2,
     "business-opportunities-risks": 1,
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 27,
+  "seconds": 24,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "47182418247:1",
-  "finalizedAt": "2026-12-03T19:20:57.089Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/sarawak-lubok-punggor-mechanised-rice-yields-54-hectares/",
+  "finalizationKey": "47261987819:1",
+  "finalizedAt": "2026-12-04T03:57:29.083Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/nvidia-chip-smuggling-johor-remote-access-loophole-2026/",
   "executionConclusion": "success",
   "verifyOutcome": "failure",
   "liveChecks": {

@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-03T19:20:57.089Z",
+  "lastRun": "2026-12-04T03:57:29.083Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "sarawak-lubok-punggor-mechanised-rice-yields-54-hectares",
-  "runs": 85,
+  "lastArticle": "nvidia-chip-smuggling-johor-remote-access-loophole-2026",
+  "runs": 86,
   "published": 0,
   "lastUsage": {
-    "calls": 4,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0159,
-    "promptTokens": 73265,
-    "completionTokens": 6936
+    "usd": 0.016,
+    "promptTokens": 39489,
+    "completionTokens": 4879
   },
-  "lastFinalizedRunId": "47182418247",
+  "lastFinalizedRunId": "47261987819",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "47182418247:1",
+  "lastFinalizedKey": "47261987819:1",
   "finalizedRuns": {
-    "47182418247": {
+    "47261987819": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "47182418247:1"
+      "finalizationKey": "47261987819:1"
     }
   },
   "publishedRunIds": [],
