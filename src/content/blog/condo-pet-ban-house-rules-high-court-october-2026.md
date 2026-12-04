@@ -199,6 +199,8 @@ For readers tracking how Malaysian institutions handle rules that overreach, the
 
 > Also read: [Sarawak's Lubok Punggor rice project: from 2 to 54 hectares, mechanisation cuts planting time from a month to half a day](/blog/sarawak-lubok-punggor-mechanised-rice-yields-54-hectares/)
 
+> Also read: [ECRL passenger tickets go on sale 5 December, trains start running Gombak–Kota Bharu on 12 December](/blog/ecrl-passenger-tickets-gombak-kota-bharu-12-december-2026/)
+
 ## For you
 
 - **A strata owner who keeps a cat or dog:** ask your JMB in writing which by-law it is relying on and what evidence it holds about your specific animal. A house rule number alone does not meet the standard set on 30 October 2026.
