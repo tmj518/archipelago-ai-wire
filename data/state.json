@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-05T15:04:56.761Z",
+  "lastRun": "2026-12-05T23:49:16.341Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "california-right-to-human-customer-service-2027-malaysia-call-centres",
-  "runs": 91,
+  "lastArticle": "penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre",
+  "runs": 92,
   "published": 0,
   "lastUsage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0167,
-    "promptTokens": 41547,
-    "completionTokens": 4980
+    "usd": 0.0114,
+    "promptTokens": 42990,
+    "completionTokens": 4917
   },
-  "lastFinalizedRunId": "47533843129",
+  "lastFinalizedRunId": "47583773045",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "47533843129:1",
+  "lastFinalizedKey": "47583773045:1",
   "finalizedRuns": {
-    "47533843129": {
+    "47583773045": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "47533843129:1"
+      "finalizationKey": "47583773045:1"
     }
   },
   "publishedRunIds": [],
@@ -28,11 +28,11 @@
     "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "FAILED",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }

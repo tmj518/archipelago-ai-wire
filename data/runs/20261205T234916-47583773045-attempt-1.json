@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-01T08:33:56Z",
-  "sha": "85e67d81df3657ee7a83aa4784fedab3a6036bff",
-  "run": "46606811813",
+  "at": "2026-12-05T23:49:16Z",
+  "sha": "1c5e3f3001e4b3c7eb78cf192999209f53d4ccda",
+  "run": "47583773045",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "vmware-hyper-v-migration-cost-savings-malaysia-it",
-  "commit": "d1a35051bca2236d29f91585a33841e89892557e",
+  "article": "penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre",
+  "commit": "7c7b78be81b68488a38305a6c77700354904bdcf",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"

@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-05T15:03:52.040Z",
-  "runId": "47533843129",
+  "at": "2026-12-05T23:43:26.463Z",
+  "runId": "47583773045",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "110d90403ee68d0cae5016132832eb7163a77a58",
+  "executionSha": "1c5e3f3001e4b3c7eb78cf192999209f53d4ccda",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "90 previous run(s), last 2026-12-05T05:47:07.836Z (FAILED)"
+      "detail": "91 previous run(s), last 2026-12-05T15:04:56.761Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "instarem-amaze-card-suspension-malaysia-cross-border-payments from /data/directive.json"
+      "detail": "penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "5 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/instarem-amaze-card-suspension-malaysia-cross-border-payments.md"
+      "detail": "draft at /data/drafts/penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,17 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/instarem-amaze-card-suspension-malaysia-cross-border-payments.md"
+      "detail": "staged at src/content/blog/penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre.md"
     },
     {
-      "name": "publish",
-      "ok": false,
-      "detail": "rolled back after the gate: primary-source cited                   declares primary-sour"
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
@@ -70,25 +75,24 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: primary-source cited                   declares primary-sour",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": null,
-  "commit": "9b05213cbe47b15e00a6ec699a1084483059c389",
+  "article": "penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre",
+  "commit": "7c7b78be81b68488a38305a6c77700354904bdcf",
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0167,
-    "promptTokens": 41547,
-    "completionTokens": 4980
+    "usd": 0.0114,
+    "promptTokens": 42990,
+    "completionTokens": 4917
   },
   "route": "script",
   "categoryActivity": {
@@ -110,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 22,
+  "seconds": 23,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "47533843129:1",
-  "finalizedAt": "2026-12-05T15:04:56.761Z",
-  "productionUrl": null,
+  "finalizationKey": "47583773045:1",
+  "finalizedAt": "2026-12-05T23:49:16.341Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre/",
   "executionConclusion": "success",
   "verifyOutcome": "failure",
   "liveChecks": {
@@ -122,9 +126,9 @@
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "FAILED",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   },
-  "recordingFailure": true
+  "recordingFailure": false
 }
