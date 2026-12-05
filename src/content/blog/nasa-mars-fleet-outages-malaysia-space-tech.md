@@ -138,6 +138,8 @@ The fourth carrier is data reliability for Malaysian users of satellite services
 
 **What would change my mind.** A NASA statement giving a repair timeline for the two suspended missions, or a revised delivery date for the telecom orbiter, would change the size of the gap. Evidence that the backup radio's reduced output is recoverable would soften the first fault. And a named Malaysian contract in a deep-space or relay programme would turn the supply-chain paragraph from an inference into a fact; without one, it stays an inference.
 
+> Also read: [California's 2027 'right to a human' law: what it means for Malaysia's call-centre and AI-chatbot industry](/blog/california-right-to-human-customer-service-2027-malaysia-call-centres/)
+
 ## For you
 
 - **A student choosing an engineering degree:** radio frequency, control systems and scheduling software are the skills that keep a spacecraft talking. They are also skills that pay in terrestrial telecommunications, so the degree does not depend on the space market alone.
