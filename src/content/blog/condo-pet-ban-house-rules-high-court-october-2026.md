@@ -201,6 +201,8 @@ For readers tracking how Malaysian institutions handle rules that overreach, the
 
 > Also read: [ECRL passenger tickets go on sale 5 December, trains start running Gombak–Kota Bharu on 12 December](/blog/ecrl-passenger-tickets-gombak-kota-bharu-12-december-2026/)
 
+> Also read: [Penang Hill plans heritage café, eco-cabins and a biodiversity centre](/blog/penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre/)
+
 ## For you
 
 - **A strata owner who keeps a cat or dog:** ask your JMB in writing which by-law it is relying on and what evidence it holds about your specific animal. A house rule number alone does not meet the standard set on 30 October 2026.

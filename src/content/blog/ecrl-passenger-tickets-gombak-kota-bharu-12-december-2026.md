@@ -136,6 +136,8 @@ Readers who want the wider picture of what the line changes for the east coast c
 
 **What would change my mind.** A published fare table, a timetable, or a seat count for the Gombak–Kota Bharu route would change the practical advice in this article, because a reader can then compare the rail trip against a road journey or a flight on price and time. A statement from MRL that sales had been postponed, or that the 12 December start had moved, would change the dates. Evidence that the booking site cannot handle first-day demand would change the advice on when to log on. None of those has been published in the material reviewed here.
 
+> Also read: [Penang Hill plans heritage café, eco-cabins and a biodiversity centre](/blog/penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre/)
+
 ## For you
 
 - **A family in the Klang Valley with relatives in Kelantan:** ticket sales open at 12.01pm on 5 December at www.ecrl.com.my, and trains run from 12 December. Check the fare and timetable on the booking page, because the announcement does not publish them.
