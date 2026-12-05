@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-05T00:29:10.441Z",
-  "runId": "47454481021",
+  "at": "2026-12-05T05:41:00.019Z",
+  "runId": "47484931453",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "920f1b7520150d73b588d25f664a272372014b2d",
+  "executionSha": "1e28b0a727f9b0bf9a181266c2b8b64e0d9407b5",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "88 previous run(s), last 2026-12-04T22:24:08.362Z (FAILED)"
+      "detail": "89 previous run(s), last 2026-12-05T00:29:38.370Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "california-right-human-customer-service-2027-malaysia-call-centres from /data/directive.json"
+      "detail": "california-right-to-human-customer-service-2027-malaysia-call-centres from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -42,18 +42,23 @@
     },
     {
       "name": "writer",
-      "ok": true,
-      "detail": "draft at /data/drafts/california-right-human-customer-service-2027-malaysia-call-centres.md"
+      "ok": false,
+      "detail": "refused: the draft violates the content schema and would fail the whole build"
     },
     {
-      "name": "reviewer",
+      "name": "writer (revision 1)",
+      "ok": true,
+      "detail": "draft at /data/drafts/california-right-to-human-customer-service-2027-malaysia-call-centres.md"
+    },
+    {
+      "name": "reviewer (revision 1)",
       "ok": false,
       "detail": "no parseable verdict"
     },
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/california-right-human-customer-service-2027-malaysia-call-centres.md"
+      "detail": "staged at src/content/blog/california-right-to-human-customer-service-2027-malaysia-call-centres.md"
     },
     {
       "name": "registry",
@@ -76,7 +81,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "california-right-human-customer-service-2027-malaysia-call-centres",
+  "article": "california-right-to-human-customer-service-2027-malaysia-call-centres",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -89,9 +94,9 @@
   "usage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0112,
-    "promptTokens": 41721,
-    "completionTokens": 4959
+    "usd": 0.0183,
+    "promptTokens": 52658,
+    "completionTokens": 9221
   },
   "route": "script",
   "categoryActivity": {
@@ -106,12 +111,12 @@
   "uncoveredSections": [],
   "attempts": [
     {
-      "attempt": 1,
+      "attempt": 2,
       "score": null,
       "verdict": null,
       "issues": []
     }
   ],
   "qa": null,
-  "seconds": 20
+  "seconds": 46
 }

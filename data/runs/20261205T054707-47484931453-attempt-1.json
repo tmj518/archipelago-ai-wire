@@ -1,13 +1,13 @@
 {
-  "at": "2026-11-30T12:52:56Z",
-  "sha": "8956f988861fa20e68b6b244ae706c8cfe9eb159",
-  "run": "46421534484",
+  "at": "2026-12-05T05:47:07Z",
+  "sha": "1e28b0a727f9b0bf9a181266c2b8b64e0d9407b5",
+  "run": "47484931453",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "nepal-worker-recruitment-rm45m-malaysia-arrests",
-  "commit": "84d981f9d65c96a993768b2ade6a22e40940022c",
+  "article": "california-right-to-human-customer-service-2027-malaysia-call-centres",
+  "commit": "45f5a12545a90ad105c26327dd30f5e60629305c",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
