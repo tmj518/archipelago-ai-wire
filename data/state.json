@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-04T22:24:08.362Z",
+  "lastRun": "2026-12-05T00:29:38.370Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "ecrl-passenger-tickets-gombak-kota-bharu-12-december-2026",
-  "runs": 88,
+  "lastArticle": "california-right-human-customer-service-2027-malaysia-call-centres",
+  "runs": 89,
   "published": 0,
   "lastUsage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0179,
-    "promptTokens": 41845,
-    "completionTokens": 5983
+    "usd": 0.0112,
+    "promptTokens": 41721,
+    "completionTokens": 4959
   },
-  "lastFinalizedRunId": "47436579007",
+  "lastFinalizedRunId": "47454481021",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "47436579007:1",
+  "lastFinalizedKey": "47454481021:1",
   "finalizedRuns": {
-    "47436579007": {
+    "47454481021": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "47436579007:1"
+      "finalizationKey": "47454481021:1"
     }
   },
   "publishedRunIds": [],
@@ -32,7 +32,7 @@
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "NOT_APPLICABLE",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }

@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-04T22:18:19.429Z",
-  "runId": "47436579007",
+  "at": "2026-12-05T00:29:10.441Z",
+  "runId": "47454481021",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "42e752d382c9a749d91acdcdb3808cc4d48f9dc2",
+  "executionSha": "920f1b7520150d73b588d25f664a272372014b2d",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "87 previous run(s), last 2026-12-04T14:15:31.954Z (FAILED)"
+      "detail": "88 previous run(s), last 2026-12-04T22:24:08.362Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "9 of 25 net-new this week"
+      "detail": "10 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "ecrl-passenger-tickets-gombak-kota-bharu-12-december-2026 from /data/directive.json"
+      "detail": "california-right-human-customer-service-2027-malaysia-call-centres from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "7 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/ecrl-passenger-tickets-gombak-kota-bharu-12-december-2026.md"
+      "detail": "draft at /data/drafts/california-right-human-customer-service-2027-malaysia-call-centres.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/ecrl-passenger-tickets-gombak-kota-bharu-12-december-2026.md"
+      "detail": "staged at src/content/blog/california-right-human-customer-service-2027-malaysia-call-centres.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "ecrl-passenger-tickets-gombak-kota-bharu-12-december-2026",
+  "article": "california-right-human-customer-service-2027-malaysia-call-centres",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -89,13 +89,13 @@
   "usage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0179,
-    "promptTokens": 41845,
-    "completionTokens": 5983
+    "usd": 0.0112,
+    "promptTokens": 41721,
+    "completionTokens": 4959
   },
   "route": "script",
   "categoryActivity": {
-    "malaysia-impact": 3,
+    "malaysia-impact": 4,
     "success-cases": 0,
     "work-education-family": 2,
     "business-opportunities-risks": 1,
@@ -113,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 24
+  "seconds": 20
 }

@@ -1,13 +1,13 @@
 {
-  "at": "2026-11-30T02:30:30Z",
-  "sha": "0a12f117ba5aa5c434c3074ce7ec20085dec0a26",
-  "run": "46340382929",
+  "at": "2026-12-05T00:29:38Z",
+  "sha": "920f1b7520150d73b588d25f664a272372014b2d",
+  "run": "47454481021",
   "run_attempt": "1",
-  "workflow_status": "success",
+  "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "straits-times-editor-jaime-ho-resigns-march-2027",
-  "commit": "10f018042e9d8aba921438e76baf9ae2dff80bd3",
+  "article": "california-right-human-customer-service-2027-malaysia-call-centres",
+  "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
@@ -16,11 +16,11 @@
     "status": "REBUILT"
   },
   "live_checks": {
-    "status": "failure"
+    "status": "skipped"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "NOT_APPLICABLE",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
