@@ -1,26 +1,26 @@
 {
-  "at": "2026-12-01T05:29:35Z",
-  "sha": "c012b7d1005e80bf9e7f8710f951111c36c0055b",
-  "run": "46582342734",
+  "at": "2026-12-05T15:04:56Z",
+  "sha": "110d90403ee68d0cae5016132832eb7163a77a58",
+  "run": "47533843129",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "gig-workers-act-minimum-pay-2027-delivery-riders",
-  "commit": "da7bdfc172aa26ae5caa40c0047ac8ce316725bc",
+  "article": null,
+  "commit": "9b05213cbe47b15e00a6ec699a1084483059c389",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "live_checks": {
     "status": "failure"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "FAILED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }

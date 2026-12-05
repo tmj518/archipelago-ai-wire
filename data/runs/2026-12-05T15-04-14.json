@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-05T05:41:00.019Z",
-  "runId": "47484931453",
+  "at": "2026-12-05T15:03:52.040Z",
+  "runId": "47533843129",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "1e28b0a727f9b0bf9a181266c2b8b64e0d9407b5",
+  "executionSha": "110d90403ee68d0cae5016132832eb7163a77a58",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "89 previous run(s), last 2026-12-05T00:29:38.370Z (FAILED)"
+      "detail": "90 previous run(s), last 2026-12-05T05:47:07.836Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "10 of 25 net-new this week"
+      "detail": "11 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "california-right-to-human-customer-service-2027-malaysia-call-centres from /data/directive.json"
+      "detail": "instarem-amaze-card-suspension-malaysia-cross-border-payments from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -42,33 +42,23 @@
     },
     {
       "name": "writer",
-      "ok": false,
-      "detail": "refused: the draft violates the content schema and would fail the whole build"
-    },
-    {
-      "name": "writer (revision 1)",
       "ok": true,
-      "detail": "draft at /data/drafts/california-right-to-human-customer-service-2027-malaysia-call-centres.md"
+      "detail": "draft at /data/drafts/instarem-amaze-card-suspension-malaysia-cross-border-payments.md"
     },
     {
-      "name": "reviewer (revision 1)",
+      "name": "reviewer",
       "ok": false,
       "detail": "no parseable verdict"
     },
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/california-right-to-human-customer-service-2027-malaysia-call-centres.md"
+      "detail": "staged at src/content/blog/instarem-amaze-card-suspension-malaysia-cross-border-payments.md"
     },
     {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
-    },
-    {
-      "name": "inbound links",
-      "ok": true,
-      "detail": "2 older article(s) now link here"
+      "name": "publish",
+      "ok": false,
+      "detail": "rolled back after the gate: primary-source cited                   declares primary-sour"
     },
     {
       "name": "state written",
@@ -79,24 +69,25 @@
   "verdict": "READY_FOR_PUBLISH",
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
-    "the reviewer did not approve"
+    "the reviewer did not approve",
+    "the staged article failed qa-check as a published file: primary-source cited                   declares primary-sour"
   ],
-  "article": "california-right-to-human-customer-service-2027-malaysia-call-centres",
+  "article": null,
   "commit": null,
-  "publicationStatus": "DRAFT_STAGED",
+  "publicationStatus": "NOT_STAGED",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "usage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0183,
-    "promptTokens": 52658,
-    "completionTokens": 9221
+    "usd": 0.0167,
+    "promptTokens": 41547,
+    "completionTokens": 4980
   },
   "route": "script",
   "categoryActivity": {
@@ -105,18 +96,18 @@
     "work-education-family": 2,
     "business-opportunities-risks": 1,
     "economy": 0,
-    "world": 1,
-    "tech-ai": 2
+    "tech-ai": 3,
+    "world": 1
   },
   "uncoveredSections": [],
   "attempts": [
     {
-      "attempt": 2,
+      "attempt": 1,
       "score": null,
       "verdict": null,
       "issues": []
     }
   ],
   "qa": null,
-  "seconds": 46
+  "seconds": 22
 }

@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-05T05:47:07.836Z",
+  "lastRun": "2026-12-05T15:04:56.761Z",
   "lastVerdict": "FAILED",
   "lastArticle": "california-right-to-human-customer-service-2027-malaysia-call-centres",
-  "runs": 90,
+  "runs": 91,
   "published": 0,
   "lastUsage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0183,
-    "promptTokens": 52658,
-    "completionTokens": 9221
+    "usd": 0.0167,
+    "promptTokens": 41547,
+    "completionTokens": 4980
   },
-  "lastFinalizedRunId": "47484931453",
+  "lastFinalizedRunId": "47533843129",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "47484931453:1",
+  "lastFinalizedKey": "47533843129:1",
   "finalizedRuns": {
-    "47484931453": {
+    "47533843129": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "47484931453:1"
+      "finalizationKey": "47533843129:1"
     }
   },
   "publishedRunIds": [],
@@ -28,11 +28,11 @@
     "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "FAILED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
