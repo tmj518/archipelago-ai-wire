@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-04T03:57:29Z",
-  "sha": "4b873492471f243bc760206f82fefb7beaced1c7",
-  "run": "47261987819",
+  "at": "2026-12-06T23:55:29Z",
+  "sha": "290c1ebe4b667c4b8d2726519637f51ad923212c",
+  "run": "47718320518",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "nvidia-chip-smuggling-johor-remote-access-loophole-2026",
-  "commit": "1136e714730f891d961764b29d4ffeedddd2e74f",
+  "article": "petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening",
+  "commit": "f4c98258826d8f6d4ded36de70b02a3d107aed47",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"

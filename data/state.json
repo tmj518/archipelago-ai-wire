@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-06T15:09:58.135Z",
+  "lastRun": "2026-12-06T23:55:29.755Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "steam-next-fest-cancellation-malaysia-indie-game-developers",
-  "runs": 94,
+  "lastArticle": "petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening",
+  "runs": 95,
   "published": 0,
   "lastUsage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0104,
-    "promptTokens": 39886,
-    "completionTokens": 4594
+    "usd": 0.0178,
+    "promptTokens": 42757,
+    "completionTokens": 5670
   },
-  "lastFinalizedRunId": "47664387675",
+  "lastFinalizedRunId": "47718320518",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "47664387675:1",
+  "lastFinalizedKey": "47718320518:1",
   "finalizedRuns": {
-    "47664387675": {
+    "47718320518": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "47664387675:1"
+      "finalizationKey": "47718320518:1"
     }
   },
   "publishedRunIds": [],

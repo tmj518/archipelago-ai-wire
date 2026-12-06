@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-06T15:04:13.574Z",
-  "runId": "47664387675",
+  "at": "2026-12-06T23:49:40.405Z",
+  "runId": "47718320518",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "bcb5f1b984aa3e88e8f38105cbe516cb0ca13447",
+  "executionSha": "290c1ebe4b667c4b8d2726519637f51ad923212c",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "93 previous run(s), last 2026-12-06T05:23:04.885Z (FAILED)"
+      "detail": "94 previous run(s), last 2026-12-06T15:09:58.135Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "12 of 25 net-new this week"
+      "detail": "13 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "steam-next-fest-cancellation-malaysia-indie-game-developers from /data/directive.json"
+      "detail": "petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "7 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/steam-next-fest-cancellation-malaysia-indie-game-developers.md"
+      "detail": "draft at /data/drafts/petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/steam-next-fest-cancellation-malaysia-indie-game-developers.md"
+      "detail": "staged at src/content/blog/petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening.md"
     },
     {
       "name": "registry",
@@ -77,8 +77,8 @@
     "the reviewer did not approve",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "steam-next-fest-cancellation-malaysia-indie-game-developers",
-  "commit": "b52a30e0df39ba76cf1c6c7a8abeb48598d40459",
+  "article": "petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening",
+  "commit": "f4c98258826d8f6d4ded36de70b02a3d107aed47",
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
@@ -90,9 +90,9 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0104,
-    "promptTokens": 39886,
-    "completionTokens": 4594
+    "usd": 0.0178,
+    "promptTokens": 42757,
+    "completionTokens": 5670
   },
   "route": "script",
   "categoryActivity": {
@@ -101,7 +101,7 @@
     "work-education-family": 2,
     "business-opportunities-risks": 1,
     "economy": 0,
-    "tech-ai": 3,
+    "tech-ai": 4,
     "world": 1
   },
   "uncoveredSections": [],
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 20,
+  "seconds": 24,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "47664387675:1",
-  "finalizedAt": "2026-12-06T15:09:58.135Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/steam-next-fest-cancellation-malaysia-indie-game-developers/",
+  "finalizationKey": "47718320518:1",
+  "finalizedAt": "2026-12-06T23:55:29.755Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening/",
   "executionConclusion": "success",
   "verifyOutcome": "failure",
   "liveChecks": {
