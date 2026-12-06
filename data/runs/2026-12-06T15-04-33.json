@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-06T05:21:59.149Z",
-  "runId": "47612549371",
+  "at": "2026-12-06T15:04:13.574Z",
+  "runId": "47664387675",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "b3e63066200844fe49c9222285e643c6c6611e9a",
+  "executionSha": "bcb5f1b984aa3e88e8f38105cbe516cb0ca13447",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "92 previous run(s), last 2026-12-05T23:49:16.341Z (FAILED)"
+      "detail": "93 previous run(s), last 2026-12-06T05:23:04.885Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "mount-kinabalu-3d2n-package-january-2027-sabah-parks from /data/directive.json"
+      "detail": "steam-next-fest-cancellation-malaysia-indie-game-developers from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/mount-kinabalu-3d2n-package-january-2027-sabah-parks.md"
+      "detail": "draft at /data/drafts/steam-next-fest-cancellation-malaysia-indie-game-developers.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,17 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/mount-kinabalu-3d2n-package-january-2027-sabah-parks.md"
+      "detail": "staged at src/content/blog/steam-next-fest-cancellation-malaysia-indie-game-developers.md"
     },
     {
-      "name": "publish",
-      "ok": false,
-      "detail": "rolled back after the gate: AI summary 40-100 words                105 words"
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
@@ -69,25 +74,24 @@
   "verdict": "READY_FOR_PUBLISH",
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
-    "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: AI summary 40-100 words                105 words"
+    "the reviewer did not approve"
   ],
-  "article": null,
+  "article": "steam-next-fest-cancellation-malaysia-indie-game-developers",
   "commit": null,
-  "publicationStatus": "NOT_STAGED",
+  "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0182,
-    "promptTokens": 44104,
-    "completionTokens": 5733
+    "usd": 0.0104,
+    "promptTokens": 39886,
+    "completionTokens": 4594
   },
   "route": "script",
   "categoryActivity": {
@@ -109,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 21
+  "seconds": 20
 }

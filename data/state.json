@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-06T05:23:04.885Z",
+  "lastRun": "2026-12-06T15:09:58.135Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre",
-  "runs": 93,
+  "lastArticle": "steam-next-fest-cancellation-malaysia-indie-game-developers",
+  "runs": 94,
   "published": 0,
   "lastUsage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0182,
-    "promptTokens": 44104,
-    "completionTokens": 5733
+    "usd": 0.0104,
+    "promptTokens": 39886,
+    "completionTokens": 4594
   },
-  "lastFinalizedRunId": "47612549371",
+  "lastFinalizedRunId": "47664387675",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "47612549371:1",
+  "lastFinalizedKey": "47664387675:1",
   "finalizedRuns": {
-    "47612549371": {
+    "47664387675": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "47612549371:1"
+      "finalizationKey": "47664387675:1"
     }
   },
   "publishedRunIds": [],
@@ -28,11 +28,11 @@
     "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "FAILED",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }

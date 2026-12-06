@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-03T19:20:57Z",
-  "sha": "ad00bfee2da8bd90021488fa7fd182f1d2956021",
-  "run": "47182418247",
+  "at": "2026-12-06T15:09:58Z",
+  "sha": "bcb5f1b984aa3e88e8f38105cbe516cb0ca13447",
+  "run": "47664387675",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "sarawak-lubok-punggor-mechanised-rice-yields-54-hectares",
-  "commit": "716360e1b19d3610fc3bce81dd147e1fd8bbb71d",
+  "article": "steam-next-fest-cancellation-malaysia-indie-game-developers",
+  "commit": "b52a30e0df39ba76cf1c6c7a8abeb48598d40459",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
