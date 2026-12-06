@@ -148,6 +148,8 @@ The fourth carrier is the market for local integration work. Firms that write th
 
 > Also read: [California's 2027 'right to a human' law: what it means for Malaysia's call-centre and AI-chatbot industry](/blog/california-right-to-human-customer-service-2027-malaysia-call-centres/)
 
+> Also read: [Steam cancels February Next Fest: Malaysian indie developers face launch delays and revenue gaps](/blog/steam-next-fest-cancellation-malaysia-indie-game-developers/)
+
 ## For you
 
 - **A Malaysian SME owner about to install an AI assistant:** ask the vendor, in writing, for the default state of every autonomous behaviour and for the log of outbound requests. If the answer is a dashboard you do not control, you do not have a log.
