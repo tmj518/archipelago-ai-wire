@@ -135,6 +135,8 @@ The same logic reaches the client. A developer who signs a contract with a contr
 
 **What would change my mind.** The full text of the amended guide, published on the MySST portal, would show the specific provisions that changed. A Customs announcement summarising the amendment would confirm which construction services are affected. Without either, the direction of the change is clear but the size of the impact is not.
 
+> Also read: [Petaling Street's Jalan Hang Lekir stalls reopen after DBKL upgrade, with RM1,500 monthly aid for traders who closed](/blog/petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening/)
+
 ## For you
 
 - **A construction firm owner:** check the amended guide on the MySST portal before pricing your next contract, and confirm whether your current quotes still carry the right service tax.

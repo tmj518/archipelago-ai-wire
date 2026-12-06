@@ -143,6 +143,8 @@ For a broader view of how Customs has been amending the digital-services side of
 
 **What would change my mind.** Reading version 2.0 and finding that it restates the earlier text without substantive change would reduce this to an administrative reissue with no compliance consequence, and the piece would say so. Finding that the guide's scope is narrower than the title suggests, for example that Item 58A covers a small and specific class of goods, would change who the piece is addressed to. A Customs announcement explaining the reason for the reissue would settle the question the inference above is answering.
 
+> Also read: [Petaling Street's Jalan Hang Lekir stalls reopen after DBKL upgrade, with RM1,500 monthly aid for traders who closed](/blog/petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening/)
+
 ## For you
 
 - **A small manufacturer that buys covered goods:** open version 2.0 on the MySST portal, find the part that touches your goods, and check it against the exemption claim on your last return before you file the next one.
