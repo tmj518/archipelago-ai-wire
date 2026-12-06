@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-05T23:49:16.341Z",
+  "lastRun": "2026-12-06T05:23:04.885Z",
   "lastVerdict": "FAILED",
   "lastArticle": "penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre",
-  "runs": 92,
+  "runs": 93,
   "published": 0,
   "lastUsage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0114,
-    "promptTokens": 42990,
-    "completionTokens": 4917
+    "usd": 0.0182,
+    "promptTokens": 44104,
+    "completionTokens": 5733
   },
-  "lastFinalizedRunId": "47583773045",
+  "lastFinalizedRunId": "47612549371",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "47583773045:1",
+  "lastFinalizedKey": "47612549371:1",
   "finalizedRuns": {
-    "47583773045": {
+    "47612549371": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "47583773045:1"
+      "finalizationKey": "47612549371:1"
     }
   },
   "publishedRunIds": [],
@@ -28,11 +28,11 @@
     "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "FAILED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }

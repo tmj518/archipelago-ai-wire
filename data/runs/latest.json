@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-05T23:43:26.463Z",
-  "runId": "47583773045",
+  "at": "2026-12-06T05:21:59.149Z",
+  "runId": "47612549371",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "1c5e3f3001e4b3c7eb78cf192999209f53d4ccda",
+  "executionSha": "b3e63066200844fe49c9222285e643c6c6611e9a",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "91 previous run(s), last 2026-12-05T15:04:56.761Z (FAILED)"
+      "detail": "92 previous run(s), last 2026-12-05T23:49:16.341Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "11 of 25 net-new this week"
+      "detail": "12 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre from /data/directive.json"
+      "detail": "mount-kinabalu-3d2n-package-january-2027-sabah-parks from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "5 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre.md"
+      "detail": "draft at /data/drafts/mount-kinabalu-3d2n-package-january-2027-sabah-parks.md"
     },
     {
       "name": "reviewer",
@@ -53,17 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre.md"
+      "detail": "staged at src/content/blog/mount-kinabalu-3d2n-package-january-2027-sabah-parks.md"
     },
     {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
-    },
-    {
-      "name": "inbound links",
-      "ok": true,
-      "detail": "2 older article(s) now link here"
+      "name": "publish",
+      "ok": false,
+      "detail": "rolled back after the gate: AI summary 40-100 words                105 words"
     },
     {
       "name": "state written",
@@ -75,28 +70,29 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
+    "the staged article failed qa-check as a published file: AI summary 40-100 words                105 words",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre",
-  "commit": "7c7b78be81b68488a38305a6c77700354904bdcf",
+  "article": null,
+  "commit": "c05896b27b47783786c47dd011136d347889415a",
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "usage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0114,
-    "promptTokens": 42990,
-    "completionTokens": 4917
+    "usd": 0.0182,
+    "promptTokens": 44104,
+    "completionTokens": 5733
   },
   "route": "script",
   "categoryActivity": {
-    "malaysia-impact": 4,
+    "malaysia-impact": 5,
     "success-cases": 0,
     "work-education-family": 2,
     "business-opportunities-risks": 1,
@@ -114,11 +110,11 @@
     }
   ],
   "qa": null,
-  "seconds": 23,
+  "seconds": 21,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "47583773045:1",
-  "finalizedAt": "2026-12-05T23:49:16.341Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre/",
+  "finalizationKey": "47612549371:1",
+  "finalizedAt": "2026-12-06T05:23:04.885Z",
+  "productionUrl": null,
   "executionConclusion": "success",
   "verifyOutcome": "failure",
   "liveChecks": {
@@ -126,9 +122,9 @@
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "FAILED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   },
-  "recordingFailure": false
+  "recordingFailure": true
 }

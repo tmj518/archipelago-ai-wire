@@ -1,26 +1,26 @@
 {
-  "at": "2026-12-03T01:35:23Z",
-  "sha": "0a0a7dec5af512da9795749c560ffa562c8edfdf",
-  "run": "47011716017",
+  "at": "2026-12-06T05:23:04Z",
+  "sha": "b3e63066200844fe49c9222285e643c6c6611e9a",
+  "run": "47612549371",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "miyoshi-johor-oleochemical-rm132m-jobs",
-  "commit": "9456a006ca34a013516fc5c2ff6941b4591218a4",
+  "article": null,
+  "commit": "c05896b27b47783786c47dd011136d347889415a",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "live_checks": {
     "status": "failure"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "FAILED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
