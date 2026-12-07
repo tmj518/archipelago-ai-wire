@@ -306,7 +306,19 @@ jobs:
             echo "::error::no article file staged; refusing to publish an empty change"
             exit 1
           fi
+          # A publish commit that does not contain the article is the failure this guard exists for:
+          # three runs in five days committed only the .claims sidecar, reported success, and left a 404.
+          if ! git diff --cached --name-only | grep -qx "src/content/blog/${slug}.md"; then
+            echo "::error::${slug}.md is not staged; refusing a publish commit that would 404"
+            git reset >/dev/null
+            exit 1
+          fi
           git commit -m "publish: ${slug}"
+          if ! git show --name-only --pretty=format: HEAD | grep -qx "src/content/blog/${slug}.md"; then
+            echo "::error::the commit does not contain ${slug}.md; undoing it"
+            git reset --hard HEAD~1 >/dev/null
+            exit 1
+          fi
           git push origin HEAD:main
           commit_sha=$(git rev-parse HEAD)
           echo "ARTICLE_COMMIT=$commit_sha" >> "$GITHUB_ENV"
