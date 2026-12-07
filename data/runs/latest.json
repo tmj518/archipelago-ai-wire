@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-06T23:49:40.405Z",
-  "runId": "47718320518",
+  "at": "2026-12-07T05:45:27.178Z",
+  "runId": "47758437949",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "290c1ebe4b667c4b8d2726519637f51ad923212c",
+  "executionSha": "485922d98e86f517bf02ce799f818f122aeeb975",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "94 previous run(s), last 2026-12-06T15:09:58.135Z (FAILED)"
+      "detail": "95 previous run(s), last 2026-12-06T23:55:29.755Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "13 of 25 net-new this week"
+      "detail": "1 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening from /data/directive.json"
+      "detail": "defence-ministry-sop-military-aircraft-drug-smuggling from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "7 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening.md"
+      "detail": "draft at /data/drafts/defence-ministry-sop-military-aircraft-drug-smuggling.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening.md"
+      "detail": "staged at src/content/blog/defence-ministry-sop-military-aircraft-drug-smuggling.md"
     },
     {
       "name": "registry",
@@ -77,8 +77,8 @@
     "the reviewer did not approve",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening",
-  "commit": "f4c98258826d8f6d4ded36de70b02a3d107aed47",
+  "article": "defence-ministry-sop-military-aircraft-drug-smuggling",
+  "commit": "e253b57739c469e9701429fb596ed4e21509ad2f",
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
@@ -88,21 +88,21 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0178,
-    "promptTokens": 42757,
-    "completionTokens": 5670
+    "usd": 0.0142,
+    "promptTokens": 72511,
+    "completionTokens": 5446
   },
   "route": "script",
   "categoryActivity": {
-    "malaysia-impact": 5,
+    "malaysia-impact": 0,
     "success-cases": 0,
-    "work-education-family": 2,
+    "work-education-family": 0,
     "business-opportunities-risks": 1,
     "economy": 0,
-    "tech-ai": 4,
-    "world": 1
+    "tech-ai": 0,
+    "world": 0
   },
   "uncoveredSections": [],
   "attempts": [
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 24,
+  "seconds": 21,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "47718320518:1",
-  "finalizedAt": "2026-12-06T23:55:29.755Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening/",
+  "finalizationKey": "47758437949:1",
+  "finalizedAt": "2026-12-07T05:51:20.465Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/defence-ministry-sop-military-aircraft-drug-smuggling/",
   "executionConclusion": "success",
   "verifyOutcome": "failure",
   "liveChecks": {

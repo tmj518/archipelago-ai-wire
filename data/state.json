@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-06T23:55:29.755Z",
+  "lastRun": "2026-12-07T05:51:20.465Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening",
-  "runs": 95,
+  "lastArticle": "defence-ministry-sop-military-aircraft-drug-smuggling",
+  "runs": 96,
   "published": 0,
   "lastUsage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0178,
-    "promptTokens": 42757,
-    "completionTokens": 5670
+    "usd": 0.0142,
+    "promptTokens": 72511,
+    "completionTokens": 5446
   },
-  "lastFinalizedRunId": "47718320518",
+  "lastFinalizedRunId": "47758437949",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "47718320518:1",
+  "lastFinalizedKey": "47758437949:1",
   "finalizedRuns": {
-    "47718320518": {
+    "47758437949": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "47718320518:1"
+      "finalizationKey": "47758437949:1"
     }
   },
   "publishedRunIds": [],

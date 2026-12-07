@@ -1,26 +1,26 @@
 {
-  "at": "2026-12-04T14:15:31Z",
-  "sha": "b5ed2b6902043b0633f85724b3954f6e8e62801a",
-  "run": "47351404037",
+  "at": "2026-12-07T05:51:20Z",
+  "sha": "485922d98e86f517bf02ce799f818f122aeeb975",
+  "run": "47758437949",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
-  "commit": "2db3fc6f2d3bcbd8f94315756757580ee9c6b76f",
+  "article": "defence-ministry-sop-military-aircraft-drug-smuggling",
+  "commit": "e253b57739c469e9701429fb596ed4e21509ad2f",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "failure"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "FAILED",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
