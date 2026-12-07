@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-04T22:24:08Z",
-  "sha": "42e752d382c9a749d91acdcdb3808cc4d48f9dc2",
-  "run": "47436579007",
+  "at": "2026-12-07T18:16:50Z",
+  "sha": "3ff95abdcb58db65ffcffd719ecfe9b54901244a",
+  "run": "47887111823",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "ecrl-passenger-tickets-gombak-kota-bharu-12-december-2026",
-  "commit": "917ee7886a29f5b4454be393847c8688b5b842ac",
+  "article": "anwar-bangkok-thailand-trade-border-security-2026",
+  "commit": "05bd5375c3f01b345b79a512bd889d9849e20b7a",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"

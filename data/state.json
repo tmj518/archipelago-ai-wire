@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-07T05:51:20.465Z",
+  "lastRun": "2026-12-07T18:16:50.654Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "defence-ministry-sop-military-aircraft-drug-smuggling",
-  "runs": 96,
+  "lastArticle": "anwar-bangkok-thailand-trade-border-security-2026",
+  "runs": 97,
   "published": 0,
   "lastUsage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0142,
-    "promptTokens": 72511,
-    "completionTokens": 5446
+    "usd": 0.0116,
+    "promptTokens": 39714,
+    "completionTokens": 5916
   },
-  "lastFinalizedRunId": "47758437949",
+  "lastFinalizedRunId": "47887111823",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "47758437949:1",
+  "lastFinalizedKey": "47887111823:1",
   "finalizedRuns": {
-    "47758437949": {
+    "47887111823": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "47758437949:1"
+      "finalizationKey": "47887111823:1"
     }
   },
   "publishedRunIds": [],

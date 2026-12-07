@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-07T05:45:27.178Z",
-  "runId": "47758437949",
+  "at": "2026-12-07T18:10:59.305Z",
+  "runId": "47887111823",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "485922d98e86f517bf02ce799f818f122aeeb975",
+  "executionSha": "3ff95abdcb58db65ffcffd719ecfe9b54901244a",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "95 previous run(s), last 2026-12-06T23:55:29.755Z (FAILED)"
+      "detail": "96 previous run(s), last 2026-12-07T05:51:20.465Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "1 of 25 net-new this week"
+      "detail": "2 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "defence-ministry-sop-military-aircraft-drug-smuggling from /data/directive.json"
+      "detail": "anwar-bangkok-thailand-trade-border-security-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "7 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/defence-ministry-sop-military-aircraft-drug-smuggling.md"
+      "detail": "draft at /data/drafts/anwar-bangkok-thailand-trade-border-security-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/defence-ministry-sop-military-aircraft-drug-smuggling.md"
+      "detail": "staged at src/content/blog/anwar-bangkok-thailand-trade-border-security-2026.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "defence-ministry-sop-military-aircraft-drug-smuggling",
+  "article": "anwar-bangkok-thailand-trade-border-security-2026",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -87,15 +87,15 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0142,
-    "promptTokens": 72511,
-    "completionTokens": 5446
+    "usd": 0.0116,
+    "promptTokens": 39714,
+    "completionTokens": 5916
   },
   "route": "script",
   "categoryActivity": {
-    "malaysia-impact": 0,
+    "malaysia-impact": 1,
     "success-cases": 0,
     "work-education-family": 0,
     "business-opportunities-risks": 1,
@@ -113,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 21
+  "seconds": 26
 }
