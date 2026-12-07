@@ -116,6 +116,8 @@ The fourth carrier is land use inside Malaysia. If 32 million hectares of farmla
 
 > Also read: [Straits Times editor Jaime Ho resigns, last day 31 March 2027; Karamjit Kaur takes day-to-day control](/blog/straits-times-editor-jaime-ho-resigns-march-2027/)
 
+> Also read: [Anwar's Bangkok visit: What RM118.57 billion in Malaysia-Thailand trade means for border states](/blog/anwar-bangkok-thailand-trade-border-security-2026/)
+
 ## For you
 
 - **A household buying cooking oil and instant noodles:** a softer global palm oil price is a cost input that moves toward the shelf, so the same mechanism that pressures a farm income is the one that eases a grocery bill. Watch the retail price of cooking oil over the next few quarters rather than the headline about the study.
