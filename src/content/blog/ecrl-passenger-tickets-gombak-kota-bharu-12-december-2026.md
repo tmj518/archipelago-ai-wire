@@ -138,6 +138,8 @@ Readers who want the wider picture of what the line changes for the east coast c
 
 > Also read: [Penang Hill plans heritage café, eco-cabins and a biodiversity centre](/blog/penang-hill-bel-retiro-cafe-eco-cabins-biodiversity-centre/)
 
+> Also read: [After 21 military flights linked to drug smuggling, Malaysia reviews airbase SOPs](/blog/defence-ministry-sop-military-aircraft-drug-smuggling/)
+
 ## For you
 
 - **A family in the Klang Valley with relatives in Kelantan:** ticket sales open at 12.01pm on 5 December at www.ecrl.com.my, and trains run from 12 December. Check the fare and timetable on the booking page, because the announcement does not publish them.
