@@ -121,6 +121,8 @@ The practical step for a Malaysian reader is to watch the bylines and the play o
 
 **What would change my mind.** A named permanent successor, announced with a stated brief, would settle the question of direction. A published statement from SPH Media on the paper's regional coverage priorities would do the same. Absent either, the bylines and story play between now and 31 March 2027 are the evidence to watch, and this article will be revised if the paper publishes a succession plan.
 
+> Also read: [Malaysia and Indonesia trade less with each other than a decade ago, ISEAS study finds](/blog/iseas-malaysia-indonesia-trade-share-stagnation-2026/)
+
 ## For you
 
 - **A Malaysian who reads the paper for Singapore and Johor news:** the editor changes on 1 April 2027, so judge the paper by its regional stories published between now and then, not by the announcement.
