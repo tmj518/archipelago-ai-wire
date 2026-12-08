@@ -142,6 +142,8 @@ For the wider regional picture of how conflict reshapes supply chains, see our r
 
 > Also read: [Anwar's Bangkok visit: What RM118.57 billion in Malaysia-Thailand trade means for border states](/blog/anwar-bangkok-thailand-trade-border-security-2026/)
 
+> Also read: [Ganges water treaty expires Dec 12: what it means for Malaysia's rice and textile imports](/blog/india-bangladesh-ganges-treaty-expiry-malaysia-water/)
+
 ## For you
 
 - **A Malaysian student following Southeast Asia:** the date to note is April 4, 2027. What to watch is not the result but whether voting actually takes place in the one-third of seats where the last poll was cancelled for security reasons.
