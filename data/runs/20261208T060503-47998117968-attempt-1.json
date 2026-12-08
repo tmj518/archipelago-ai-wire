@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-05T00:29:38Z",
-  "sha": "920f1b7520150d73b588d25f664a272372014b2d",
-  "run": "47454481021",
+  "at": "2026-12-08T06:05:03Z",
+  "sha": "efe211da2b6c89473039970b8f8c8565cee81ee2",
+  "run": "47998117968",
   "run_attempt": "1",
-  "workflow_status": "failure",
+  "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "california-right-human-customer-service-2027-malaysia-call-centres",
-  "commit": null,
+  "article": "india-bangladesh-ganges-treaty-expiry-malaysia-water",
+  "commit": "b2a34e6bff876e22e555f2946b75a222158482a7",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
@@ -16,11 +16,11 @@
     "status": "REBUILT"
   },
   "live_checks": {
-    "status": "skipped"
+    "status": "failure"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "NOT_APPLICABLE",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }

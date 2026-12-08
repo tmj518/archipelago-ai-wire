@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-07T18:10:59.305Z",
-  "runId": "47887111823",
+  "at": "2026-12-08T05:59:02.319Z",
+  "runId": "47998117968",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "3ff95abdcb58db65ffcffd719ecfe9b54901244a",
+  "executionSha": "efe211da2b6c89473039970b8f8c8565cee81ee2",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "96 previous run(s), last 2026-12-07T05:51:20.465Z (FAILED)"
+      "detail": "97 previous run(s), last 2026-12-07T18:16:50.654Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "2 of 25 net-new this week"
+      "detail": "3 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "anwar-bangkok-thailand-trade-border-security-2026 from /data/directive.json"
+      "detail": "india-bangladesh-ganges-treaty-expiry-malaysia-water from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "7 sourced figure(s)"
+      "detail": "8 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/anwar-bangkok-thailand-trade-border-security-2026.md"
+      "detail": "draft at /data/drafts/india-bangladesh-ganges-treaty-expiry-malaysia-water.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/anwar-bangkok-thailand-trade-border-security-2026.md"
+      "detail": "staged at src/content/blog/india-bangladesh-ganges-treaty-expiry-malaysia-water.md"
     },
     {
       "name": "registry",
@@ -77,8 +77,8 @@
     "the reviewer did not approve",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "anwar-bangkok-thailand-trade-border-security-2026",
-  "commit": "05bd5375c3f01b345b79a512bd889d9849e20b7a",
+  "article": "india-bangladesh-ganges-treaty-expiry-malaysia-water",
+  "commit": "b2a34e6bff876e22e555f2946b75a222158482a7",
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
@@ -88,21 +88,21 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0116,
-    "promptTokens": 39714,
-    "completionTokens": 5916
+    "usd": 0.0118,
+    "promptTokens": 42503,
+    "completionTokens": 5570
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 1,
+    "world": 1,
     "success-cases": 0,
     "work-education-family": 0,
     "business-opportunities-risks": 1,
     "economy": 0,
-    "tech-ai": 0,
-    "world": 0
+    "tech-ai": 0
   },
   "uncoveredSections": [],
   "attempts": [
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 26,
+  "seconds": 27,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "47887111823:1",
-  "finalizedAt": "2026-12-07T18:16:50.654Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/anwar-bangkok-thailand-trade-border-security-2026/",
+  "finalizationKey": "47998117968:1",
+  "finalizedAt": "2026-12-08T06:05:03.869Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/india-bangladesh-ganges-treaty-expiry-malaysia-water/",
   "executionConclusion": "success",
   "verifyOutcome": "failure",
   "liveChecks": {
