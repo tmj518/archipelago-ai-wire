@@ -126,6 +126,8 @@ For a Nepali worker in Malaysia, the consequence is a possible channel. A crimin
 
 **What would change my mind.** A statement from a Malaysian authority that it has opened its own inquiry, or a statement from Nepal's government on a compensation process for the 750,000 workers, would move the inference toward confirmed. Conversely, a CIB clarification that the 1.69 billion rupees did not pass through Malaysian financial institutions, or that the RM45 million figure covers something narrower than recruitment fees, would weaken the Malaysian channel. The report names no Malaysian entity, and until one is named the link to any specific employer or agency is unproven.
 
+> Also read: [TNB Pantai substation fire: 80% under control, power restored to hospitals and malls](/blog/tnb-pantai-substation-fire-power-restoration-bangsar/)
+
 ## For you
 
 - **A Nepali worker in Malaysia who paid an agent at home:** keep every receipt, agent name, phone number and bank or remittance slip. A criminal finding in Nepal is only useful to you if you can show what you paid and to whom.
