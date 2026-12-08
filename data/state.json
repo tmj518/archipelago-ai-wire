@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-08T06:05:03.869Z",
+  "lastRun": "2026-12-08T07:05:38.961Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "india-bangladesh-ganges-treaty-expiry-malaysia-water",
-  "runs": 98,
+  "lastArticle": "tnb-pantai-substation-fire-power-restoration-bangsar",
+  "runs": 99,
   "published": 0,
   "lastUsage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0118,
-    "promptTokens": 42503,
-    "completionTokens": 5570
+    "usd": 0.0123,
+    "promptTokens": 44480,
+    "completionTokens": 5728
   },
-  "lastFinalizedRunId": "47998117968",
+  "lastFinalizedRunId": "48006517023",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "47998117968:1",
+  "lastFinalizedKey": "48006517023:1",
   "finalizedRuns": {
-    "47998117968": {
+    "48006517023": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "47998117968:1"
+      "finalizationKey": "48006517023:1"
     }
   },
   "publishedRunIds": [],

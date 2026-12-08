@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-05T05:47:07Z",
-  "sha": "1e28b0a727f9b0bf9a181266c2b8b64e0d9407b5",
-  "run": "47484931453",
+  "at": "2026-12-08T07:05:38Z",
+  "sha": "3402a946445840b4d6864e75022adc532324e6e3",
+  "run": "48006517023",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "california-right-to-human-customer-service-2027-malaysia-call-centres",
-  "commit": "45f5a12545a90ad105c26327dd30f5e60629305c",
+  "article": "tnb-pantai-substation-fire-power-restoration-bangsar",
+  "commit": "20c490db2114f17129b34e962a7e696f46eccc32",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
