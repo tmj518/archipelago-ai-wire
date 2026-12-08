@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-08T07:05:38.961Z",
+  "lastRun": "2026-12-08T21:12:06.931Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "tnb-pantai-substation-fire-power-restoration-bangsar",
-  "runs": 99,
+  "lastArticle": "iseas-malaysia-indonesia-trade-share-stagnation-2026",
+  "runs": 100,
   "published": 0,
   "lastUsage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0123,
-    "promptTokens": 44480,
-    "completionTokens": 5728
+    "usd": 0.0157,
+    "promptTokens": 39698,
+    "completionTokens": 4547
   },
-  "lastFinalizedRunId": "48006517023",
+  "lastFinalizedRunId": "48160942458",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "48006517023:1",
+  "lastFinalizedKey": "48160942458:1",
   "finalizedRuns": {
-    "48006517023": {
+    "48160942458": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "48006517023:1"
+      "finalizationKey": "48160942458:1"
     }
   },
   "publishedRunIds": [],

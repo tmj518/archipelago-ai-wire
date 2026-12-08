@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-08T06:59:37.400Z",
-  "runId": "48006517023",
+  "at": "2026-12-08T21:06:18.534Z",
+  "runId": "48160942458",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "3402a946445840b4d6864e75022adc532324e6e3",
+  "executionSha": "155a2cc962c7de0db6300b3b3e65100bf76a697c",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "98 previous run(s), last 2026-12-08T06:05:03.869Z (FAILED)"
+      "detail": "99 previous run(s), last 2026-12-08T07:05:38.961Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "4 of 25 net-new this week"
+      "detail": "5 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "tnb-pantai-substation-fire-power-restoration-bangsar from /data/directive.json"
+      "detail": "iseas-malaysia-indonesia-trade-share-stagnation-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "7 sourced figure(s)"
+      "detail": "5 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/tnb-pantai-substation-fire-power-restoration-bangsar.md"
+      "detail": "draft at /data/drafts/iseas-malaysia-indonesia-trade-share-stagnation-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/tnb-pantai-substation-fire-power-restoration-bangsar.md"
+      "detail": "staged at src/content/blog/iseas-malaysia-indonesia-trade-share-stagnation-2026.md"
     },
     {
       "name": "registry",
@@ -77,8 +77,8 @@
     "the reviewer did not approve",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "tnb-pantai-substation-fire-power-restoration-bangsar",
-  "commit": "20c490db2114f17129b34e962a7e696f46eccc32",
+  "article": "iseas-malaysia-indonesia-trade-share-stagnation-2026",
+  "commit": "ef04988ac39120bea9a2d3eea1ba6d1cea18fef4",
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
@@ -88,15 +88,15 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0123,
-    "promptTokens": 44480,
-    "completionTokens": 5728
+    "usd": 0.0157,
+    "promptTokens": 39698,
+    "completionTokens": 4547
   },
   "route": "script",
   "categoryActivity": {
-    "malaysia-impact": 1,
+    "malaysia-impact": 2,
     "world": 2,
     "success-cases": 0,
     "work-education-family": 0,
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 26,
+  "seconds": 19,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "48006517023:1",
-  "finalizedAt": "2026-12-08T07:05:38.961Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/tnb-pantai-substation-fire-power-restoration-bangsar/",
+  "finalizationKey": "48160942458:1",
+  "finalizedAt": "2026-12-08T21:12:06.931Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/iseas-malaysia-indonesia-trade-share-stagnation-2026/",
   "executionConclusion": "success",
   "verifyOutcome": "failure",
   "liveChecks": {

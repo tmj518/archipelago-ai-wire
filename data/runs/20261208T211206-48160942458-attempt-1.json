@@ -1,26 +1,26 @@
 {
-  "at": "2026-12-05T15:04:56Z",
-  "sha": "110d90403ee68d0cae5016132832eb7163a77a58",
-  "run": "47533843129",
+  "at": "2026-12-08T21:12:06Z",
+  "sha": "155a2cc962c7de0db6300b3b3e65100bf76a697c",
+  "run": "48160942458",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
-  "commit": "9b05213cbe47b15e00a6ec699a1084483059c389",
+  "article": "iseas-malaysia-indonesia-trade-share-stagnation-2026",
+  "commit": "ef04988ac39120bea9a2d3eea1ba6d1cea18fef4",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "failure"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "FAILED",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
