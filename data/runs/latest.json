@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-08T21:06:18.534Z",
-  "runId": "48160942458",
+  "at": "2026-12-09T03:09:46.687Z",
+  "runId": "48218434830",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "155a2cc962c7de0db6300b3b3e65100bf76a697c",
+  "executionSha": "be3487507d95d9b6f9f26619f2f9f840de3b44ba",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "99 previous run(s), last 2026-12-08T07:05:38.961Z (FAILED)"
+      "detail": "100 previous run(s), last 2026-12-08T21:12:06.931Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "5 of 25 net-new this week"
+      "detail": "6 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "iseas-malaysia-indonesia-trade-share-stagnation-2026 from /data/directive.json"
+      "detail": "high-court-leave-50-percent-forest-cover-judicial-review-december-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "5 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/iseas-malaysia-indonesia-trade-share-stagnation-2026.md"
+      "detail": "draft at /data/drafts/high-court-leave-50-percent-forest-cover-judicial-review-december-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/iseas-malaysia-indonesia-trade-share-stagnation-2026.md"
+      "detail": "staged at src/content/blog/high-court-leave-50-percent-forest-cover-judicial-review-december-2026.md"
     },
     {
       "name": "registry",
@@ -77,8 +77,8 @@
     "the reviewer did not approve",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "iseas-malaysia-indonesia-trade-share-stagnation-2026",
-  "commit": "ef04988ac39120bea9a2d3eea1ba6d1cea18fef4",
+  "article": "high-court-leave-50-percent-forest-cover-judicial-review-december-2026",
+  "commit": "15e6a1bd4d27060d0e8e356c319d6906d83ed1e2",
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
@@ -88,16 +88,16 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 2,
+    "calls": 4,
     "failed": 0,
-    "usd": 0.0157,
-    "promptTokens": 39698,
-    "completionTokens": 4547
+    "usd": 0.0214,
+    "promptTokens": 75570,
+    "completionTokens": 6115
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 2,
-    "world": 2,
+    "world": 3,
     "success-cases": 0,
     "work-education-family": 0,
     "business-opportunities-risks": 1,
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 19,
+  "seconds": 25,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "48160942458:1",
-  "finalizedAt": "2026-12-08T21:12:06.931Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/iseas-malaysia-indonesia-trade-share-stagnation-2026/",
+  "finalizationKey": "48218434830:1",
+  "finalizedAt": "2026-12-09T03:15:29.710Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/high-court-leave-50-percent-forest-cover-judicial-review-december-2026/",
   "executionConclusion": "success",
   "verifyOutcome": "failure",
   "liveChecks": {

@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-08T21:12:06.931Z",
+  "lastRun": "2026-12-09T03:15:29.710Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "iseas-malaysia-indonesia-trade-share-stagnation-2026",
-  "runs": 100,
+  "lastArticle": "high-court-leave-50-percent-forest-cover-judicial-review-december-2026",
+  "runs": 101,
   "published": 0,
   "lastUsage": {
-    "calls": 2,
+    "calls": 4,
     "failed": 0,
-    "usd": 0.0157,
-    "promptTokens": 39698,
-    "completionTokens": 4547
+    "usd": 0.0214,
+    "promptTokens": 75570,
+    "completionTokens": 6115
   },
-  "lastFinalizedRunId": "48160942458",
+  "lastFinalizedRunId": "48218434830",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "48160942458:1",
+  "lastFinalizedKey": "48218434830:1",
   "finalizedRuns": {
-    "48160942458": {
+    "48218434830": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "48160942458:1"
+      "finalizationKey": "48218434830:1"
     }
   },
   "publishedRunIds": [],
