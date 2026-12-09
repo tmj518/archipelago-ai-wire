@@ -142,6 +142,8 @@ The fourth carrier is data reliability for Malaysian users of satellite services
 
 > Also read: [Steam cancels February Next Fest: Malaysian indie developers face launch delays and revenue gaps](/blog/steam-next-fest-cancellation-malaysia-indie-game-developers/)
 
+> Also read: [Malaysia to run two sovereign AI systems, one US-backed and one Chinese, after Washington's push](/blog/malaysia-two-sovereign-ai-systems-us-china/)
+
 ## For you
 
 - **A student choosing an engineering degree:** radio frequency, control systems and scheduling software are the skills that keep a spacecraft talking. They are also skills that pay in terrestrial telecommunications, so the degree does not depend on the space market alone.
