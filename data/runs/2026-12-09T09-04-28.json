@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-09T03:09:46.687Z",
-  "runId": "48218434830",
+  "at": "2026-12-09T09:03:57.542Z",
+  "runId": "48266594011",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "be3487507d95d9b6f9f26619f2f9f840de3b44ba",
+  "executionSha": "6587b6bfc16eed1b87484387f636ed3c25a61056",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "100 previous run(s), last 2026-12-08T21:12:06.931Z (FAILED)"
+      "detail": "101 previous run(s), last 2026-12-09T03:15:29.710Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "6 of 25 net-new this week"
+      "detail": "7 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "high-court-leave-50-percent-forest-cover-judicial-review-december-2026 from /data/directive.json"
+      "detail": "malaysia-two-sovereign-ai-systems-us-china from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/high-court-leave-50-percent-forest-cover-judicial-review-december-2026.md"
+      "detail": "draft at /data/drafts/malaysia-two-sovereign-ai-systems-us-china.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/high-court-leave-50-percent-forest-cover-judicial-review-december-2026.md"
+      "detail": "staged at src/content/blog/malaysia-two-sovereign-ai-systems-us-china.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "high-court-leave-50-percent-forest-cover-judicial-review-december-2026",
+  "article": "malaysia-two-sovereign-ai-systems-us-china",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -87,15 +87,15 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 4,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0214,
-    "promptTokens": 75570,
-    "completionTokens": 6115
+    "usd": 0.0099,
+    "promptTokens": 36288,
+    "completionTokens": 4540
   },
   "route": "script",
   "categoryActivity": {
-    "malaysia-impact": 2,
+    "malaysia-impact": 3,
     "world": 3,
     "success-cases": 0,
     "work-education-family": 0,
@@ -113,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 25
+  "seconds": 31
 }

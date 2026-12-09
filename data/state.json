@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-09T03:15:29.710Z",
+  "lastRun": "2026-12-09T09:10:07.545Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "high-court-leave-50-percent-forest-cover-judicial-review-december-2026",
-  "runs": 101,
+  "lastArticle": "malaysia-two-sovereign-ai-systems-us-china",
+  "runs": 102,
   "published": 0,
   "lastUsage": {
-    "calls": 4,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0214,
-    "promptTokens": 75570,
-    "completionTokens": 6115
+    "usd": 0.0099,
+    "promptTokens": 36288,
+    "completionTokens": 4540
   },
-  "lastFinalizedRunId": "48218434830",
+  "lastFinalizedRunId": "48266594011",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "48218434830:1",
+  "lastFinalizedKey": "48266594011:1",
   "finalizedRuns": {
-    "48218434830": {
+    "48266594011": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "48218434830:1"
+      "finalizationKey": "48266594011:1"
     }
   },
   "publishedRunIds": [],

@@ -1,26 +1,26 @@
 {
-  "at": "2026-12-06T05:23:04Z",
-  "sha": "b3e63066200844fe49c9222285e643c6c6611e9a",
-  "run": "47612549371",
+  "at": "2026-12-09T09:10:07Z",
+  "sha": "6587b6bfc16eed1b87484387f636ed3c25a61056",
+  "run": "48266594011",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
-  "commit": "c05896b27b47783786c47dd011136d347889415a",
+  "article": "malaysia-two-sovereign-ai-systems-us-china",
+  "commit": "e520611de627d9bdf5be396fa0518f9c7747f41f",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "failure"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "FAILED",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
