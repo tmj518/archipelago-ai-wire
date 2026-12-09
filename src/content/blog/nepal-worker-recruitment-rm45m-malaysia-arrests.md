@@ -128,6 +128,8 @@ For a Nepali worker in Malaysia, the consequence is a possible channel. A crimin
 
 > Also read: [TNB Pantai substation fire: 80% under control, power restored to hospitals and malls](/blog/tnb-pantai-substation-fire-power-restoration-bangsar/)
 
+> Also read: [High Court lets six activists sue the government over Malaysia's 50% forest cover pledge](/blog/high-court-leave-50-percent-forest-cover-judicial-review-december-2026/)
+
 ## For you
 
 - **A Nepali worker in Malaysia who paid an agent at home:** keep every receipt, agent name, phone number and bank or remittance slip. A criminal finding in Nepal is only useful to you if you can show what you paid and to whom.

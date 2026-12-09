@@ -207,6 +207,8 @@ For readers tracking how Malaysian institutions handle rules that overreach, the
 
 > Also read: [TNB Pantai substation fire: 80% under control, power restored to hospitals and malls](/blog/tnb-pantai-substation-fire-power-restoration-bangsar/)
 
+> Also read: [High Court lets six activists sue the government over Malaysia's 50% forest cover pledge](/blog/high-court-leave-50-percent-forest-cover-judicial-review-december-2026/)
+
 ## For you
 
 - **A strata owner who keeps a cat or dog:** ask your JMB in writing which by-law it is relying on and what evidence it holds about your specific animal. A house rule number alone does not meet the standard set on 30 October 2026.
