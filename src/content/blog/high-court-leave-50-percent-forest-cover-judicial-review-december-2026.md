@@ -130,6 +130,8 @@ The third carrier is the state government's own land decisions. State authoritie
 
 **What would change my mind.** The actual pleadings and the minister's statement of opposition would sharpen or narrow the claim. A court ruling at the substantive hearing, or an earlier decision on standing or on the constitutional articles, would settle what the case actually decides. A published forest-cover figure from an official source would let a reader check the 50% line directly rather than take the pledge as given.
 
+> Also read: [DOSM moves to digital-only publications from 1 June 2026: what it means for data users](/blog/dosm-digital-dissemination-2026/)
+
 ## For you
 
 - **A household in a hill-slope or flood-prone area:** the case is about whether the tree cover that slows water and holds soil is treated as a legal duty or a policy preference. Follow the 28 December 2026 case management date to see whether the court sets a hearing timetable.
