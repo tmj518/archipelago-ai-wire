@@ -104,6 +104,8 @@ For readers tracking how national spending decisions reach a household, the Budg
 
 **What would change my mind.** An official circular from the Ministry of Education naming the payment date, the eligibility rule and the collection procedure would replace the article as the primary source, and would settle the questions this piece leaves open. A statement that the aid is paid per household rather than per student would break the family-size arithmetic above. A published figure for the total cost of the programme would let a reader check the 5.3 million against the budget line.
 
+> Also read: [Perak gives media RM600 incentive as AI fakes raise stakes for journalist integrity](/blog/perak-media-rm600-incentive-ai-integrity-2026/)
+
 ## For you
 
 - **A parent with children in a government school:** plan for the collection visit before the session opens, and bring the documents the school asks for. Treat the parent-teacher meeting as the second half of the trip, not an obstacle in front of the queue.
