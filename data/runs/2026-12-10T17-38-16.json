@@ -1,0 +1,86 @@
+{
+  "at": "2026-12-10T17:38:16.048Z",
+  "runId": "48606091691",
+  "runAttempt": 1,
+  "workflow": "Content day",
+  "event": "schedule",
+  "executionSha": "87c5fc0627beaa4063198d87815a0a3572e68e0e",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "104 previous run(s), last 2026-12-10T07:25:14.862Z (FAILED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "10 of 25 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (7 sections)"
+    },
+    {
+      "name": "directive",
+      "ok": true,
+      "detail": "penang-bridge-fishing-40-angler-cap-llm from /data/directive.json"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "4 sourced figure(s)"
+    },
+    {
+      "name": "writer",
+      "ok": false,
+      "detail": "exit 1: FAILED - Insufficient Balance (request_id: 05ea88a6-c4ed-415e-a092-02175b6994e6)"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict WRITE-FAILED"
+    }
+  ],
+  "verdict": "WRITE-FAILED",
+  "reasons": [
+    "the writer did not produce penang-bridge-fishing-40-angler-cap-llm.md on attempt 1"
+  ],
+  "article": null,
+  "commit": null,
+  "publicationStatus": "NOT_STAGED",
+  "reviewer": {
+    "status": "NOT_RUN"
+  },
+  "registry": {
+    "status": "NOT_RUN"
+  },
+  "usage": {
+    "calls": 3,
+    "failed": 1,
+    "usd": 0.0074,
+    "promptTokens": 62669,
+    "completionTokens": 1832
+  },
+  "route": "script",
+  "categoryActivity": {
+    "malaysia-impact": 4,
+    "world": 3,
+    "success-cases": 0,
+    "work-education-family": 1,
+    "business-opportunities-risks": 1,
+    "economy": 0,
+    "tech-ai": 1
+  },
+  "uncoveredSections": [],
+  "seconds": 1
+}

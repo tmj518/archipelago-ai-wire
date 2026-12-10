@@ -1,38 +1,37 @@
 {
-  "lastRun": "2026-12-10T07:25:14.862Z",
+  "lastRun": "2026-12-10T17:38:23.438Z",
   "lastVerdict": "FAILED",
   "lastArticle": "dosm-digital-dissemination-2026",
-  "runs": 104,
+  "runs": 105,
   "published": 0,
   "lastUsage": {
-    "calls": 5,
+    "calls": 3,
     "failed": 1,
-    "usd": 0.0135,
-    "promptTokens": 68555,
-    "completionTokens": 5084
+    "usd": 0.0074,
+    "promptTokens": 62669,
+    "completionTokens": 1832
   },
-  "lastFinalizedRunId": "48494267358",
+  "lastFinalizedRunId": "48606091691",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "48494267358:1",
+  "lastFinalizedKey": "48606091691:1",
   "finalizedRuns": {
-    "48494267358": {
+    "48606091691": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "48494267358:1"
+      "finalizationKey": "48606091691:1"
     }
   },
   "publishedRunIds": [],
   "lastCommit": null,
   "lastReviewer": {
-    "status": "UNAVAILABLE",
-    "detail": "no usable reviewer result"
+    "status": "NOT_RUN"
   },
   "lastRegistry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "NOT_APPLICABLE",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
