@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-09T09:10:07.545Z",
+  "lastRun": "2026-12-10T02:16:40.904Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "malaysia-two-sovereign-ai-systems-us-china",
-  "runs": 102,
+  "lastArticle": "perak-media-rm600-incentive-ai-integrity-2026",
+  "runs": 103,
   "published": 0,
   "lastUsage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0099,
-    "promptTokens": 36288,
-    "completionTokens": 4540
+    "usd": 0.0143,
+    "promptTokens": 75980,
+    "completionTokens": 5587
   },
-  "lastFinalizedRunId": "48266594011",
+  "lastFinalizedRunId": "48454033820",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "48266594011:1",
+  "lastFinalizedKey": "48454033820:1",
   "finalizedRuns": {
-    "48266594011": {
+    "48454033820": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "48266594011:1"
+      "finalizationKey": "48454033820:1"
     }
   },
   "publishedRunIds": [],

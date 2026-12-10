@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-06T15:09:58Z",
-  "sha": "bcb5f1b984aa3e88e8f38105cbe516cb0ca13447",
-  "run": "47664387675",
+  "at": "2026-12-10T02:16:40Z",
+  "sha": "aa21f7d69f5cb1f011aa24f92d38e6f303817c2c",
+  "run": "48454033820",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "steam-next-fest-cancellation-malaysia-indie-game-developers",
-  "commit": "b52a30e0df39ba76cf1c6c7a8abeb48598d40459",
+  "article": "perak-media-rm600-incentive-ai-integrity-2026",
+  "commit": "2164981bcd43bcb2419317f04adabe81e0e14f1e",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"

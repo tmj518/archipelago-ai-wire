@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-09T09:03:57.542Z",
-  "runId": "48266594011",
+  "at": "2026-12-10T02:10:34.147Z",
+  "runId": "48454033820",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "6587b6bfc16eed1b87484387f636ed3c25a61056",
+  "executionSha": "aa21f7d69f5cb1f011aa24f92d38e6f303817c2c",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "101 previous run(s), last 2026-12-09T03:15:29.710Z (FAILED)"
+      "detail": "102 previous run(s), last 2026-12-09T09:10:07.545Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "7 of 25 net-new this week"
+      "detail": "8 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "malaysia-two-sovereign-ai-systems-us-china from /data/directive.json"
+      "detail": "perak-media-rm600-incentive-ai-integrity-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "4 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/malaysia-two-sovereign-ai-systems-us-china.md"
+      "detail": "draft at /data/drafts/perak-media-rm600-incentive-ai-integrity-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/malaysia-two-sovereign-ai-systems-us-china.md"
+      "detail": "staged at src/content/blog/perak-media-rm600-incentive-ai-integrity-2026.md"
     },
     {
       "name": "registry",
@@ -77,8 +77,8 @@
     "the reviewer did not approve",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "malaysia-two-sovereign-ai-systems-us-china",
-  "commit": "e520611de627d9bdf5be396fa0518f9c7747f41f",
+  "article": "perak-media-rm600-incentive-ai-integrity-2026",
+  "commit": "2164981bcd43bcb2419317f04adabe81e0e14f1e",
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
@@ -88,11 +88,11 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0099,
-    "promptTokens": 36288,
-    "completionTokens": 4540
+    "usd": 0.0143,
+    "promptTokens": 75980,
+    "completionTokens": 5587
   },
   "route": "script",
   "categoryActivity": {
@@ -102,7 +102,7 @@
     "work-education-family": 0,
     "business-opportunities-risks": 1,
     "economy": 0,
-    "tech-ai": 0
+    "tech-ai": 1
   },
   "uncoveredSections": [],
   "attempts": [
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 31,
+  "seconds": 37,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "48266594011:1",
-  "finalizedAt": "2026-12-09T09:10:07.545Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/malaysia-two-sovereign-ai-systems-us-china/",
+  "finalizationKey": "48454033820:1",
+  "finalizedAt": "2026-12-10T02:16:40.904Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/perak-media-rm600-incentive-ai-integrity-2026/",
   "executionConclusion": "success",
   "verifyOutcome": "failure",
   "liveChecks": {
