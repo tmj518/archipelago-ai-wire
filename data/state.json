@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-10T02:16:40.904Z",
+  "lastRun": "2026-12-10T07:25:14.862Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "perak-media-rm600-incentive-ai-integrity-2026",
-  "runs": 103,
+  "lastArticle": "dosm-digital-dissemination-2026",
+  "runs": 104,
   "published": 0,
   "lastUsage": {
-    "calls": 3,
-    "failed": 0,
-    "usd": 0.0143,
-    "promptTokens": 75980,
-    "completionTokens": 5587
+    "calls": 5,
+    "failed": 1,
+    "usd": 0.0135,
+    "promptTokens": 68555,
+    "completionTokens": 5084
   },
-  "lastFinalizedRunId": "48454033820",
+  "lastFinalizedRunId": "48494267358",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "48454033820:1",
+  "lastFinalizedKey": "48494267358:1",
   "finalizedRuns": {
-    "48454033820": {
+    "48494267358": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "48454033820:1"
+      "finalizationKey": "48494267358:1"
     }
   },
   "publishedRunIds": [],

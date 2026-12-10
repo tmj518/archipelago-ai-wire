@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-06T23:55:29Z",
-  "sha": "290c1ebe4b667c4b8d2726519637f51ad923212c",
-  "run": "47718320518",
+  "at": "2026-12-10T07:25:14Z",
+  "sha": "73734ee9f634a6a790ed6c7ef839afaeb826fef6",
+  "run": "48494267358",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening",
-  "commit": "f4c98258826d8f6d4ded36de70b02a3d107aed47",
+  "article": "dosm-digital-dissemination-2026",
+  "commit": "edf97f615c7fafa5ba99f974ccca4ef52eea4250",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
