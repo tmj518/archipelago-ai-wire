@@ -132,6 +132,8 @@ A buyer entering after January 2026 is buying at or below a record the source pu
 
 > Also read: [Japan's Miyoshi opens first overseas plant in Johor with RM132 million investment](/blog/miyoshi-johor-oleochemical-rm132m-jobs/)
 
+> Also read: [MIDA's NIS 2026 ends with 428 business matches, two automotive MoUs for local suppliers](/blog/mida-nis-2026-428-business-matching-automotive-mous/)
+
 ## For you
 
 - **A household that buys gold jewellery or small bars from a local dealer:** the Singapore app products do not change your dealer's spread or making charge. Ask your dealer for the buy-back price on the same day you buy, and compare it with the price you paid.

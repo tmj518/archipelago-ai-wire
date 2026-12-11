@@ -125,6 +125,8 @@ The third carrier is the secondhand market. Discs hold resale value in a way tha
 
 > Also read: [Japan's Miyoshi opens first overseas plant in Johor with RM132 million investment](/blog/miyoshi-johor-oleochemical-rm132m-jobs/)
 
+> Also read: [MIDA's NIS 2026 ends with 428 business matches, two automotive MoUs for local suppliers](/blog/mida-nis-2026-428-business-matching-automotive-mous/)
+
 ## For you
 
 - **A Malaysian household with a 4K television:** the disc you buy is imported, so watch local specialist shop listings and online importers for new 4K titles rather than assuming a wide release reaches Malaysia on the same week as the US.
