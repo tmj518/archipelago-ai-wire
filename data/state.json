@@ -1,37 +1,38 @@
 {
-  "lastRun": "2026-12-10T17:38:23.438Z",
+  "lastRun": "2026-12-11T08:56:38.208Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "dosm-digital-dissemination-2026",
-  "runs": 105,
+  "lastArticle": "mida-nis-2026-428-business-matching-automotive-mous",
+  "runs": 106,
   "published": 0,
   "lastUsage": {
-    "calls": 3,
-    "failed": 1,
-    "usd": 0.0074,
-    "promptTokens": 62669,
-    "completionTokens": 1832
+    "calls": 2,
+    "failed": 0,
+    "usd": 0.0106,
+    "promptTokens": 39137,
+    "completionTokens": 4985
   },
-  "lastFinalizedRunId": "48606091691",
+  "lastFinalizedRunId": "48748147981",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "48606091691:1",
+  "lastFinalizedKey": "48748147981:1",
   "finalizedRuns": {
-    "48606091691": {
+    "48748147981": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "48606091691:1"
+      "finalizationKey": "48748147981:1"
     }
   },
   "publishedRunIds": [],
   "lastCommit": null,
   "lastReviewer": {
-    "status": "NOT_RUN"
+    "status": "UNAVAILABLE",
+    "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "NOT_APPLICABLE",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }

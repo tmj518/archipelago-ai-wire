@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-10T17:38:16.048Z",
-  "runId": "48606091691",
+  "at": "2026-12-11T08:50:55.080Z",
+  "runId": "48748147981",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "87c5fc0627beaa4063198d87815a0a3572e68e0e",
+  "executionSha": "cf43fb798c55aff8c40d9eab6cc426844d2eea06",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "104 previous run(s), last 2026-12-10T07:25:14.862Z (FAILED)"
+      "detail": "105 previous run(s), last 2026-12-10T17:38:23.438Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,43 +33,66 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "penang-bridge-fishing-40-angler-cap-llm from /data/directive.json"
+      "detail": "mida-nis-2026-428-business-matching-automotive-mous from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "4 sourced figure(s)"
+      "detail": "7 sourced figure(s)"
     },
     {
       "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/mida-nis-2026-428-business-matching-automotive-mous.md"
+    },
+    {
+      "name": "reviewer",
       "ok": false,
-      "detail": "exit 1: FAILED - Insufficient Balance (request_id: 05ea88a6-c4ed-415e-a092-02175b6994e6)"
+      "detail": "no parseable verdict"
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/mida-nis-2026-428-business-matching-automotive-mous.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
       "ok": true,
-      "detail": "verdict WRITE-FAILED"
+      "detail": "verdict READY_FOR_PUBLISH"
     }
   ],
   "verdict": "FAILED",
   "reasons": [
-    "the writer did not produce penang-bridge-fishing-40-angler-cap-llm.md on attempt 1"
+    "review unavailable and published anyway: no usable reviewer result",
+    "the reviewer did not approve",
+    "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": null,
-  "commit": null,
+  "article": "mida-nis-2026-428-business-matching-automotive-mous",
+  "commit": "119c52d025ab8927dc6a488f25a95228b9920874",
   "publicationStatus": "FAILED",
   "reviewer": {
-    "status": "NOT_RUN"
+    "status": "UNAVAILABLE",
+    "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
-    "calls": 3,
-    "failed": 1,
-    "usd": 0.0074,
-    "promptTokens": 62669,
-    "completionTokens": 1832
+    "calls": 2,
+    "failed": 0,
+    "usd": 0.0106,
+    "promptTokens": 39137,
+    "completionTokens": 4985
   },
   "route": "script",
   "categoryActivity": {
@@ -82,19 +105,28 @@
     "tech-ai": 1
   },
   "uncoveredSections": [],
-  "seconds": 1,
-  "orchestratorVerdict": "WRITE-FAILED",
-  "finalizationKey": "48606091691:1",
-  "finalizedAt": "2026-12-10T17:38:23.438Z",
-  "productionUrl": null,
-  "executionConclusion": "failure",
-  "verifyOutcome": "skipped",
+  "attempts": [
+    {
+      "attempt": 1,
+      "score": null,
+      "verdict": null,
+      "issues": []
+    }
+  ],
+  "qa": null,
+  "seconds": 20,
+  "orchestratorVerdict": "READY_FOR_PUBLISH",
+  "finalizationKey": "48748147981:1",
+  "finalizedAt": "2026-12-11T08:56:38.208Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/mida-nis-2026-428-business-matching-automotive-mous/",
+  "executionConclusion": "success",
+  "verifyOutcome": "failure",
   "liveChecks": {
-    "status": "skipped"
+    "status": "failure"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "NOT_APPLICABLE",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   },
