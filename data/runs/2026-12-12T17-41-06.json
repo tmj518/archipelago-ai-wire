@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-12T09:04:26.088Z",
-  "runId": "48955430609",
+  "at": "2026-12-12T17:40:39.735Z",
+  "runId": "49004965860",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "f56109ba402c239272f283e2cf82a0dfb22e59f9",
+  "executionSha": "77c26d320864713d794402568cad63a679e8ae08",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "107 previous run(s), last 2026-12-12T02:11:56.573Z (FAILED)"
+      "detail": "108 previous run(s), last 2026-12-12T09:10:18.144Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "12 of 25 net-new this week"
+      "detail": "13 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "fednow-intermediaries-us-instant-payments-malaysia-remittance from /data/directive.json"
+      "detail": "singapore-mpox-76-cases-2026-malaysia-travel-clinic from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "2 sourced figure(s)"
+      "detail": "5 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/fednow-intermediaries-us-instant-payments-malaysia-remittance.md"
+      "detail": "draft at /data/drafts/singapore-mpox-76-cases-2026-malaysia-travel-clinic.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/fednow-intermediaries-us-instant-payments-malaysia-remittance.md"
+      "detail": "staged at src/content/blog/singapore-mpox-76-cases-2026-malaysia-travel-clinic.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "fednow-intermediaries-us-instant-payments-malaysia-remittance",
+  "article": "singapore-mpox-76-cases-2026-malaysia-travel-clinic",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -87,11 +87,11 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 4,
+    "calls": 7,
     "failed": 0,
-    "usd": 0.0137,
-    "promptTokens": 69680,
-    "completionTokens": 4985
+    "usd": 0.0578,
+    "promptTokens": 168602,
+    "completionTokens": 11154
   },
   "route": "script",
   "categoryActivity": {
@@ -101,7 +101,7 @@
     "work-education-family": 1,
     "business-opportunities-risks": 2,
     "economy": 0,
-    "tech-ai": 1
+    "tech-ai": 2
   },
   "uncoveredSections": [],
   "attempts": [
@@ -113,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 31
+  "seconds": 27
 }

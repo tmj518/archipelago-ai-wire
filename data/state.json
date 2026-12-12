@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-12T09:10:18.144Z",
+  "lastRun": "2026-12-12T17:46:37.390Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "fednow-intermediaries-us-instant-payments-malaysia-remittance",
-  "runs": 108,
+  "lastArticle": "singapore-mpox-76-cases-2026-malaysia-travel-clinic",
+  "runs": 109,
   "published": 0,
   "lastUsage": {
-    "calls": 4,
+    "calls": 7,
     "failed": 0,
-    "usd": 0.0137,
-    "promptTokens": 69680,
-    "completionTokens": 4985
+    "usd": 0.0578,
+    "promptTokens": 168602,
+    "completionTokens": 11154
   },
-  "lastFinalizedRunId": "48955430609",
+  "lastFinalizedRunId": "49004965860",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "48955430609:1",
+  "lastFinalizedKey": "49004965860:1",
   "finalizedRuns": {
-    "48955430609": {
+    "49004965860": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "48955430609:1"
+      "finalizationKey": "49004965860:1"
     }
   },
   "publishedRunIds": [],

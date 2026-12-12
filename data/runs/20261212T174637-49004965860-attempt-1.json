@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-08T21:12:06Z",
-  "sha": "155a2cc962c7de0db6300b3b3e65100bf76a697c",
-  "run": "48160942458",
+  "at": "2026-12-12T17:46:37Z",
+  "sha": "77c26d320864713d794402568cad63a679e8ae08",
+  "run": "49004965860",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "iseas-malaysia-indonesia-trade-share-stagnation-2026",
-  "commit": "ef04988ac39120bea9a2d3eea1ba6d1cea18fef4",
+  "article": "singapore-mpox-76-cases-2026-malaysia-travel-clinic",
+  "commit": "7e8f4f0f3bd7e45d8bee665e0a097b400698cc0f",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
