@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-11T08:50:55.080Z",
-  "runId": "48748147981",
+  "at": "2026-12-12T02:06:07.477Z",
+  "runId": "48916853886",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "cf43fb798c55aff8c40d9eab6cc426844d2eea06",
+  "executionSha": "0dc03772050094e502b67419fe694fb4b91da67f",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "105 previous run(s), last 2026-12-10T17:38:23.438Z (FAILED)"
+      "detail": "106 previous run(s), last 2026-12-11T08:56:38.208Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "10 of 25 net-new this week"
+      "detail": "11 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "mida-nis-2026-428-business-matching-automotive-mous from /data/directive.json"
+      "detail": "fednow-intermediaries-us-instant-payments-malaysia-cross-border from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "7 sourced figure(s)"
+      "detail": "2 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/mida-nis-2026-428-business-matching-automotive-mous.md"
+      "detail": "draft at /data/drafts/fednow-intermediaries-us-instant-payments-malaysia-cross-border.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/mida-nis-2026-428-business-matching-automotive-mous.md"
+      "detail": "staged at src/content/blog/fednow-intermediaries-us-instant-payments-malaysia-cross-border.md"
     },
     {
       "name": "registry",
@@ -77,8 +77,8 @@
     "the reviewer did not approve",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "mida-nis-2026-428-business-matching-automotive-mous",
-  "commit": "119c52d025ab8927dc6a488f25a95228b9920874",
+  "article": "fednow-intermediaries-us-instant-payments-malaysia-cross-border",
+  "commit": "11fd2382763ba9be43f5c78c8199068fb6a4ceb5",
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
@@ -88,11 +88,11 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 2,
+    "calls": 4,
     "failed": 0,
-    "usd": 0.0106,
-    "promptTokens": 39137,
-    "completionTokens": 4985
+    "usd": 0.0143,
+    "promptTokens": 75308,
+    "completionTokens": 5033
   },
   "route": "script",
   "categoryActivity": {
@@ -100,7 +100,7 @@
     "world": 3,
     "success-cases": 0,
     "work-education-family": 1,
-    "business-opportunities-risks": 1,
+    "business-opportunities-risks": 2,
     "economy": 0,
     "tech-ai": 1
   },
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 20,
+  "seconds": 19,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "48748147981:1",
-  "finalizedAt": "2026-12-11T08:56:38.208Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/mida-nis-2026-428-business-matching-automotive-mous/",
+  "finalizationKey": "48916853886:1",
+  "finalizedAt": "2026-12-12T02:11:56.573Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/fednow-intermediaries-us-instant-payments-malaysia-cross-border/",
   "executionConclusion": "success",
   "verifyOutcome": "failure",
   "liveChecks": {

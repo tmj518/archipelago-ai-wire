@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-08T06:05:03Z",
-  "sha": "efe211da2b6c89473039970b8f8c8565cee81ee2",
-  "run": "47998117968",
+  "at": "2026-12-12T02:11:56Z",
+  "sha": "0dc03772050094e502b67419fe694fb4b91da67f",
+  "run": "48916853886",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "india-bangladesh-ganges-treaty-expiry-malaysia-water",
-  "commit": "b2a34e6bff876e22e555f2946b75a222158482a7",
+  "article": "fednow-intermediaries-us-instant-payments-malaysia-cross-border",
+  "commit": "11fd2382763ba9be43f5c78c8199068fb6a4ceb5",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"

@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-11T08:56:38.208Z",
+  "lastRun": "2026-12-12T02:11:56.573Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "mida-nis-2026-428-business-matching-automotive-mous",
-  "runs": 106,
+  "lastArticle": "fednow-intermediaries-us-instant-payments-malaysia-cross-border",
+  "runs": 107,
   "published": 0,
   "lastUsage": {
-    "calls": 2,
+    "calls": 4,
     "failed": 0,
-    "usd": 0.0106,
-    "promptTokens": 39137,
-    "completionTokens": 4985
+    "usd": 0.0143,
+    "promptTokens": 75308,
+    "completionTokens": 5033
   },
-  "lastFinalizedRunId": "48748147981",
+  "lastFinalizedRunId": "48916853886",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "48748147981:1",
+  "lastFinalizedKey": "48916853886:1",
   "finalizedRuns": {
-    "48748147981": {
+    "48916853886": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "48748147981:1"
+      "finalizationKey": "48916853886:1"
     }
   },
   "publishedRunIds": [],
