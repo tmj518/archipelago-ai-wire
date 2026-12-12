@@ -211,6 +211,8 @@ For readers tracking how Malaysian institutions handle rules that overreach, the
 
 > Also read: [DOSM moves to digital-only publications from 1 June 2026: what it means for data users](/blog/dosm-digital-dissemination-2026/)
 
+> Also read: [Singapore's mpox cases hit a record 76 in 2026, nearly half imported — what Malaysian travellers and clinics should](/blog/singapore-mpox-76-cases-2026-malaysia-travel-clinic/)
+
 ## For you
 
 - **A strata owner who keeps a cat or dog:** ask your JMB in writing which by-law it is relying on and what evidence it holds about your specific animal. A house rule number alone does not meet the standard set on 30 October 2026.

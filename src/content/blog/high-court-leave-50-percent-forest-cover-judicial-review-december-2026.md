@@ -132,6 +132,8 @@ The third carrier is the state government's own land decisions. State authoritie
 
 > Also read: [DOSM moves to digital-only publications from 1 June 2026: what it means for data users](/blog/dosm-digital-dissemination-2026/)
 
+> Also read: [Singapore's mpox cases hit a record 76 in 2026, nearly half imported — what Malaysian travellers and clinics should](/blog/singapore-mpox-76-cases-2026-malaysia-travel-clinic/)
+
 ## For you
 
 - **A household in a hill-slope or flood-prone area:** the case is about whether the tree cover that slows water and holds soil is treated as a legal duty or a policy preference. Follow the 28 December 2026 case management date to see whether the court sets a hearing timetable.
