@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-12T02:11:56.573Z",
+  "lastRun": "2026-12-12T09:10:18.144Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "fednow-intermediaries-us-instant-payments-malaysia-cross-border",
-  "runs": 107,
+  "lastArticle": "fednow-intermediaries-us-instant-payments-malaysia-remittance",
+  "runs": 108,
   "published": 0,
   "lastUsage": {
     "calls": 4,
     "failed": 0,
-    "usd": 0.0143,
-    "promptTokens": 75308,
-    "completionTokens": 5033
+    "usd": 0.0137,
+    "promptTokens": 69680,
+    "completionTokens": 4985
   },
-  "lastFinalizedRunId": "48916853886",
+  "lastFinalizedRunId": "48955430609",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "48916853886:1",
+  "lastFinalizedKey": "48955430609:1",
   "finalizedRuns": {
-    "48916853886": {
+    "48955430609": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "48916853886:1"
+      "finalizationKey": "48955430609:1"
     }
   },
   "publishedRunIds": [],

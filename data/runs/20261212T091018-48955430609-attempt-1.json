@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-08T07:05:38Z",
-  "sha": "3402a946445840b4d6864e75022adc532324e6e3",
-  "run": "48006517023",
+  "at": "2026-12-12T09:10:18Z",
+  "sha": "f56109ba402c239272f283e2cf82a0dfb22e59f9",
+  "run": "48955430609",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "tnb-pantai-substation-fire-power-restoration-bangsar",
-  "commit": "20c490db2114f17129b34e962a7e696f46eccc32",
+  "article": "fednow-intermediaries-us-instant-payments-malaysia-remittance",
+  "commit": "d58a02b4149c961d5950f7024bc8fdeb9e17314e",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"

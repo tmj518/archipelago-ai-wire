@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-12T02:06:07.477Z",
-  "runId": "48916853886",
+  "at": "2026-12-12T09:04:26.088Z",
+  "runId": "48955430609",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "0dc03772050094e502b67419fe694fb4b91da67f",
+  "executionSha": "f56109ba402c239272f283e2cf82a0dfb22e59f9",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "106 previous run(s), last 2026-12-11T08:56:38.208Z (FAILED)"
+      "detail": "107 previous run(s), last 2026-12-12T02:11:56.573Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "11 of 25 net-new this week"
+      "detail": "12 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "fednow-intermediaries-us-instant-payments-malaysia-cross-border from /data/directive.json"
+      "detail": "fednow-intermediaries-us-instant-payments-malaysia-remittance from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/fednow-intermediaries-us-instant-payments-malaysia-cross-border.md"
+      "detail": "draft at /data/drafts/fednow-intermediaries-us-instant-payments-malaysia-remittance.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/fednow-intermediaries-us-instant-payments-malaysia-cross-border.md"
+      "detail": "staged at src/content/blog/fednow-intermediaries-us-instant-payments-malaysia-remittance.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "fednow-intermediaries-us-instant-payments-malaysia-cross-border",
+  "article": "fednow-intermediaries-us-instant-payments-malaysia-remittance",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -89,14 +89,14 @@
   "usage": {
     "calls": 4,
     "failed": 0,
-    "usd": 0.0143,
-    "promptTokens": 75308,
-    "completionTokens": 5033
+    "usd": 0.0137,
+    "promptTokens": 69680,
+    "completionTokens": 4985
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 4,
-    "world": 3,
+    "world": 4,
     "success-cases": 0,
     "work-education-family": 1,
     "business-opportunities-risks": 2,
@@ -113,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 19
+  "seconds": 31
 }
