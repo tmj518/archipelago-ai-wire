@@ -152,6 +152,8 @@ The fourth carrier is the market for local integration work. Firms that write th
 
 > Also read: [Malaysia to run two sovereign AI systems, one US-backed and one Chinese, after Washington's push](/blog/malaysia-two-sovereign-ai-systems-us-china/)
 
+> Also read: [US instant payments open to intermediaries: what it means for Malaysia's cross-border transfers](/blog/fednow-intermediaries-us-instant-payments-malaysia-remittance/)
+
 ## For you
 
 - **A Malaysian SME owner about to install an AI assistant:** ask the vendor, in writing, for the default state of every autonomous behaviour and for the log of outbound requests. If the answer is a dashboard you do not control, you do not have a log.

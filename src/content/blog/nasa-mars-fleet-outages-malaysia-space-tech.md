@@ -144,6 +144,8 @@ The fourth carrier is data reliability for Malaysian users of satellite services
 
 > Also read: [Malaysia to run two sovereign AI systems, one US-backed and one Chinese, after Washington's push](/blog/malaysia-two-sovereign-ai-systems-us-china/)
 
+> Also read: [US instant payments open to intermediaries: what it means for Malaysia's cross-border transfers](/blog/fednow-intermediaries-us-instant-payments-malaysia-remittance/)
+
 ## For you
 
 - **A student choosing an engineering degree:** radio frequency, control systems and scheduling software are the skills that keep a spacecraft talking. They are also skills that pay in terrestrial telecommunications, so the degree does not depend on the space market alone.
