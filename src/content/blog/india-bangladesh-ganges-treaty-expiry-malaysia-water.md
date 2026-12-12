@@ -145,6 +145,8 @@ The honest limit: the treaty's expiry changes no price today. It removes a rule.
 
 **What would change my mind.** A signed renewal before 12 December 2026 would remove the uncertainty entirely. A published dry-season allocation for the 1 January to 31 June window would show whether the practical split changed. And Malaysian import data showing rice and garment volumes and prices from South Asia holding steady through the next two quarters would show the channel is thinner than the geography suggests. Any of those three would move this from a directional warning to a non-event.
 
+> Also read: [FedNow opens to intermediaries: what it means for Malaysian banks and remittances](/blog/fednow-intermediaries-us-instant-payments-malaysia-cross-border/)
+
 ## For you
 
 - **A household buying rice:** the treaty changes no shelf price this week. The step that reaches the bill is a weaker South Asian harvest raising the regional market price that Malaysian importers pay, so watch the price of imported rice varieties over the next two quarters rather than this month.
