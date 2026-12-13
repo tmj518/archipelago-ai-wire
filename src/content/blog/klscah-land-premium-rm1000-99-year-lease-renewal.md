@@ -165,6 +165,8 @@ The implied administrative charge of RM860 is a residual: the report states the 
 
 > Also read: [Over half of Malaysian scam victims are cheated again — and the bill can run to RM19.7 billion](/blog/malaysia-scam-repeat-victimisation-53-percent-rm19-7-billion/)
 
+> Also read: [Diesel subsidy widened to Sabah mosques, churches and charities, with enforcement allowance rising to RM300 a month](/blog/skds-diesel-subsidy-welfare-charities-sabah-2026/)
+
 ## For you
 
 - **A leasehold property owner in Kuala Lumpur:** the premium on your renewal is an assessed figure, and the assessment depends on the land-use category recorded for your land. Check the category on your title before you negotiate, because the category is the lever this case turned.

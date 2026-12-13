@@ -121,6 +121,8 @@ Readers tracking how movement rules change costs for Malaysian households have s
 
 > Also read: [Over half of Malaysian scam victims are cheated again — and the bill can run to RM19.7 billion](/blog/malaysia-scam-repeat-victimisation-53-percent-rm19-7-billion/)
 
+> Also read: [Diesel subsidy widened to Sabah mosques, churches and charities, with enforcement allowance rising to RM300 a month](/blog/skds-diesel-subsidy-welfare-charities-sabah-2026/)
+
 ## For you
 
 - **A household hosting relatives from India:** a visit that ends by 31 December 2026 sits inside the exemption; a visit from 1 January 2027 needs an application lodged on MyVISA from 1 December 2026, and the fee is non-refundable even if the plan changes.
