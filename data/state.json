@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-12T17:46:37.390Z",
+  "lastRun": "2026-12-13T07:22:41.605Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "singapore-mpox-76-cases-2026-malaysia-travel-clinic",
-  "runs": 109,
+  "lastArticle": "skds-diesel-subsidy-welfare-charities-sabah-2026",
+  "runs": 110,
   "published": 0,
   "lastUsage": {
-    "calls": 7,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0578,
-    "promptTokens": 168602,
-    "completionTokens": 11154
+    "usd": 0.0168,
+    "promptTokens": 39042,
+    "completionTokens": 5679
   },
-  "lastFinalizedRunId": "49004965860",
+  "lastFinalizedRunId": "49080783336",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "49004965860:1",
+  "lastFinalizedKey": "49080783336:1",
   "finalizedRuns": {
-    "49004965860": {
+    "49080783336": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "49004965860:1"
+      "finalizationKey": "49080783336:1"
     }
   },
   "publishedRunIds": [],

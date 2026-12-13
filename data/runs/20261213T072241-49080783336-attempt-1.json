@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-09T03:15:29Z",
-  "sha": "be3487507d95d9b6f9f26619f2f9f840de3b44ba",
-  "run": "48218434830",
+  "at": "2026-12-13T07:22:41Z",
+  "sha": "4444fa49d1d7319c5e23fcd0d28b7d342c8d173d",
+  "run": "49080783336",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "high-court-leave-50-percent-forest-cover-judicial-review-december-2026",
-  "commit": "15e6a1bd4d27060d0e8e356c319d6906d83ed1e2",
+  "article": "skds-diesel-subsidy-welfare-charities-sabah-2026",
+  "commit": "40a9cae7fdb67b5893596db159a4dc3f11bf64ce",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"

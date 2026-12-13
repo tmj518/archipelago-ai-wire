@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-12T17:40:39.735Z",
-  "runId": "49004965860",
+  "at": "2026-12-13T07:16:48.326Z",
+  "runId": "49080783336",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "77c26d320864713d794402568cad63a679e8ae08",
+  "executionSha": "4444fa49d1d7319c5e23fcd0d28b7d342c8d173d",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "108 previous run(s), last 2026-12-12T09:10:18.144Z (FAILED)"
+      "detail": "109 previous run(s), last 2026-12-12T17:46:37.390Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "13 of 25 net-new this week"
+      "detail": "14 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "singapore-mpox-76-cases-2026-malaysia-travel-clinic from /data/directive.json"
+      "detail": "skds-diesel-subsidy-welfare-charities-sabah-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "5 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/singapore-mpox-76-cases-2026-malaysia-travel-clinic.md"
+      "detail": "draft at /data/drafts/skds-diesel-subsidy-welfare-charities-sabah-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/singapore-mpox-76-cases-2026-malaysia-travel-clinic.md"
+      "detail": "staged at src/content/blog/skds-diesel-subsidy-welfare-charities-sabah-2026.md"
     },
     {
       "name": "registry",
@@ -77,8 +77,8 @@
     "the reviewer did not approve",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "singapore-mpox-76-cases-2026-malaysia-travel-clinic",
-  "commit": "7e8f4f0f3bd7e45d8bee665e0a097b400698cc0f",
+  "article": "skds-diesel-subsidy-welfare-charities-sabah-2026",
+  "commit": "40a9cae7fdb67b5893596db159a4dc3f11bf64ce",
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
@@ -88,15 +88,15 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 7,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0578,
-    "promptTokens": 168602,
-    "completionTokens": 11154
+    "usd": 0.0168,
+    "promptTokens": 39042,
+    "completionTokens": 5679
   },
   "route": "script",
   "categoryActivity": {
-    "malaysia-impact": 4,
+    "malaysia-impact": 5,
     "world": 4,
     "success-cases": 0,
     "work-education-family": 1,
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 27,
+  "seconds": 22,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "49004965860:1",
-  "finalizedAt": "2026-12-12T17:46:37.390Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/singapore-mpox-76-cases-2026-malaysia-travel-clinic/",
+  "finalizationKey": "49080783336:1",
+  "finalizedAt": "2026-12-13T07:22:41.605Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/skds-diesel-subsidy-welfare-charities-sabah-2026/",
   "executionConclusion": "success",
   "verifyOutcome": "failure",
   "liveChecks": {
