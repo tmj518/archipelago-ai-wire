@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-14T07:27:02.096Z",
+  "lastRun": "2026-12-14T18:28:20.476Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "penang-paya-terubong-landslide-slope-stabilisation-april-2027",
-  "runs": 112,
+  "lastArticle": "penang-high-rise-fire-hazard-notices-133-47-condos-2026",
+  "runs": 113,
   "published": 0,
   "lastUsage": {
-    "calls": 4,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0163,
-    "promptTokens": 51160,
-    "completionTokens": 7353
+    "usd": 0.0287,
+    "promptTokens": 49385,
+    "completionTokens": 13978
   },
-  "lastFinalizedRunId": "49234170241",
+  "lastFinalizedRunId": "49358900309",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "49234170241:1",
+  "lastFinalizedKey": "49358900309:1",
   "finalizedRuns": {
-    "49234170241": {
+    "49358900309": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "49234170241:1"
+      "finalizationKey": "49358900309:1"
     }
   },
   "publishedRunIds": [],

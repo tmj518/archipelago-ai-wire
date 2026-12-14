@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-10T07:25:14Z",
-  "sha": "73734ee9f634a6a790ed6c7ef839afaeb826fef6",
-  "run": "48494267358",
+  "at": "2026-12-14T18:28:20Z",
+  "sha": "23a634f627b1c75956f0f6c5d14dcba09e52bbfb",
+  "run": "49358900309",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "dosm-digital-dissemination-2026",
-  "commit": "edf97f615c7fafa5ba99f974ccca4ef52eea4250",
+  "article": "penang-high-rise-fire-hazard-notices-133-47-condos-2026",
+  "commit": "4cfe10eebaad8e154dcac6c77d79a9d423732f2e",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"

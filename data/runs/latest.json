@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-14T07:21:14.809Z",
-  "runId": "49234170241",
+  "at": "2026-12-14T18:22:13.160Z",
+  "runId": "49358900309",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "c112b0c79b02d9570ecab1880a758227fda139dd",
+  "executionSha": "23a634f627b1c75956f0f6c5d14dcba09e52bbfb",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "111 previous run(s), last 2026-12-14T00:33:26.262Z (FAILED)"
+      "detail": "112 previous run(s), last 2026-12-14T07:27:02.096Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "1 of 25 net-new this week"
+      "detail": "2 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "penang-paya-terubong-landslide-slope-stabilisation-april-2027 from /data/directive.json"
+      "detail": "penang-high-rise-fire-hazard-notices-133-47-condos-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/penang-paya-terubong-landslide-slope-stabilisation-april-2027.md"
+      "detail": "draft at /data/drafts/penang-high-rise-fire-hazard-notices-133-47-condos-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/penang-paya-terubong-landslide-slope-stabilisation-april-2027.md"
+      "detail": "staged at src/content/blog/penang-high-rise-fire-hazard-notices-133-47-condos-2026.md"
     },
     {
       "name": "registry",
@@ -77,8 +77,8 @@
     "the reviewer did not approve",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "penang-paya-terubong-landslide-slope-stabilisation-april-2027",
-  "commit": "a051c0c163e2c7379931a8be7758fb4d748b9502",
+  "article": "penang-high-rise-fire-hazard-notices-133-47-condos-2026",
+  "commit": "4cfe10eebaad8e154dcac6c77d79a9d423732f2e",
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
@@ -88,15 +88,15 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 4,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0163,
-    "promptTokens": 51160,
-    "completionTokens": 7353
+    "usd": 0.0287,
+    "promptTokens": 49385,
+    "completionTokens": 13978
   },
   "route": "script",
   "categoryActivity": {
-    "malaysia-impact": 0,
+    "malaysia-impact": 1,
     "world": 0,
     "success-cases": 0,
     "work-education-family": 0,
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 27,
+  "seconds": 37,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "49234170241:1",
-  "finalizedAt": "2026-12-14T07:27:02.096Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/penang-paya-terubong-landslide-slope-stabilisation-april-2027/",
+  "finalizationKey": "49358900309:1",
+  "finalizedAt": "2026-12-14T18:28:20.476Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/penang-high-rise-fire-hazard-notices-133-47-condos-2026/",
   "executionConclusion": "success",
   "verifyOutcome": "failure",
   "liveChecks": {
