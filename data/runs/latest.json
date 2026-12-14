@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-13T07:16:48.326Z",
-  "runId": "49080783336",
+  "at": "2026-12-14T00:27:31.423Z",
+  "runId": "49184886863",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "4444fa49d1d7319c5e23fcd0d28b7d342c8d173d",
+  "executionSha": "311b020d9fe224d6e9677c1204a3bb988d391cf9",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "109 previous run(s), last 2026-12-12T17:46:37.390Z (FAILED)"
+      "detail": "110 previous run(s), last 2026-12-13T07:22:41.605Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "14 of 25 net-new this week"
+      "detail": "0 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "skds-diesel-subsidy-welfare-charities-sabah-2026 from /data/directive.json"
+      "detail": "bank-negara-cash-in-circulation-qr-payments-2025 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "7 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/skds-diesel-subsidy-welfare-charities-sabah-2026.md"
+      "detail": "draft at /data/drafts/bank-negara-cash-in-circulation-qr-payments-2025.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/skds-diesel-subsidy-welfare-charities-sabah-2026.md"
+      "detail": "staged at src/content/blog/bank-negara-cash-in-circulation-qr-payments-2025.md"
     },
     {
       "name": "registry",
@@ -77,8 +77,8 @@
     "the reviewer did not approve",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "skds-diesel-subsidy-welfare-charities-sabah-2026",
-  "commit": "40a9cae7fdb67b5893596db159a4dc3f11bf64ce",
+  "article": "bank-negara-cash-in-circulation-qr-payments-2025",
+  "commit": "e077419ae445046f4ac94fe33c512b6b34d44469",
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
@@ -88,21 +88,21 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0168,
-    "promptTokens": 39042,
-    "completionTokens": 5679
+    "usd": 0.0215,
+    "promptTokens": 51945,
+    "completionTokens": 6828
   },
   "route": "script",
   "categoryActivity": {
-    "malaysia-impact": 5,
-    "world": 4,
+    "malaysia-impact": 0,
+    "world": 0,
     "success-cases": 0,
-    "work-education-family": 1,
-    "business-opportunities-risks": 2,
+    "work-education-family": 0,
+    "business-opportunities-risks": 0,
     "economy": 0,
-    "tech-ai": 2
+    "tech-ai": 0
   },
   "uncoveredSections": [],
   "attempts": [
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 22,
+  "seconds": 24,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "49080783336:1",
-  "finalizedAt": "2026-12-13T07:22:41.605Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/skds-diesel-subsidy-welfare-charities-sabah-2026/",
+  "finalizationKey": "49184886863:1",
+  "finalizedAt": "2026-12-14T00:33:26.262Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/bank-negara-cash-in-circulation-qr-payments-2025/",
   "executionConclusion": "success",
   "verifyOutcome": "failure",
   "liveChecks": {

@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-09T09:10:07Z",
-  "sha": "6587b6bfc16eed1b87484387f636ed3c25a61056",
-  "run": "48266594011",
+  "at": "2026-12-14T00:33:26Z",
+  "sha": "311b020d9fe224d6e9677c1204a3bb988d391cf9",
+  "run": "49184886863",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "malaysia-two-sovereign-ai-systems-us-china",
-  "commit": "e520611de627d9bdf5be396fa0518f9c7747f41f",
+  "article": "bank-negara-cash-in-circulation-qr-payments-2025",
+  "commit": "e077419ae445046f4ac94fe33c512b6b34d44469",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
