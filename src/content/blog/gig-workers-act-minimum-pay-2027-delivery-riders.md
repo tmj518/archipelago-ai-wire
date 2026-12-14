@@ -133,6 +133,8 @@ There is a fourth carrier, and it is the one a rider should watch most closely: 
 
 **What would change my mind.** A published rate, a stated unit (per delivery, per hour, or per distance), an effective date, and a named enforcement body would move this from directional to priced. So would a statement from Grab or Foodpanda on how they intend to meet a floor, or a government paper setting out who bears the cost. If the finalised method turns out to be a per-hour floor rather than a per-delivery floor, the effect on a rider's income in a slow week is materially different from the effect described here, and this piece would need rewriting rather than updating.
 
+> Also read: [Penang Bomba issued 133 fire-hazard notices to 47 condos and apartments this year — 21 still unresolved and sent for](/blog/penang-high-rise-fire-hazard-notices-133-47-condos-2026/)
+
 ## For you
 
 - **A full-time delivery rider:** the number to watch is the unit the floor is set on. A per-delivery floor lifts a busy week; a per-hour floor lifts a slow one. Until the rate and the unit are published, treat any figure circulating on rider group chats as unconfirmed.

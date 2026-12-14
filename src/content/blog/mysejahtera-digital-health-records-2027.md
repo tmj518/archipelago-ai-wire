@@ -148,6 +148,8 @@ The third carrier is the organ donor pledge. A digital pledge inside a health ap
 
 > Also read: [RM225 million in research funds sat idle for two decades — what it means for Malaysia's R&D target](/blog/pac-unused-research-funds-rm225m-rm183m-rd-spending/)
 
+> Also read: [Penang Bomba issued 133 fire-hazard notices to 47 condos and apartments this year — 21 still unresolved and sent for](/blog/penang-high-rise-fire-hazard-notices-133-47-condos-2026/)
+
 ## For you
 
 - **A patient with a chronic condition:** open MySejahtera before your next appointment and check whether your prescription list matches what you are actually taking. If a clinic is not on the network, carry your last prescription slip; the app cannot show what was never entered.
