@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-10T02:16:40Z",
-  "sha": "aa21f7d69f5cb1f011aa24f92d38e6f303817c2c",
-  "run": "48454033820",
+  "at": "2026-12-14T07:27:02Z",
+  "sha": "c112b0c79b02d9570ecab1880a758227fda139dd",
+  "run": "49234170241",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "perak-media-rm600-incentive-ai-integrity-2026",
-  "commit": "2164981bcd43bcb2419317f04adabe81e0e14f1e",
+  "article": "penang-paya-terubong-landslide-slope-stabilisation-april-2027",
+  "commit": "a051c0c163e2c7379931a8be7758fb4d748b9502",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"

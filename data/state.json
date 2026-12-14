@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-14T00:33:26.262Z",
+  "lastRun": "2026-12-14T07:27:02.096Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "bank-negara-cash-in-circulation-qr-payments-2025",
-  "runs": 111,
+  "lastArticle": "penang-paya-terubong-landslide-slope-stabilisation-april-2027",
+  "runs": 112,
   "published": 0,
   "lastUsage": {
-    "calls": 3,
+    "calls": 4,
     "failed": 0,
-    "usd": 0.0215,
-    "promptTokens": 51945,
-    "completionTokens": 6828
+    "usd": 0.0163,
+    "promptTokens": 51160,
+    "completionTokens": 7353
   },
-  "lastFinalizedRunId": "49184886863",
+  "lastFinalizedRunId": "49234170241",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "49184886863:1",
+  "lastFinalizedKey": "49234170241:1",
   "finalizedRuns": {
-    "49184886863": {
+    "49234170241": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "49184886863:1"
+      "finalizationKey": "49234170241:1"
     }
   },
   "publishedRunIds": [],

@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-14T00:27:31.423Z",
-  "runId": "49184886863",
+  "at": "2026-12-14T07:21:14.809Z",
+  "runId": "49234170241",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "311b020d9fe224d6e9677c1204a3bb988d391cf9",
+  "executionSha": "c112b0c79b02d9570ecab1880a758227fda139dd",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "110 previous run(s), last 2026-12-13T07:22:41.605Z (FAILED)"
+      "detail": "111 previous run(s), last 2026-12-14T00:33:26.262Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "0 of 25 net-new this week"
+      "detail": "1 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "bank-negara-cash-in-circulation-qr-payments-2025 from /data/directive.json"
+      "detail": "penang-paya-terubong-landslide-slope-stabilisation-april-2027 from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/bank-negara-cash-in-circulation-qr-payments-2025.md"
+      "detail": "draft at /data/drafts/penang-paya-terubong-landslide-slope-stabilisation-april-2027.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/bank-negara-cash-in-circulation-qr-payments-2025.md"
+      "detail": "staged at src/content/blog/penang-paya-terubong-landslide-slope-stabilisation-april-2027.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "bank-negara-cash-in-circulation-qr-payments-2025",
+  "article": "penang-paya-terubong-landslide-slope-stabilisation-april-2027",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -87,11 +87,11 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 3,
+    "calls": 4,
     "failed": 0,
-    "usd": 0.0215,
-    "promptTokens": 51945,
-    "completionTokens": 6828
+    "usd": 0.0163,
+    "promptTokens": 51160,
+    "completionTokens": 7353
   },
   "route": "script",
   "categoryActivity": {
@@ -99,8 +99,8 @@
     "world": 0,
     "success-cases": 0,
     "work-education-family": 0,
+    "economy": 1,
     "business-opportunities-risks": 0,
-    "economy": 0,
     "tech-ai": 0
   },
   "uncoveredSections": [],
@@ -113,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 24
+  "seconds": 27
 }
