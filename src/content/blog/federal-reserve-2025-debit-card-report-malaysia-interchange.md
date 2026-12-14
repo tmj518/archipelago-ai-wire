@@ -119,6 +119,8 @@ For a reader who wants the wider picture of how a US financial regulator's decis
 
 **What would change my mind.** A published Malaysian document — from Bank Negara Malaysia, a payments industry body, or a network — that sets out debit card interchange or merchant discount rates on a recurring schedule would remove the premise that Malaysia lacks a benchmark. Equally, a passage in the Federal Reserve Board report itself that publishes a specific fee rate would let this article compare numbers rather than structures. Neither was in the material retrieved, so neither is asserted here.
 
+> Also read: [Bank Negara says cash must stay as QR payments double to three billion in 2025](/blog/bank-negara-cash-in-circulation-qr-payments-2025/)
+
 ## For you
 
 - **A small merchant who accepts cards:** ask your acquiring bank for the split between interchange, network fee and bank margin inside your merchant discount rate. The US report exists because a central bank decided the components should be visible; asking for the components is the step you control.
