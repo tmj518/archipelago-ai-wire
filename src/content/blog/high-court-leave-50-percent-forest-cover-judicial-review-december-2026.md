@@ -134,6 +134,8 @@ The third carrier is the state government's own land decisions. State authoritie
 
 > Also read: [Singapore's mpox cases hit a record 76 in 2026, nearly half imported — what Malaysian travellers and clinics should](/blog/singapore-mpox-76-cases-2026-malaysia-travel-clinic/)
 
+> Also read: [Penang landslide site: slope stabilisation to finish by April 2027, says state](/blog/penang-paya-terubong-landslide-slope-stabilisation-april-2027/)
+
 ## For you
 
 - **A household in a hill-slope or flood-prone area:** the case is about whether the tree cover that slows water and holds soil is treated as a legal duty or a policy preference. Follow the 28 December 2026 case management date to see whether the court sets a hearing timetable.

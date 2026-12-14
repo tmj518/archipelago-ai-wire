@@ -213,6 +213,8 @@ For readers tracking how Malaysian institutions handle rules that overreach, the
 
 > Also read: [Singapore's mpox cases hit a record 76 in 2026, nearly half imported — what Malaysian travellers and clinics should](/blog/singapore-mpox-76-cases-2026-malaysia-travel-clinic/)
 
+> Also read: [Penang landslide site: slope stabilisation to finish by April 2027, says state](/blog/penang-paya-terubong-landslide-slope-stabilisation-april-2027/)
+
 ## For you
 
 - **A strata owner who keeps a cat or dog:** ask your JMB in writing which by-law it is relying on and what evidence it holds about your specific animal. A house rule number alone does not meet the standard set on 30 October 2026.
