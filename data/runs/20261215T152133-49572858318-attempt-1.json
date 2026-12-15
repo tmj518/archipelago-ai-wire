@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-11T08:56:38Z",
-  "sha": "cf43fb798c55aff8c40d9eab6cc426844d2eea06",
-  "run": "48748147981",
+  "at": "2026-12-15T15:21:33Z",
+  "sha": "b43f059995057e0f6af918019657c5f4bf90749b",
+  "run": "49572858318",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "mida-nis-2026-428-business-matching-automotive-mous",
-  "commit": "119c52d025ab8927dc6a488f25a95228b9920874",
+  "article": "sarawak-h2biscus-hydrogen-korean-backers-withdraw",
+  "commit": "e202fb649122ae5d762325ad0906839c7471a228",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"

@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-15T13:39:18.832Z",
-  "runId": "49552868584",
+  "at": "2026-12-15T15:15:41.003Z",
+  "runId": "49572858318",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "b9ada4d18cbddb6dd68048c4980c9c6ee8f57b2e",
+  "executionSha": "b43f059995057e0f6af918019657c5f4bf90749b",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "113 previous run(s), last 2026-12-14T18:28:20.476Z (FAILED)"
+      "detail": "114 previous run(s), last 2026-12-15T13:40:27.381Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "sarawak-h2ornbill-cancelled-sumitomo-hydrogen-export-hub from /data/directive.json"
+      "detail": "sarawak-h2biscus-hydrogen-korean-backers-withdraw from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "8 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/sarawak-h2ornbill-cancelled-sumitomo-hydrogen-export-hub.md"
+      "detail": "draft at /data/drafts/sarawak-h2biscus-hydrogen-korean-backers-withdraw.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,17 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/sarawak-h2ornbill-cancelled-sumitomo-hydrogen-export-hub.md"
+      "detail": "staged at src/content/blog/sarawak-h2biscus-hydrogen-korean-backers-withdraw.md"
     },
     {
-      "name": "publish",
-      "ok": false,
-      "detail": "rolled back after the gate: 3R review                              race, religion or roy"
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
@@ -69,25 +74,24 @@
   "verdict": "READY_FOR_PUBLISH",
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
-    "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: 3R review                              race, religion or roy"
+    "the reviewer did not approve"
   ],
-  "article": null,
+  "article": "sarawak-h2biscus-hydrogen-korean-backers-withdraw",
   "commit": null,
-  "publicationStatus": "NOT_STAGED",
+  "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
-    "calls": 2,
+    "calls": 4,
     "failed": 0,
-    "usd": 0.0177,
-    "promptTokens": 40424,
-    "completionTokens": 6201
+    "usd": 0.0213,
+    "promptTokens": 72721,
+    "completionTokens": 6712
   },
   "route": "script",
   "categoryActivity": {
@@ -109,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 24
+  "seconds": 19
 }
