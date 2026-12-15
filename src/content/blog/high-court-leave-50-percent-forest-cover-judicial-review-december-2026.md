@@ -136,6 +136,8 @@ The third carrier is the state government's own land decisions. State authoritie
 
 > Also read: [Penang landslide site: slope stabilisation to finish by April 2027, says state](/blog/penang-paya-terubong-landslide-slope-stabilisation-april-2027/)
 
+> Also read: [Sarawak's H2biscus hydrogen project loses Korean backers after subsidy failure](/blog/sarawak-h2biscus-hydrogen-korean-backers-withdraw/)
+
 ## For you
 
 - **A household in a hill-slope or flood-prone area:** the case is about whether the tree cover that slows water and holds soil is treated as a legal duty or a policy preference. Follow the 28 December 2026 case management date to see whether the court sets a hearing timetable.
