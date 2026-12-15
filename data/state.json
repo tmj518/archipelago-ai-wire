@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-14T18:28:20.476Z",
+  "lastRun": "2026-12-15T13:40:27.381Z",
   "lastVerdict": "FAILED",
   "lastArticle": "penang-high-rise-fire-hazard-notices-133-47-condos-2026",
-  "runs": 113,
+  "runs": 114,
   "published": 0,
   "lastUsage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0287,
-    "promptTokens": 49385,
-    "completionTokens": 13978
+    "usd": 0.0177,
+    "promptTokens": 40424,
+    "completionTokens": 6201
   },
-  "lastFinalizedRunId": "49358900309",
+  "lastFinalizedRunId": "49552868584",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "49358900309:1",
+  "lastFinalizedKey": "49552868584:1",
   "finalizedRuns": {
-    "49358900309": {
+    "49552868584": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "49358900309:1"
+      "finalizationKey": "49552868584:1"
     }
   },
   "publishedRunIds": [],
@@ -28,7 +28,7 @@
     "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",

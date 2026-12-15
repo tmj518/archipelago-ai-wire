@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-14T18:22:13.160Z",
-  "runId": "49358900309",
+  "at": "2026-12-15T13:39:18.832Z",
+  "runId": "49552868584",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "23a634f627b1c75956f0f6c5d14dcba09e52bbfb",
+  "executionSha": "b9ada4d18cbddb6dd68048c4980c9c6ee8f57b2e",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "112 previous run(s), last 2026-12-14T07:27:02.096Z (FAILED)"
+      "detail": "113 previous run(s), last 2026-12-14T18:28:20.476Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "2 of 25 net-new this week"
+      "detail": "3 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "penang-high-rise-fire-hazard-notices-133-47-condos-2026 from /data/directive.json"
+      "detail": "sarawak-h2ornbill-cancelled-sumitomo-hydrogen-export-hub from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "7 sourced figure(s)"
+      "detail": "8 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/penang-high-rise-fire-hazard-notices-133-47-condos-2026.md"
+      "detail": "draft at /data/drafts/sarawak-h2ornbill-cancelled-sumitomo-hydrogen-export-hub.md"
     },
     {
       "name": "reviewer",
@@ -53,17 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/penang-high-rise-fire-hazard-notices-133-47-condos-2026.md"
+      "detail": "staged at src/content/blog/sarawak-h2ornbill-cancelled-sumitomo-hydrogen-export-hub.md"
     },
     {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
-    },
-    {
-      "name": "inbound links",
-      "ok": true,
-      "detail": "2 older article(s) now link here"
+      "name": "publish",
+      "ok": false,
+      "detail": "rolled back after the gate: 3R review                              race, religion or roy"
     },
     {
       "name": "state written",
@@ -75,31 +70,32 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
+    "the staged article failed qa-check as a published file: 3R review                              race, religion or roy",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "penang-high-rise-fire-hazard-notices-133-47-condos-2026",
-  "commit": "4cfe10eebaad8e154dcac6c77d79a9d423732f2e",
+  "article": null,
+  "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "usage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0287,
-    "promptTokens": 49385,
-    "completionTokens": 13978
+    "usd": 0.0177,
+    "promptTokens": 40424,
+    "completionTokens": 6201
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 1,
     "world": 0,
     "success-cases": 0,
-    "work-education-family": 0,
+    "work-education-family": 1,
     "economy": 1,
     "business-opportunities-risks": 0,
     "tech-ai": 0
@@ -114,15 +110,15 @@
     }
   ],
   "qa": null,
-  "seconds": 37,
+  "seconds": 24,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "49358900309:1",
-  "finalizedAt": "2026-12-14T18:28:20.476Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/penang-high-rise-fire-hazard-notices-133-47-condos-2026/",
-  "executionConclusion": "success",
-  "verifyOutcome": "failure",
+  "finalizationKey": "49552868584:1",
+  "finalizedAt": "2026-12-15T13:40:27.381Z",
+  "productionUrl": null,
+  "executionConclusion": "failure",
+  "verifyOutcome": "skipped",
   "liveChecks": {
-    "status": "failure"
+    "status": "skipped"
   },
   "recording": {
     "rejectionReport": "RECORDED",
