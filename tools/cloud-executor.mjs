@@ -243,6 +243,34 @@ function recordFeedback(entry) {
  * The layout already renders the title as the page's only h1, and the writer emits another at the top of
  * the body - two h1 elements on every article, which tells Google two different things about the page.
  */
+
+/*
+ * Every article carries the links it was built from.
+ *
+ * Eleven articles in five days cited their documents in prose and linked to none of them - no reader
+ * could check a claim and no crawler had a reason to treat the page as reporting. The writer is asked
+ * for links; this guarantees them: if the draft came back with fewer than three external links, the
+ * documents research actually fetched are appended as a numbered Sources section. Real URLs from the
+ * run's own record, never invented.
+ */
+function ensureSourceLinks(markdown, directive) {
+  const body = markdown;
+  const have = (body.match(/\]\(https?:\/\//g) ?? []).length;
+  if (have >= 3) return markdown;
+  const fetched = (directive?._research?.fetched ?? []).filter((f) => f && /^https?:\/\//.test(String(f.url)));
+  const seen = new Set();
+  const links = [];
+  for (const f of fetched) {
+    if (seen.has(f.url)) continue;
+    seen.add(f.url);
+    const name = String(f.file ?? f.url).split("/").pop().replace(/\.(html?|pdf)$/i, "").replace(/[-_]+/g, " ");
+    links.push(`- [${name}](${f.url})`);
+    if (links.length >= 5) break;
+  }
+  if (links.length < 3) return markdown;
+  return `${markdown.trimEnd()}\n\n## Sources\n\n${links.join("\n")}\n`;
+}
+
 function stripLeadingH1(html) {
   return String(html ?? "").replace(/^\s*<h1[^>]*>[\s\S]*?<\/h1>\s*/, "");
 }
@@ -529,7 +557,7 @@ ${RULES}
 ${readershipBrief() ? readershipBrief() + "\n\n" : ""}${recentLessons() ? recentLessons() + "\n\n" : ""}${linkableArticles() ? linkableArticles() + "\n\n" : ""}THE FIGURES - these are the only numbers you may use:
 ${JSON.stringify(sourced, null, 2)}
 
-THE BIBLIOGRAPHY - cite these, and only these, in the sources field:
+THE DOCUMENTS THIS RUN FETCHED - link to them inline where you use a fact from them (at least three)\n${(directive._research?.fetched ?? []).slice(0, 8).map((f) => `- ${f.url}`).join("\n")}\n\nTHE BIBLIOGRAPHY - cite these, and only these, in the sources field:
 ${JSON.stringify(directive.sources ?? [], null, 2)}
 
 ${examples.length ? `TWO PUBLISHED ARTICLES, for the shape only. Copy the form, the section order, the
@@ -1156,7 +1184,7 @@ async function assembleFaq(article) {
   if (previous && Number(previous) !== assigned) {
     console.log(`  number    : the draft said #${previous}, the collection needs #${assigned} - assigned #${assigned}`);
   }
-  writeFileSync(outFile, stripLeadingH1(withNumber), "utf8");
+  writeFileSync(outFile, stripLeadingH1(ensureSourceLinks(withNumber, directive)), "utf8");
   try {
     const tf = readFileSync(outFile, "utf8");
     const tv = /^information_gain:[^\n]*/m.exec(tf)?.[0] ?? "(absent)";

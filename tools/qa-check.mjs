@@ -161,7 +161,7 @@ function check(file) {
   {
     const ext = (body.match(/\]\(https?:\/\//g) || []).length;
     const int = (body.match(/\]\(\/(blog|topic|category)\//g) || []).length;
-    if (ext < 3 || int < 2) add("warn", "LINK_DENSITY", `${ext} external, ${int} internal link(s); want 3+ and 2+`);
+    if (ext < 3 || int < 2) add("block", "LINK_DENSITY", `${ext} external, ${int} internal link(s); want 3+ and 2+ - the executor appends the fetched sources when the draft has fewer`);
   }
 
   const fmLine = (key) => new RegExp(`^${key}:\\s*(.+)$`, "m").exec(fm)?.[1]?.trim();
