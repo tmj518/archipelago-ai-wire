@@ -127,6 +127,18 @@
       "used": true,
       "usedAt": "2026-11-26",
       "articleSlug": "cs-allen-indie-hackers-community-interview-archive"
+    },
+    {
+      "id": "paperback-rust-rss-reader-quin-one-developer",
+      "person": "",
+      "product": "",
+      "data": "",
+      "sources": [
+        "paperback rss reader rust"
+      ],
+      "used": true,
+      "usedAt": "2026-12-16",
+      "articleSlug": "paperback-rust-rss-reader-quin-one-developer"
     }
   ]
 }
