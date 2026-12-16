@@ -1,26 +1,26 @@
 {
-  "at": "2026-12-12T17:46:37Z",
-  "sha": "77c26d320864713d794402568cad63a679e8ae08",
-  "run": "49004965860",
+  "at": "2026-12-16T23:43:52Z",
+  "sha": "76bf1effda653e3f6612f993df07f2a3d604d9b5",
+  "run": "49933885558",
   "run_attempt": "1",
-  "workflow_status": "success",
+  "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "singapore-mpox-76-cases-2026-malaysia-travel-clinic",
-  "commit": "7e8f4f0f3bd7e45d8bee665e0a097b400698cc0f",
+  "article": null,
+  "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "live_checks": {
-    "status": "failure"
+    "status": "skipped"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "NOT_APPLICABLE",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }

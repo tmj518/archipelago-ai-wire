@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-16T19:16:35.797Z",
-  "runId": "49881841248",
+  "at": "2026-12-16T23:43:03.863Z",
+  "runId": "49933885558",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "32811a50c557d516fdbf3c279819dd33c20f651f",
+  "executionSha": "76bf1effda653e3f6612f993df07f2a3d604d9b5",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "116 previous run(s), last 2026-12-16T08:21:25.355Z (FAILED)"
+      "detail": "117 previous run(s), last 2026-12-16T19:17:29.895Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "4 of 25 net-new this week"
+      "detail": "5 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "selangor-immigration-rm3-85m-employer-compounds-undocumented-workers-2026 from /data/directive.json"
+      "detail": "lg-tv-firmware-rtings-benchmark-malaysia-tv-buyers from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "7 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/selangor-immigration-rm3-85m-employer-compounds-undocumented-workers-2026.md"
+      "detail": "draft at /data/drafts/lg-tv-firmware-rtings-benchmark-malaysia-tv-buyers.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/selangor-immigration-rm3-85m-employer-compounds-undocumented-workers-2026.md"
+      "detail": "staged at src/content/blog/lg-tv-firmware-rtings-benchmark-malaysia-tv-buyers.md"
     },
     {
       "name": "publish",
       "ok": false,
-      "detail": "rolled back after the gate: no URLs in body                        https://www.malaymail"
+      "detail": "rolled back after the gate: LINK_DENSITY                           6 external, 1 interna; no URLs in body                        https://arstechnica"
     },
     {
       "name": "state written",
@@ -70,7 +70,7 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: no URLs in body                        https://www.malaymail",
+    "the staged article failed qa-check as a published file: LINK_DENSITY                           6 external, 1 interna; no URLs in body                        https://arstechnica.c",
     "publication not finalized: independent reviewer approval is missing"
   ],
   "article": null,
@@ -86,15 +86,15 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0175,
-    "promptTokens": 40904,
-    "completionTokens": 5867
+    "usd": 0.0105,
+    "promptTokens": 40666,
+    "completionTokens": 4588
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 2,
     "world": 0,
-    "success-cases": 0,
+    "success-cases": 1,
     "work-education-family": 1,
     "economy": 1,
     "business-opportunities-risks": 0,
@@ -110,10 +110,10 @@
     }
   ],
   "qa": null,
-  "seconds": 21,
+  "seconds": 16,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "49881841248:1",
-  "finalizedAt": "2026-12-16T19:17:29.895Z",
+  "finalizationKey": "49933885558:1",
+  "finalizedAt": "2026-12-16T23:43:52.935Z",
   "productionUrl": null,
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
