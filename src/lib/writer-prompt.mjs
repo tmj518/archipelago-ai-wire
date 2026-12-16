@@ -173,6 +173,9 @@ Also required:
   - at least one markdown table with at least 4 rows (header plus three), and every number in it
     must trace to a figure record
   - at least 3 internal links to other pieces, in the form [anchor](/blog/<slug>/)
+  - at least 3 external links to the documents you cite, as [anchor](https://...). A figure with no
+    clickable source is a claim the reader cannot check, and an article with no outbound links is
+    a page a crawler has no reason to treat as reporting. Link the document, not a homepage.
   - ${WORD_TARGET.withoutCostTable.targetLow} to ${WORD_TARGET.withoutCostTable.targetHigh} words of body
     prose, or ${WORD_TARGET.withCostTable.targetLow} to ${WORD_TARGET.withCostTable.targetHigh} when the piece
     carries a table of amounts. The gate accepts ${WORD_TARGET.withoutCostTable.min} to
@@ -186,3 +189,33 @@ Note that this catches the month May as well. Write dates as "24 September 2026"
 
 /* The rules a reader would notice, shared with the reviewer so the two cannot drift. */
 export const SITE_RULES_BLOCK = `\nSITE RULES\n${SITE_RULES_TEXT}\n`;
+
+/*
+ * What makes a page worth indexing.
+ *
+ * Google's own guidance for helpful content asks who wrote the page, what they know that others do
+ * not, and whether a reader can check it. The mechanical rules above produce a page that passes the
+ * gates; this is what makes it worth a reader's time and a crawler's attention. It is advisory, in
+ * the writer's own copy, because these are judgements rather than checks.
+ */
+export const QUALITY_BLOCK = `\nREADER VALUE - what separates this from a rewritten news story
+
+  Show the work. Use the documents this run fetched, not a summary of them. Quote the clause, name the
+  section, give the date it was published and the date you retrieved it. A reader should be able to
+  follow any number back to the sentence it came from.
+
+  Say what others do not. If this site can compute something the news reports did not - a ratio, a
+  baseline, what a change adds to a household bill, how this year compares with the last - compute it
+  and label it as our own arithmetic.
+
+  Answer the question the reader will type. The title and the first two paragraphs must answer "what
+  changed for Malaysia" before the history. A reader who stops after one paragraph should still know
+  the answer.
+
+  Admit the limit. Say which part is an inference, what would change the conclusion, and what this
+  run could not verify. A named gap is trust; a confident sentence with no source behind it is what
+  Google's quality guidelines call untrustworthy.
+
+  Be useful to one person. The "For you" bullets are three different readers with three different
+  next moves, not three names for the same person.
+`;
