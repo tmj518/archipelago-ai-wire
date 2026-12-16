@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-16T08:21:25.355Z",
+  "lastRun": "2026-12-16T19:17:29.895Z",
   "lastVerdict": "FAILED",
   "lastArticle": "sarawak-h2biscus-hydrogen-korean-backers-withdraw",
-  "runs": 116,
+  "runs": 117,
   "published": 0,
   "lastUsage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0211,
-    "promptTokens": 69125,
-    "completionTokens": 7327
+    "usd": 0.0175,
+    "promptTokens": 40904,
+    "completionTokens": 5867
   },
-  "lastFinalizedRunId": "49751783162",
+  "lastFinalizedRunId": "49881841248",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "49751783162:1",
+  "lastFinalizedKey": "49881841248:1",
   "finalizedRuns": {
-    "49751783162": {
+    "49881841248": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "49751783162:1"
+      "finalizationKey": "49881841248:1"
     }
   },
   "publishedRunIds": [],

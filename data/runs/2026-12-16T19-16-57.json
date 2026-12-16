@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-16T08:20:16.072Z",
-  "runId": "49751783162",
+  "at": "2026-12-16T19:16:35.797Z",
+  "runId": "49881841248",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "10a555770586adefc481d5553f51e53f16095df7",
+  "executionSha": "32811a50c557d516fdbf3c279819dd33c20f651f",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "115 previous run(s), last 2026-12-15T15:21:33.281Z (FAILED)"
+      "detail": "116 previous run(s), last 2026-12-16T08:21:25.355Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "mida-nis-2026-e-and-e-exports-rm892-billion-supplier-programme from /data/directive.json"
+      "detail": "selangor-immigration-rm3-85m-employer-compounds-undocumented-workers-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/mida-nis-2026-e-and-e-exports-rm892-billion-supplier-programme.md"
+      "detail": "draft at /data/drafts/selangor-immigration-rm3-85m-employer-compounds-undocumented-workers-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/mida-nis-2026-e-and-e-exports-rm892-billion-supplier-programme.md"
+      "detail": "staged at src/content/blog/selangor-immigration-rm3-85m-employer-compounds-undocumented-workers-2026.md"
     },
     {
       "name": "publish",
       "ok": false,
-      "detail": "rolled back after the gate: LINK_DENSITY                           3 external, 1 interna; no URLs in body                        https://www.mida.go"
+      "detail": "rolled back after the gate: no URLs in body                        https://www.malaymail"
     },
     {
       "name": "state written",
@@ -70,7 +70,7 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: LINK_DENSITY                           3 external, 1 interna; no URLs in body                        https://www.mida.gov."
+    "the staged article failed qa-check as a published file: no URLs in body                        https://www.malaymail"
   ],
   "article": null,
   "commit": null,
@@ -83,11 +83,11 @@
     "status": "NOT_RUN"
   },
   "usage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0211,
-    "promptTokens": 69125,
-    "completionTokens": 7327
+    "usd": 0.0175,
+    "promptTokens": 40904,
+    "completionTokens": 5867
   },
   "route": "script",
   "categoryActivity": {
@@ -109,5 +109,5 @@
     }
   ],
   "qa": null,
-  "seconds": 38
+  "seconds": 21
 }
