@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-15T15:15:41.003Z",
-  "runId": "49572858318",
+  "at": "2026-12-16T08:20:16.072Z",
+  "runId": "49751783162",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "b43f059995057e0f6af918019657c5f4bf90749b",
+  "executionSha": "10a555770586adefc481d5553f51e53f16095df7",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "114 previous run(s), last 2026-12-15T13:40:27.381Z (FAILED)"
+      "detail": "115 previous run(s), last 2026-12-15T15:21:33.281Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "3 of 25 net-new this week"
+      "detail": "4 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "sarawak-h2biscus-hydrogen-korean-backers-withdraw from /data/directive.json"
+      "detail": "mida-nis-2026-e-and-e-exports-rm892-billion-supplier-programme from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "7 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/sarawak-h2biscus-hydrogen-korean-backers-withdraw.md"
+      "detail": "draft at /data/drafts/mida-nis-2026-e-and-e-exports-rm892-billion-supplier-programme.md"
     },
     {
       "name": "reviewer",
@@ -53,17 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/sarawak-h2biscus-hydrogen-korean-backers-withdraw.md"
+      "detail": "staged at src/content/blog/mida-nis-2026-e-and-e-exports-rm892-billion-supplier-programme.md"
     },
     {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
-    },
-    {
-      "name": "inbound links",
-      "ok": true,
-      "detail": "2 older article(s) now link here"
+      "name": "publish",
+      "ok": false,
+      "detail": "rolled back after the gate: LINK_DENSITY                           3 external, 1 interna; no URLs in body                        https://www.mida.go"
     },
     {
       "name": "state written",
@@ -75,28 +70,29 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
+    "the staged article failed qa-check as a published file: LINK_DENSITY                           3 external, 1 interna; no URLs in body                        https://www.mida.gov.",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "sarawak-h2biscus-hydrogen-korean-backers-withdraw",
-  "commit": "e202fb649122ae5d762325ad0906839c7471a228",
+  "article": null,
+  "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "usage": {
-    "calls": 4,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0213,
-    "promptTokens": 72721,
-    "completionTokens": 6712
+    "usd": 0.0211,
+    "promptTokens": 69125,
+    "completionTokens": 7327
   },
   "route": "script",
   "categoryActivity": {
-    "malaysia-impact": 1,
+    "malaysia-impact": 2,
     "world": 0,
     "success-cases": 0,
     "work-education-family": 1,
@@ -114,19 +110,19 @@
     }
   ],
   "qa": null,
-  "seconds": 19,
+  "seconds": 38,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "49572858318:1",
-  "finalizedAt": "2026-12-15T15:21:33.281Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/sarawak-h2biscus-hydrogen-korean-backers-withdraw/",
-  "executionConclusion": "success",
-  "verifyOutcome": "failure",
+  "finalizationKey": "49751783162:1",
+  "finalizedAt": "2026-12-16T08:21:25.355Z",
+  "productionUrl": null,
+  "executionConclusion": "failure",
+  "verifyOutcome": "skipped",
   "liveChecks": {
-    "status": "failure"
+    "status": "skipped"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "NOT_APPLICABLE",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   },

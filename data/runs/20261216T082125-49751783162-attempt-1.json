@@ -1,26 +1,26 @@
 {
-  "at": "2026-12-12T02:11:56Z",
-  "sha": "0dc03772050094e502b67419fe694fb4b91da67f",
-  "run": "48916853886",
+  "at": "2026-12-16T08:21:25Z",
+  "sha": "10a555770586adefc481d5553f51e53f16095df7",
+  "run": "49751783162",
   "run_attempt": "1",
-  "workflow_status": "success",
+  "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "fednow-intermediaries-us-instant-payments-malaysia-cross-border",
-  "commit": "11fd2382763ba9be43f5c78c8199068fb6a4ceb5",
+  "article": null,
+  "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "live_checks": {
-    "status": "failure"
+    "status": "skipped"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "NOT_APPLICABLE",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
