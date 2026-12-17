@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-17T17:32:54.542Z",
-  "runId": "50114619199",
+  "at": "2026-12-17T21:42:53.439Z",
+  "runId": "50164185248",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "e64148dbe53cc044fe0962f2d9e069c7804daeda",
+  "executionSha": "7d9a813f1f2d3409f1fd0a350be3466745742e4d",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "120 previous run(s), last 2026-12-17T09:12:12.791Z (FAILED)"
+      "detail": "121 previous run(s), last 2026-12-17T17:33:46.772Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "customs-service-tax-policy-9-2026-amendment-1-december-2026 from /data/directive.json"
+      "detail": "putrajaya-monorail-bridge-rm20m-pedestrian-cycling-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/customs-service-tax-policy-9-2026-amendment-1-december-2026.md"
+      "detail": "draft at /data/drafts/putrajaya-monorail-bridge-rm20m-pedestrian-cycling-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/customs-service-tax-policy-9-2026-amendment-1-december-2026.md"
+      "detail": "staged at src/content/blog/putrajaya-monorail-bridge-rm20m-pedestrian-cycling-2026.md"
     },
     {
       "name": "publish",
       "ok": false,
-      "detail": "rolled back after the gate: no URLs in body                        https://www.sc.com.my"
+      "detail": "rolled back after the gate: no URLs in body                        https://www.malaymail; 3R review                              race, religion or r"
     },
     {
       "name": "state written",
@@ -70,7 +70,7 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: no URLs in body                        https://www.sc.com.my"
+    "the staged article failed qa-check as a published file: no URLs in body                        https://www.malaymail; 3R review                              race, religion or roy"
   ],
   "article": null,
   "commit": null,
@@ -83,11 +83,11 @@
     "status": "NOT_RUN"
   },
   "usage": {
-    "calls": 4,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0305,
-    "promptTokens": 104937,
-    "completionTokens": 7230
+    "usd": 0.0161,
+    "promptTokens": 39536,
+    "completionTokens": 4970
   },
   "route": "script",
   "categoryActivity": {
