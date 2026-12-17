@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-17T09:11:13.918Z",
-  "runId": "50017279554",
+  "at": "2026-12-17T17:32:54.542Z",
+  "runId": "50114619199",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "096a42a12d3f1996490fc81cb1d20810071a0e28",
+  "executionSha": "e64148dbe53cc044fe0962f2d9e069c7804daeda",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "119 previous run(s), last 2026-12-17T01:43:49.401Z (FAILED)"
+      "detail": "120 previous run(s), last 2026-12-17T09:12:12.791Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "5 of 25 net-new this week"
+      "detail": "6 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "lg-tv-firmware-rtings-benchmark-tuning-malaysia-consumers from /data/directive.json"
+      "detail": "customs-service-tax-policy-9-2026-amendment-1-december-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/lg-tv-firmware-rtings-benchmark-tuning-malaysia-consumers.md"
+      "detail": "draft at /data/drafts/customs-service-tax-policy-9-2026-amendment-1-december-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/lg-tv-firmware-rtings-benchmark-tuning-malaysia-consumers.md"
+      "detail": "staged at src/content/blog/customs-service-tax-policy-9-2026-amendment-1-december-2026.md"
     },
     {
       "name": "publish",
       "ok": false,
-      "detail": "rolled back after the gate: no URLs in body                        https://www.ars.usda.; no hedging words                       reportedly — in: ##"
+      "detail": "rolled back after the gate: no URLs in body                        https://www.sc.com.my"
     },
     {
       "name": "state written",
@@ -70,7 +70,7 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: no URLs in body                        https://www.ars.usda.; no hedging words                       reportedly — in: ## A"
+    "the staged article failed qa-check as a published file: no URLs in body                        https://www.sc.com.my"
   ],
   "article": null,
   "commit": null,
@@ -83,17 +83,17 @@
     "status": "NOT_RUN"
   },
   "usage": {
-    "calls": 3,
+    "calls": 4,
     "failed": 0,
-    "usd": 0.0114,
-    "promptTokens": 42164,
-    "completionTokens": 4988
+    "usd": 0.0305,
+    "promptTokens": 104937,
+    "completionTokens": 7230
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 2,
     "world": 0,
-    "success-cases": 1,
+    "success-cases": 2,
     "work-education-family": 1,
     "economy": 1,
     "business-opportunities-risks": 0,

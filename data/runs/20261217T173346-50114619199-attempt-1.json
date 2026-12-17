@@ -1,26 +1,26 @@
 {
-  "at": "2026-12-14T07:27:02Z",
-  "sha": "c112b0c79b02d9570ecab1880a758227fda139dd",
-  "run": "49234170241",
+  "at": "2026-12-17T17:33:46Z",
+  "sha": "e64148dbe53cc044fe0962f2d9e069c7804daeda",
+  "run": "50114619199",
   "run_attempt": "1",
-  "workflow_status": "success",
+  "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "penang-paya-terubong-landslide-slope-stabilisation-april-2027",
-  "commit": "a051c0c163e2c7379931a8be7758fb4d748b9502",
+  "article": null,
+  "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "live_checks": {
-    "status": "failure"
+    "status": "skipped"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "NOT_APPLICABLE",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
