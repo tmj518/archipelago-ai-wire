@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-17T01:43:00.319Z",
-  "runId": "49952655677",
+  "at": "2026-12-17T09:11:13.918Z",
+  "runId": "50017279554",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "369ca5541260213e83ce1d10818d4f9b5da60aa1",
+  "executionSha": "096a42a12d3f1996490fc81cb1d20810071a0e28",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "118 previous run(s), last 2026-12-16T23:43:52.935Z (FAILED)"
+      "detail": "119 previous run(s), last 2026-12-17T01:43:49.401Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "coral-reef-bleaching-forecast-coral-triangle-malaysia-tourism-fisheries from /data/directive.json"
+      "detail": "lg-tv-firmware-rtings-benchmark-tuning-malaysia-consumers from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/coral-reef-bleaching-forecast-coral-triangle-malaysia-tourism-fisheries.md"
+      "detail": "draft at /data/drafts/lg-tv-firmware-rtings-benchmark-tuning-malaysia-consumers.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/coral-reef-bleaching-forecast-coral-triangle-malaysia-tourism-fisheries.md"
+      "detail": "staged at src/content/blog/lg-tv-firmware-rtings-benchmark-tuning-malaysia-consumers.md"
     },
     {
       "name": "publish",
       "ok": false,
-      "detail": "rolled back after the gate: LINK_DENSITY                           7 external, 1 interna; no URLs in body                        https://www.freemal"
+      "detail": "rolled back after the gate: no URLs in body                        https://www.ars.usda.; no hedging words                       reportedly — in: ##"
     },
     {
       "name": "state written",
@@ -70,7 +70,7 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: LINK_DENSITY                           7 external, 1 interna; no URLs in body                        https://www.freemalay; 3R review                              race, religion or roy",
+    "the staged article failed qa-check as a published file: no URLs in body                        https://www.ars.usda.; no hedging words                       reportedly — in: ## A",
     "publication not finalized: independent reviewer approval is missing"
   ],
   "article": null,
@@ -84,11 +84,11 @@
     "status": "NOT_RUN"
   },
   "usage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0109,
-    "promptTokens": 39422,
-    "completionTokens": 5178
+    "usd": 0.0114,
+    "promptTokens": 42164,
+    "completionTokens": 4988
   },
   "route": "script",
   "categoryActivity": {
@@ -110,10 +110,10 @@
     }
   ],
   "qa": null,
-  "seconds": 20,
+  "seconds": 19,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "49952655677:1",
-  "finalizedAt": "2026-12-17T01:43:49.401Z",
+  "finalizationKey": "50017279554:1",
+  "finalizedAt": "2026-12-17T09:12:12.791Z",
   "productionUrl": null,
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",

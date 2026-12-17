@@ -1,26 +1,26 @@
 {
-  "at": "2026-12-14T00:33:26Z",
-  "sha": "311b020d9fe224d6e9677c1204a3bb988d391cf9",
-  "run": "49184886863",
+  "at": "2026-12-17T09:12:12Z",
+  "sha": "096a42a12d3f1996490fc81cb1d20810071a0e28",
+  "run": "50017279554",
   "run_attempt": "1",
-  "workflow_status": "success",
+  "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "bank-negara-cash-in-circulation-qr-payments-2025",
-  "commit": "e077419ae445046f4ac94fe33c512b6b34d44469",
+  "article": null,
+  "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "live_checks": {
-    "status": "failure"
+    "status": "skipped"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "NOT_APPLICABLE",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
