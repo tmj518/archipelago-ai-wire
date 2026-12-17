@@ -139,6 +139,18 @@
       "used": true,
       "usedAt": "2026-12-16",
       "articleSlug": "paperback-rust-rss-reader-quin-one-developer"
+    },
+    {
+      "id": "wisdomtable-ai-one-person-site-built-at-80",
+      "person": "WisdomTable AI founder (age 80, as stated in the Show HN title)",
+      "product": "WisdomTable.ai",
+      "data": "288 points and 67 comments on HN; no verified revenue, pricing, or acquisition data in the fetched documents",
+      "sources": [
+        "one-person AI product built at 80"
+      ],
+      "used": true,
+      "usedAt": "2026-12-17",
+      "articleSlug": "wisdomtable-ai-one-person-site-built-at-80"
     }
   ]
 }
