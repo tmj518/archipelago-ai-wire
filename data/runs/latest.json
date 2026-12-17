@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-16T23:43:03.863Z",
-  "runId": "49933885558",
+  "at": "2026-12-17T01:43:00.319Z",
+  "runId": "49952655677",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "76bf1effda653e3f6612f993df07f2a3d604d9b5",
+  "executionSha": "369ca5541260213e83ce1d10818d4f9b5da60aa1",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "117 previous run(s), last 2026-12-16T19:17:29.895Z (FAILED)"
+      "detail": "118 previous run(s), last 2026-12-16T23:43:52.935Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "lg-tv-firmware-rtings-benchmark-malaysia-tv-buyers from /data/directive.json"
+      "detail": "coral-reef-bleaching-forecast-coral-triangle-malaysia-tourism-fisheries from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/lg-tv-firmware-rtings-benchmark-malaysia-tv-buyers.md"
+      "detail": "draft at /data/drafts/coral-reef-bleaching-forecast-coral-triangle-malaysia-tourism-fisheries.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/lg-tv-firmware-rtings-benchmark-malaysia-tv-buyers.md"
+      "detail": "staged at src/content/blog/coral-reef-bleaching-forecast-coral-triangle-malaysia-tourism-fisheries.md"
     },
     {
       "name": "publish",
       "ok": false,
-      "detail": "rolled back after the gate: LINK_DENSITY                           6 external, 1 interna; no URLs in body                        https://arstechnica"
+      "detail": "rolled back after the gate: LINK_DENSITY                           7 external, 1 interna; no URLs in body                        https://www.freemal"
     },
     {
       "name": "state written",
@@ -70,7 +70,7 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: LINK_DENSITY                           6 external, 1 interna; no URLs in body                        https://arstechnica.c",
+    "the staged article failed qa-check as a published file: LINK_DENSITY                           7 external, 1 interna; no URLs in body                        https://www.freemalay; 3R review                              race, religion or roy",
     "publication not finalized: independent reviewer approval is missing"
   ],
   "article": null,
@@ -86,9 +86,9 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0105,
-    "promptTokens": 40666,
-    "completionTokens": 4588
+    "usd": 0.0109,
+    "promptTokens": 39422,
+    "completionTokens": 5178
   },
   "route": "script",
   "categoryActivity": {
@@ -110,10 +110,10 @@
     }
   ],
   "qa": null,
-  "seconds": 16,
+  "seconds": 20,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "49933885558:1",
-  "finalizedAt": "2026-12-16T23:43:52.935Z",
+  "finalizationKey": "49952655677:1",
+  "finalizedAt": "2026-12-17T01:43:49.401Z",
   "productionUrl": null,
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",

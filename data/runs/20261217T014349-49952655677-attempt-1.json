@@ -1,26 +1,26 @@
 {
-  "at": "2026-12-13T07:22:41Z",
-  "sha": "4444fa49d1d7319c5e23fcd0d28b7d342c8d173d",
-  "run": "49080783336",
+  "at": "2026-12-17T01:43:49Z",
+  "sha": "369ca5541260213e83ce1d10818d4f9b5da60aa1",
+  "run": "49952655677",
   "run_attempt": "1",
-  "workflow_status": "success",
+  "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "skds-diesel-subsidy-welfare-charities-sabah-2026",
-  "commit": "40a9cae7fdb67b5893596db159a4dc3f11bf64ce",
+  "article": null,
+  "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "live_checks": {
-    "status": "failure"
+    "status": "skipped"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "NOT_APPLICABLE",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
