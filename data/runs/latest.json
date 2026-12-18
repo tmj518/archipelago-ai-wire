@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-17T21:42:53.439Z",
-  "runId": "50164185248",
+  "at": "2026-12-18T03:39:02.346Z",
+  "runId": "50218480721",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "7d9a813f1f2d3409f1fd0a350be3466745742e4d",
+  "executionSha": "80da282bacab5d6a81dd631a6facb3f12753d2db",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "121 previous run(s), last 2026-12-17T17:33:46.772Z (FAILED)"
+      "detail": "122 previous run(s), last 2026-12-17T21:43:40.067Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "6 of 25 net-new this week"
+      "detail": "7 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "putrajaya-monorail-bridge-rm20m-pedestrian-cycling-2026 from /data/directive.json"
+      "detail": "moe-school-food-tender-cartel-macc-rm1-32-billion-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/putrajaya-monorail-bridge-rm20m-pedestrian-cycling-2026.md"
+      "detail": "draft at /data/drafts/moe-school-food-tender-cartel-macc-rm1-32-billion-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/putrajaya-monorail-bridge-rm20m-pedestrian-cycling-2026.md"
+      "detail": "staged at src/content/blog/moe-school-food-tender-cartel-macc-rm1-32-billion-2026.md"
     },
     {
       "name": "publish",
       "ok": false,
-      "detail": "rolled back after the gate: no URLs in body                        https://www.malaymail; 3R review                              race, religion or r"
+      "detail": "rolled back after the gate: no URLs in body                        https://www.freemalay"
     },
     {
       "name": "state written",
@@ -70,7 +70,7 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: no URLs in body                        https://www.malaymail; 3R review                              race, religion or roy",
+    "the staged article failed qa-check as a published file: no URLs in body                        https://www.freemalay",
     "publication not finalized: independent reviewer approval is missing"
   ],
   "article": null,
@@ -87,14 +87,14 @@
     "calls": 2,
     "failed": 0,
     "usd": 0.0161,
-    "promptTokens": 39536,
-    "completionTokens": 4970
+    "promptTokens": 38942,
+    "completionTokens": 5123
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 2,
     "world": 0,
-    "success-cases": 2,
+    "success-cases": 3,
     "work-education-family": 1,
     "economy": 1,
     "business-opportunities-risks": 0,
@@ -112,8 +112,8 @@
   "qa": null,
   "seconds": 19,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "50164185248:1",
-  "finalizedAt": "2026-12-17T21:43:40.067Z",
+  "finalizationKey": "50218480721:1",
+  "finalizedAt": "2026-12-18T03:39:49.878Z",
   "productionUrl": null,
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
