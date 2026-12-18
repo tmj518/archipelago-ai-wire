@@ -1,38 +1,37 @@
 {
-  "lastRun": "2026-12-18T12:00:43.996Z",
+  "lastRun": "2026-12-18T17:19:25.715Z",
   "lastVerdict": "FAILED",
   "lastArticle": "instarem-amaze-shutdown-jan-2027-malaysia-travel-card",
-  "runs": 124,
+  "runs": 125,
   "published": 0,
   "lastUsage": {
-    "calls": 2,
+    "calls": 6,
     "failed": 0,
-    "usd": 0.0101,
-    "promptTokens": 42024,
-    "completionTokens": 3984
+    "usd": 0.0391,
+    "promptTokens": 121875,
+    "completionTokens": 15933
   },
-  "lastFinalizedRunId": "50289578967",
+  "lastFinalizedRunId": "50347180245",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "50289578967:1",
+  "lastFinalizedKey": "50347180245:1",
   "finalizedRuns": {
-    "50289578967": {
+    "50347180245": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "50289578967:1"
+      "finalizationKey": "50347180245:1"
     }
   },
   "publishedRunIds": [],
   "lastCommit": null,
   "lastReviewer": {
-    "status": "UNAVAILABLE",
-    "detail": "no usable reviewer result"
+    "status": "NOT_RUN"
   },
   "lastRegistry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "NOT_APPLICABLE",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }

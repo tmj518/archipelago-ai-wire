@@ -1,0 +1,96 @@
+{
+  "at": "2026-12-18T17:17:57.744Z",
+  "runId": "50347180245",
+  "runAttempt": 1,
+  "workflow": "Content day",
+  "event": "schedule",
+  "executionSha": "7f144faf47eb88b242cabd3a435dd807cbbd77d2",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "124 previous run(s), last 2026-12-18T12:00:43.996Z (FAILED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "8 of 25 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (7 sections)"
+    },
+    {
+      "name": "directive",
+      "ok": true,
+      "detail": "anthropic-claude-conjectures-100m-biology-grants-malaysia-researchers from /data/directive.json"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "6 sourced figure(s)"
+    },
+    {
+      "name": "writer",
+      "ok": false,
+      "detail": "refused: the draft violates the content schema and would fail the whole build"
+    },
+    {
+      "name": "writer (revision 1)",
+      "ok": false,
+      "detail": "refused: the draft violates the content schema and would fail the whole build"
+    },
+    {
+      "name": "writer (revision 2)",
+      "ok": false,
+      "detail": "refused: the draft violates the content schema and would fail the whole build"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict WRITE-FAILED"
+    }
+  ],
+  "verdict": "WRITE-FAILED",
+  "reasons": [
+    "the writer's draft violates the content schema on every attempt (3), so the limits are not reaching the model"
+  ],
+  "article": null,
+  "commit": null,
+  "publicationStatus": "NOT_STAGED",
+  "reviewer": {
+    "status": "NOT_RUN"
+  },
+  "registry": {
+    "status": "NOT_RUN"
+  },
+  "usage": {
+    "calls": 6,
+    "failed": 0,
+    "usd": 0.0391,
+    "promptTokens": 121875,
+    "completionTokens": 15933
+  },
+  "route": "script",
+  "categoryActivity": {
+    "malaysia-impact": 2,
+    "world": 0,
+    "success-cases": 3,
+    "work-education-family": 1,
+    "economy": 1,
+    "business-opportunities-risks": 1,
+    "tech-ai": 0
+  },
+  "uncoveredSections": [],
+  "seconds": 81
+}
