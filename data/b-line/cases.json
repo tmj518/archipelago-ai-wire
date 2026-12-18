@@ -151,6 +151,18 @@
       "used": true,
       "usedAt": "2026-12-17",
       "articleSlug": "wisdomtable-ai-one-person-site-built-at-80"
+    },
+    {
+      "id": "magnolia-free-post-quantum-ca-one-person",
+      "person": "",
+      "product": "",
+      "data": "",
+      "sources": [
+        "free post-quantum certificate authority"
+      ],
+      "used": true,
+      "usedAt": "2026-12-18",
+      "articleSlug": "magnolia-free-post-quantum-ca-one-person"
     }
   ]
 }
