@@ -145,6 +145,8 @@ For a broader view of how Customs has been amending the digital-services side of
 
 > Also read: [Petaling Street's Jalan Hang Lekir stalls reopen after DBKL upgrade, with RM1,500 monthly aid for traders who closed](/blog/petaling-street-hang-lekir-stall-upgrade-rm1500-aid-reopening/)
 
+> Also read: [Instarem to shut Amaze travel card and remittance services on Jan 31, 2027](/blog/instarem-amaze-shutdown-jan-2027-malaysia-travel-card/)
+
 ## For you
 
 - **A small manufacturer that buys covered goods:** open version 2.0 on the MySST portal, find the part that touches your goods, and check it against the exemption claim on your last return before you file the next one.

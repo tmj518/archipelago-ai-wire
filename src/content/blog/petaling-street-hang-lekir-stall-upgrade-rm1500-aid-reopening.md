@@ -138,6 +138,8 @@ The third carrier is the wider precinct. Petaling Street's draw is its density o
 
 **What would change my mind.** A DBKL statement or circular setting out the aid's terms, the eligibility rule, the total number of affected stalls and the total sum paid would replace the trader's account with an official one and settle the payment mechanism. A published turnover figure for any affected stall would turn the RM4,500 into a real comparison rather than a one-sided one. And a schedule for the remaining half of Jalan Hang Lekir would tell a hawker whether the next phase is coming and when.
 
+> Also read: [Instarem to shut Amaze travel card and remittance services on Jan 31, 2027](/blog/instarem-amaze-shutdown-jan-2027-malaysia-travel-card/)
+
 ## For you
 
 - **A hawker facing the next phase of works:** put the RM1,500 monthly aid against your own three months of takings before you agree to the closure window, and ask which half of the lane closes and in which months.
