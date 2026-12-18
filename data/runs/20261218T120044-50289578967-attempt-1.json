@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-15T15:21:33Z",
-  "sha": "b43f059995057e0f6af918019657c5f4bf90749b",
-  "run": "49572858318",
+  "at": "2026-12-18T12:00:44Z",
+  "sha": "6cfac9f57d37197c046c519d3718d830f02f9f6b",
+  "run": "50289578967",
   "run_attempt": "1",
   "workflow_status": "success",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "sarawak-h2biscus-hydrogen-korean-backers-withdraw",
-  "commit": "e202fb649122ae5d762325ad0906839c7471a228",
+  "article": "instarem-amaze-shutdown-jan-2027-malaysia-travel-card",
+  "commit": "b7735aa816ff4867f5c356a65b79cc1f184b3abc",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"

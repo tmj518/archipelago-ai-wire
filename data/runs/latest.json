@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-18T03:39:02.346Z",
-  "runId": "50218480721",
+  "at": "2026-12-18T11:54:52.530Z",
+  "runId": "50289578967",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "80da282bacab5d6a81dd631a6facb3f12753d2db",
+  "executionSha": "6cfac9f57d37197c046c519d3718d830f02f9f6b",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "122 previous run(s), last 2026-12-17T21:43:40.067Z (FAILED)"
+      "detail": "123 previous run(s), last 2026-12-18T03:39:49.878Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "moe-school-food-tender-cartel-macc-rm1-32-billion-2026 from /data/directive.json"
+      "detail": "instarem-amaze-shutdown-jan-2027-malaysia-travel-card from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "5 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/moe-school-food-tender-cartel-macc-rm1-32-billion-2026.md"
+      "detail": "draft at /data/drafts/instarem-amaze-shutdown-jan-2027-malaysia-travel-card.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,17 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/moe-school-food-tender-cartel-macc-rm1-32-billion-2026.md"
+      "detail": "staged at src/content/blog/instarem-amaze-shutdown-jan-2027-malaysia-travel-card.md"
     },
     {
-      "name": "publish",
-      "ok": false,
-      "detail": "rolled back after the gate: no URLs in body                        https://www.freemalay"
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
@@ -70,25 +75,24 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: no URLs in body                        https://www.freemalay",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": null,
-  "commit": null,
+  "article": "instarem-amaze-shutdown-jan-2027-malaysia-travel-card",
+  "commit": "b7735aa816ff4867f5c356a65b79cc1f184b3abc",
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0161,
-    "promptTokens": 38942,
-    "completionTokens": 5123
+    "usd": 0.0101,
+    "promptTokens": 42024,
+    "completionTokens": 3984
   },
   "route": "script",
   "categoryActivity": {
@@ -110,19 +114,19 @@
     }
   ],
   "qa": null,
-  "seconds": 19,
+  "seconds": 17,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "50218480721:1",
-  "finalizedAt": "2026-12-18T03:39:49.878Z",
-  "productionUrl": null,
-  "executionConclusion": "failure",
-  "verifyOutcome": "skipped",
+  "finalizationKey": "50289578967:1",
+  "finalizedAt": "2026-12-18T12:00:43.996Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/instarem-amaze-shutdown-jan-2027-malaysia-travel-card/",
+  "executionConclusion": "success",
+  "verifyOutcome": "failure",
   "liveChecks": {
-    "status": "skipped"
+    "status": "failure"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "NOT_APPLICABLE",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   },

@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-18T03:39:49.878Z",
+  "lastRun": "2026-12-18T12:00:43.996Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "sarawak-h2biscus-hydrogen-korean-backers-withdraw",
-  "runs": 123,
+  "lastArticle": "instarem-amaze-shutdown-jan-2027-malaysia-travel-card",
+  "runs": 124,
   "published": 0,
   "lastUsage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0161,
-    "promptTokens": 38942,
-    "completionTokens": 5123
+    "usd": 0.0101,
+    "promptTokens": 42024,
+    "completionTokens": 3984
   },
-  "lastFinalizedRunId": "50218480721",
+  "lastFinalizedRunId": "50289578967",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "50218480721:1",
+  "lastFinalizedKey": "50289578967:1",
   "finalizedRuns": {
-    "50218480721": {
+    "50289578967": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "50218480721:1"
+      "finalizationKey": "50289578967:1"
     }
   },
   "publishedRunIds": [],
@@ -28,11 +28,11 @@
     "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "NOT_APPLICABLE",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
