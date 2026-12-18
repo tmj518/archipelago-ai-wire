@@ -1,37 +1,38 @@
 {
-  "lastRun": "2026-12-18T17:19:25.715Z",
+  "lastRun": "2026-12-18T21:37:04.842Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "instarem-amaze-shutdown-jan-2027-malaysia-travel-card",
-  "runs": 125,
+  "lastArticle": "fed-threshold-update-banking-regulations-malaysia-banks",
+  "runs": 126,
   "published": 0,
   "lastUsage": {
-    "calls": 6,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0391,
-    "promptTokens": 121875,
-    "completionTokens": 15933
+    "usd": 0.0109,
+    "promptTokens": 40386,
+    "completionTokens": 4991
   },
-  "lastFinalizedRunId": "50347180245",
+  "lastFinalizedRunId": "50392131342",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "50347180245:1",
+  "lastFinalizedKey": "50392131342:1",
   "finalizedRuns": {
-    "50347180245": {
+    "50392131342": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "50347180245:1"
+      "finalizationKey": "50392131342:1"
     }
   },
   "publishedRunIds": [],
   "lastCommit": null,
   "lastReviewer": {
-    "status": "NOT_RUN"
+    "status": "UNAVAILABLE",
+    "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "NOT_APPLICABLE",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }

@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-18T17:17:57.744Z",
-  "runId": "50347180245",
+  "at": "2026-12-18T21:31:20.315Z",
+  "runId": "50392131342",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "7f144faf47eb88b242cabd3a435dd807cbbd77d2",
+  "executionSha": "c76352fde374f755e3d886a6ff4ffeb796b499b6",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "124 previous run(s), last 2026-12-18T12:00:43.996Z (FAILED)"
+      "detail": "125 previous run(s), last 2026-12-18T17:19:25.715Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "anthropic-claude-conjectures-100m-biology-grants-malaysia-researchers from /data/directive.json"
+      "detail": "fed-threshold-update-banking-regulations-malaysia-banks from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -42,44 +42,57 @@
     },
     {
       "name": "writer",
-      "ok": false,
-      "detail": "refused: the draft violates the content schema and would fail the whole build"
+      "ok": true,
+      "detail": "draft at /data/drafts/fed-threshold-update-banking-regulations-malaysia-banks.md"
     },
     {
-      "name": "writer (revision 1)",
+      "name": "reviewer",
       "ok": false,
-      "detail": "refused: the draft violates the content schema and would fail the whole build"
+      "detail": "no parseable verdict"
     },
     {
-      "name": "writer (revision 2)",
-      "ok": false,
-      "detail": "refused: the draft violates the content schema and would fail the whole build"
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/fed-threshold-update-banking-regulations-malaysia-banks.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
       "ok": true,
-      "detail": "verdict WRITE-FAILED"
+      "detail": "verdict READY_FOR_PUBLISH"
     }
   ],
   "verdict": "FAILED",
   "reasons": [
-    "the writer's draft violates the content schema on every attempt (3), so the limits are not reaching the model"
+    "review unavailable and published anyway: no usable reviewer result",
+    "the reviewer did not approve",
+    "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": null,
-  "commit": null,
+  "article": "fed-threshold-update-banking-regulations-malaysia-banks",
+  "commit": "c29e832640a71891bf80b0fd3fdbd16941aef7ed",
   "publicationStatus": "FAILED",
   "reviewer": {
-    "status": "NOT_RUN"
+    "status": "UNAVAILABLE",
+    "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
-    "calls": 6,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0391,
-    "promptTokens": 121875,
-    "completionTokens": 15933
+    "usd": 0.0109,
+    "promptTokens": 40386,
+    "completionTokens": 4991
   },
   "route": "script",
   "categoryActivity": {
@@ -92,19 +105,28 @@
     "tech-ai": 0
   },
   "uncoveredSections": [],
-  "seconds": 81,
-  "orchestratorVerdict": "WRITE-FAILED",
-  "finalizationKey": "50347180245:1",
-  "finalizedAt": "2026-12-18T17:19:25.715Z",
-  "productionUrl": null,
-  "executionConclusion": "failure",
-  "verifyOutcome": "skipped",
+  "attempts": [
+    {
+      "attempt": 1,
+      "score": null,
+      "verdict": null,
+      "issues": []
+    }
+  ],
+  "qa": null,
+  "seconds": 20,
+  "orchestratorVerdict": "READY_FOR_PUBLISH",
+  "finalizationKey": "50392131342:1",
+  "finalizedAt": "2026-12-18T21:37:04.842Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/fed-threshold-update-banking-regulations-malaysia-banks/",
+  "executionConclusion": "success",
+  "verifyOutcome": "failure",
   "liveChecks": {
-    "status": "skipped"
+    "status": "failure"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "NOT_APPLICABLE",
+    "feishuRelease": "RECORDED",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   },
