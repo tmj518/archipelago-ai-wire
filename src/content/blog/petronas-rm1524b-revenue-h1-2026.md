@@ -102,6 +102,8 @@ The revenue figure also matters for Malaysia's export position. [Malaysia's expo
 
 > Also read: [Bank Negara says cash must stay as QR payments double to three billion in 2025](/blog/bank-negara-cash-in-circulation-qr-payments-2025/)
 
+> Also read: [US Federal Reserve proposes updating 20+ banking thresholds — what it means for Malaysian banks' US operations](/blog/fed-threshold-update-banking-regulations-malaysia-banks/)
+
 ## For you
 
 - **A household paying for electricity:** Petronas' revenue is a signal of gas costs, and those costs feed into the electricity tariff. Watch for tariff announcements in the coming months.

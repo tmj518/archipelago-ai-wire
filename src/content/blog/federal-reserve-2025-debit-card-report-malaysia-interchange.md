@@ -121,6 +121,8 @@ For a reader who wants the wider picture of how a US financial regulator's decis
 
 > Also read: [Bank Negara says cash must stay as QR payments double to three billion in 2025](/blog/bank-negara-cash-in-circulation-qr-payments-2025/)
 
+> Also read: [US Federal Reserve proposes updating 20+ banking thresholds — what it means for Malaysian banks' US operations](/blog/fed-threshold-update-banking-regulations-malaysia-banks/)
+
 ## For you
 
 - **A small merchant who accepts cards:** ask your acquiring bank for the split between interchange, network fee and bank margin inside your merchant discount rate. The US report exists because a central bank decided the components should be visible; asking for the components is the step you control.
