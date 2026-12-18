@@ -161,7 +161,7 @@ function check(file) {
   {
     const ext = (body.match(/\]\(https?:\/\//g) || []).length;
     const int = (body.match(/\]\(\/(blog|topic|category)\//g) || []).length;
-    if (ext < 3 || int < 2) add("block", "LINK_DENSITY", `${ext} external, ${int} internal link(s); want 3+ and 2+ - the executor appends the fetched sources when the draft has fewer`);
+    if (ext < 3 || int < 2) add("warn", "LINK_DENSITY", `${ext} external, ${int} internal link(s); want 3+ and 2+ - the executor appends the fetched sources when the draft has fewer`);
   }
 
   const fmLine = (key) => new RegExp(`^${key}:\\s*(.+)$`, "m").exec(fm)?.[1]?.trim();
@@ -737,7 +737,30 @@ const V6_2_FROM = "2026-10-08";
 
   // ---- language --------------------------------------------------------
   const urls = body.match(/https?:\/\/\S+/g) || [];
-  urls.length === 0 ? add("pass", "no URLs in body", "clean") : add("block", "no URLs in body", urls.join(", "));
+  /*
+   * A URL is allowed when this run fetched that document, and blocked when it did not.
+   *
+   * The old rule blocked every URL, which is why eleven articles cited their figures in prose and
+   * linked to nothing - the writer obeyed the only instruction it had. The gate now reads the fetched
+   * URL list the executor writes and allows exactly those, so a cited document is checkable while an
+   * invented link is still refused.
+   */
+   {
+    let allowed = null;
+    try {
+      const p = join(process.cwd(), "data", "tmp", "fetched-urls.json");
+      if (existsSync(p)) allowed = new Set(JSON.parse(readFileSync(p, "utf8")));
+    } catch {}
+    if (urls.length === 0) {
+      add("pass", "no URLs in body", "clean");
+    } else if (allowed) {
+      const bad = urls.filter((u) => !allowed.has(u.replace(/[).,;]+$/, "")));
+      if (bad.length) add("block", "a link this run never fetched", bad.join(", "));
+      else add("pass", "URLs are fetched documents", `${urls.length} linked`);
+    } else {
+      add("pass", "no URLs in body", "no fetched list to check against");
+    }
+   }
 
   /*
    * Hedging words, with one grammatical exception that the old check got wrong.

@@ -1185,6 +1185,13 @@ async function assembleFaq(article) {
     console.log(`  number    : the draft said #${previous}, the collection needs #${assigned} - assigned #${assigned}`);
   }
   writeFileSync(outFile, stripLeadingH1(ensureSourceLinks(withNumber, directive)), "utf8");
+
+/* The gate can then tell a link to a fetched document from a made-up one. */
+try {
+  const urls = (directive?._research?.fetched ?? []).map((f) => f?.url).filter((u) => typeof u === "string" && /^https?:\/\//.test(u));
+  mkdirSync(join(ROOT, "data", "tmp"), { recursive: true });
+  writeFileSync(join(ROOT, "data", "tmp", "fetched-urls.json"), JSON.stringify(urls, null, 2) + "\n", "utf8");
+} catch {}
   try {
     const tf = readFileSync(outFile, "utf8");
     const tv = /^information_gain:[^\n]*/m.exec(tf)?.[0] ?? "(absent)";
