@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-19T03:33:11.118Z",
-  "runId": "50437978666",
+  "at": "2026-12-19T11:23:44.777Z",
+  "runId": "50481226168",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "7d6d4903aa69e985c20f4a9f71d8b0b7c1918c9b",
+  "executionSha": "62043da8645396f6f79de44409631130dc340205",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "126 previous run(s), last 2026-12-18T21:37:04.842Z (FAILED)"
+      "detail": "127 previous run(s), last 2026-12-19T03:34:14.758Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "f35-singapore-rollout-malaysia-airspace-regional-balance from /data/directive.json"
+      "detail": "india-child-social-media-curbs-malaysia-platforms from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/f35-singapore-rollout-malaysia-airspace-regional-balance.md"
+      "detail": "draft at /data/drafts/india-child-social-media-curbs-malaysia-platforms.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/f35-singapore-rollout-malaysia-airspace-regional-balance.md"
+      "detail": "staged at src/content/blog/india-child-social-media-curbs-malaysia-platforms.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "f35-singapore-rollout-malaysia-airspace-regional-balance",
+  "article": "india-child-social-media-curbs-malaysia-platforms",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -87,11 +87,11 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0138,
-    "promptTokens": 68908,
-    "completionTokens": 5477
+    "usd": 0.01,
+    "promptTokens": 39794,
+    "completionTokens": 4162
   },
   "route": "script",
   "categoryActivity": {
@@ -113,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 23
+  "seconds": 20
 }

@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-17T01:43:49Z",
-  "sha": "369ca5541260213e83ce1d10818d4f9b5da60aa1",
-  "run": "49952655677",
+  "at": "2026-12-19T11:24:44Z",
+  "sha": "62043da8645396f6f79de44409631130dc340205",
+  "run": "50481226168",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
+  "article": "india-child-social-media-curbs-malaysia-platforms",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "skipped"

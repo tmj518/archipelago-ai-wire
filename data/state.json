@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-19T03:34:14.758Z",
+  "lastRun": "2026-12-19T11:24:44.252Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "f35-singapore-rollout-malaysia-airspace-regional-balance",
-  "runs": 127,
+  "lastArticle": "india-child-social-media-curbs-malaysia-platforms",
+  "runs": 128,
   "published": 0,
   "lastUsage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0138,
-    "promptTokens": 68908,
-    "completionTokens": 5477
+    "usd": 0.01,
+    "promptTokens": 39794,
+    "completionTokens": 4162
   },
-  "lastFinalizedRunId": "50437978666",
+  "lastFinalizedRunId": "50481226168",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "50437978666:1",
+  "lastFinalizedKey": "50481226168:1",
   "finalizedRuns": {
-    "50437978666": {
+    "50481226168": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "50437978666:1"
+      "finalizationKey": "50481226168:1"
     }
   },
   "publishedRunIds": [],
