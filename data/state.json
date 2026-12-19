@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-19T16:26:18.040Z",
+  "lastRun": "2026-12-19T20:49:02.806Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "us-methane-rule-2026-lng-export-malaysia-gas",
-  "runs": 129,
+  "lastArticle": "singapore-cda-ai-forecast-covid-flu-malaysia-travel-health",
+  "runs": 130,
   "published": 0,
   "lastUsage": {
-    "calls": 4,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0287,
-    "promptTokens": 98094,
-    "completionTokens": 6997
+    "usd": 0.0118,
+    "promptTokens": 51746,
+    "completionTokens": 4645
   },
-  "lastFinalizedRunId": "50510688299",
+  "lastFinalizedRunId": "50537697429",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "50510688299:1",
+  "lastFinalizedKey": "50537697429:1",
   "finalizedRuns": {
-    "50510688299": {
+    "50537697429": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "50510688299:1"
+      "finalizationKey": "50537697429:1"
     }
   },
   "publishedRunIds": [],

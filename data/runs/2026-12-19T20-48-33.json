@@ -1,0 +1,164 @@
+{
+  "at": "2026-12-19T20:47:47.841Z",
+  "runId": "50537697429",
+  "runAttempt": 1,
+  "workflow": "Content day",
+  "event": "schedule",
+  "executionSha": "5d0cff6d5d66bbb3b9deb9af5436c30d5fc3dcad",
+  "providers": [
+    "volces",
+    "deepseek"
+  ],
+  "steps": [
+    {
+      "name": "providers",
+      "ok": true,
+      "detail": "volces, deepseek"
+    },
+    {
+      "name": "state",
+      "ok": true,
+      "detail": "129 previous run(s), last 2026-12-19T16:26:18.040Z (FAILED)"
+    },
+    {
+      "name": "weekly ceiling",
+      "ok": true,
+      "detail": "10 of 25 net-new this week"
+    },
+    {
+      "name": "sections covered this week",
+      "ok": true,
+      "detail": "every section has a net-new article this week (7 sections)"
+    },
+    {
+      "name": "directive",
+      "ok": true,
+      "detail": "none at /data/directive.json"
+    },
+    {
+      "name": "research",
+      "ok": true,
+      "detail": "proposed singapore-cda-ai-forecast-covid-flu-malaysia-travel-health, 4 verified figure(s)"
+    },
+    {
+      "name": "directive figures",
+      "ok": true,
+      "detail": "4 sourced figure(s)"
+    },
+    {
+      "name": "writer",
+      "ok": true,
+      "detail": "draft at /data/drafts/singapore-cda-ai-forecast-covid-flu-malaysia-travel-health.md"
+    },
+    {
+      "name": "reviewer",
+      "ok": false,
+      "detail": "no parseable verdict"
+    },
+    {
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/singapore-cda-ai-forecast-covid-flu-malaysia-travel-health.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
+    },
+    {
+      "name": "state written",
+      "ok": true,
+      "detail": "verdict READY_FOR_PUBLISH"
+    }
+  ],
+  "verdict": "READY_FOR_PUBLISH",
+  "reasons": [
+    "review unavailable and published anyway: no usable reviewer result",
+    "the reviewer did not approve"
+  ],
+  "article": "singapore-cda-ai-forecast-covid-flu-malaysia-travel-health",
+  "commit": null,
+  "publicationStatus": "DRAFT_STAGED",
+  "reviewer": {
+    "status": "UNAVAILABLE",
+    "detail": "no usable reviewer result"
+  },
+  "registry": {
+    "status": "REBUILT"
+  },
+  "usage": {
+    "calls": 3,
+    "failed": 0,
+    "usd": 0.0118,
+    "promptTokens": 51746,
+    "completionTokens": 4645
+  },
+  "route": "script",
+  "categoryActivity": {
+    "malaysia-impact": 2,
+    "world": 0,
+    "success-cases": 4,
+    "work-education-family": 1,
+    "economy": 2,
+    "business-opportunities-risks": 1,
+    "tech-ai": 0
+  },
+  "uncoveredSections": [],
+  "researchLog": [
+    "  ok    malay-mail                 176624B  archived",
+    "  ok    fmt                        197836B  archived",
+    "  ok    cna-asia                    20031B  archived",
+    "  skip  dosm                            0B  not usable (recorded anyway)",
+    "  ok    mida                       152994B  archived",
+    "  ok    malay-mail-article         134715B  article archived",
+    "  ok    malay-mail-article         135690B  article archived",
+    "  ok    malay-mail-article         136882B  article archived",
+    "  ok    malay-mail-article         136362B  article archived",
+    "  ok    fmt-article                224117B  article archived",
+    "  ok    fmt-article                229462B  article archived",
+    "  ok    fmt-article                219601B  article archived",
+    "       rejected: 1838 chars, 8 numbers, nav 1.1/1k",
+    "  ok    fmt-article                229110B  article archived",
+    "       rejected: 1699 chars, 6 numbers, nav 1.2/1k",
+    "  ok    cna-asia-article           539968B  article archived",
+    "  ok    cna-asia-article           526098B  article archived",
+    "  articles : 8 followed from the listings",
+    "  ledger: 124 published subject(s) to avoid repeating",
+    "  corpus   : 7 article(s) from 3 source(s)",
+    "  proposing a subject from 7 archived article(s)...",
+    "  stream      : the endpoint answered as SSE, 777 delta(s) joined",
+    "  endpoint    : ep-20251220173606-gzxdg replied with 3040 characters but no document structure, trying the next one",
+    "  spent   : ~0.0019  (ceiling 0.40)",
+    "  model   : volces/ep-20251220173606-gzxdg",
+    "  feasible: true",
+    "  slug    : singapore-cda-ai-forecast-covid-flu-malaysia-travel-health",
+    "  keyword : Singapore AI disease forecast COVID-19 flu Malaysia travellers",
+    "  duplicate check: score 0",
+    "  slug    : singapore-cda-ai-forecast-covid-flu-malaysia-travel-health",
+    "  keyword : Singapore AI disease forecast COVID-19 flu Malaysia travellers",
+    "  category: malaysia-impact",
+    "  figures : 4",
+    "  evidence check:",
+    "    external figures : 0",
+    "    verified         : 0",
+    "    failed           : 0",
+    "  wrote /data/directive.json",
+    "  spend this run: ~$0.0019",
+    "  Next: node tools/cloud-orchestrator.mjs   (which will write, review and publish)"
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "score": null,
+      "verdict": null,
+      "issues": []
+    }
+  ],
+  "qa": null,
+  "seconds": 46
+}

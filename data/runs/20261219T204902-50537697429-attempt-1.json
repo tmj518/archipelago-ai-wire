@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-17T17:33:46Z",
-  "sha": "e64148dbe53cc044fe0962f2d9e069c7804daeda",
-  "run": "50114619199",
+  "at": "2026-12-19T20:49:02Z",
+  "sha": "5d0cff6d5d66bbb3b9deb9af5436c30d5fc3dcad",
+  "run": "50537697429",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
+  "article": "singapore-cda-ai-forecast-covid-flu-malaysia-travel-health",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "skipped"
