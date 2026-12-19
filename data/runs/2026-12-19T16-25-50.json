@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-19T11:23:44.777Z",
-  "runId": "50481226168",
+  "at": "2026-12-19T16:25:30.739Z",
+  "runId": "50510688299",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "62043da8645396f6f79de44409631130dc340205",
+  "executionSha": "76f063ba38c9cae076a2ba84192e23bba43e16df",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "127 previous run(s), last 2026-12-19T03:34:14.758Z (FAILED)"
+      "detail": "128 previous run(s), last 2026-12-19T11:24:44.252Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "9 of 25 net-new this week"
+      "detail": "10 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "india-child-social-media-curbs-malaysia-platforms from /data/directive.json"
+      "detail": "us-methane-rule-2026-lng-export-malaysia-gas from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "5 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/india-child-social-media-curbs-malaysia-platforms.md"
+      "detail": "draft at /data/drafts/us-methane-rule-2026-lng-export-malaysia-gas.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/india-child-social-media-curbs-malaysia-platforms.md"
+      "detail": "staged at src/content/blog/us-methane-rule-2026-lng-export-malaysia-gas.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "india-child-social-media-curbs-malaysia-platforms",
+  "article": "us-methane-rule-2026-lng-export-malaysia-gas",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -87,17 +87,17 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 2,
+    "calls": 4,
     "failed": 0,
-    "usd": 0.01,
-    "promptTokens": 39794,
-    "completionTokens": 4162
+    "usd": 0.0287,
+    "promptTokens": 98094,
+    "completionTokens": 6997
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 2,
     "world": 0,
-    "success-cases": 3,
+    "success-cases": 4,
     "work-education-family": 1,
     "economy": 2,
     "business-opportunities-risks": 1,

@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-17T09:12:12Z",
-  "sha": "096a42a12d3f1996490fc81cb1d20810071a0e28",
-  "run": "50017279554",
+  "at": "2026-12-19T16:26:18Z",
+  "sha": "76f063ba38c9cae076a2ba84192e23bba43e16df",
+  "run": "50510688299",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
+  "article": "us-methane-rule-2026-lng-export-malaysia-gas",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "skipped"
