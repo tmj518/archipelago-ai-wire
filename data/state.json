@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-19T20:49:02.806Z",
+  "lastRun": "2026-12-19T23:43:53.259Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "singapore-cda-ai-forecast-covid-flu-malaysia-travel-health",
-  "runs": 130,
+  "lastArticle": "aadk-191832-drug-cases-2025-northern-corridor-prevalence",
+  "runs": 131,
   "published": 0,
   "lastUsage": {
-    "calls": 3,
+    "calls": 4,
     "failed": 0,
-    "usd": 0.0118,
-    "promptTokens": 51746,
-    "completionTokens": 4645
+    "usd": 0.0374,
+    "promptTokens": 104028,
+    "completionTokens": 8426
   },
-  "lastFinalizedRunId": "50537697429",
+  "lastFinalizedRunId": "50555049086",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "50537697429:1",
+  "lastFinalizedKey": "50555049086:1",
   "finalizedRuns": {
-    "50537697429": {
+    "50555049086": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "50537697429:1"
+      "finalizationKey": "50555049086:1"
     }
   },
   "publishedRunIds": [],

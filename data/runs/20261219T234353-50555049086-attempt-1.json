@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-17T21:43:40Z",
-  "sha": "7d9a813f1f2d3409f1fd0a350be3466745742e4d",
-  "run": "50164185248",
+  "at": "2026-12-19T23:43:53Z",
+  "sha": "f99c7d2d35f67b7cff29de5d75c1a87396c7961f",
+  "run": "50555049086",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
+  "article": "aadk-191832-drug-cases-2025-northern-corridor-prevalence",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "skipped"
