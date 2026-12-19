@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-18T21:31:20.315Z",
-  "runId": "50392131342",
+  "at": "2026-12-19T03:33:11.118Z",
+  "runId": "50437978666",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "c76352fde374f755e3d886a6ff4ffeb796b499b6",
+  "executionSha": "7d6d4903aa69e985c20f4a9f71d8b0b7c1918c9b",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "125 previous run(s), last 2026-12-18T17:19:25.715Z (FAILED)"
+      "detail": "126 previous run(s), last 2026-12-18T21:37:04.842Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "8 of 25 net-new this week"
+      "detail": "9 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "fed-threshold-update-banking-regulations-malaysia-banks from /data/directive.json"
+      "detail": "f35-singapore-rollout-malaysia-airspace-regional-balance from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "5 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/fed-threshold-update-banking-regulations-malaysia-banks.md"
+      "detail": "draft at /data/drafts/f35-singapore-rollout-malaysia-airspace-regional-balance.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/fed-threshold-update-banking-regulations-malaysia-banks.md"
+      "detail": "staged at src/content/blog/f35-singapore-rollout-malaysia-airspace-regional-balance.md"
     },
     {
       "name": "registry",
@@ -77,8 +77,8 @@
     "the reviewer did not approve",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "fed-threshold-update-banking-regulations-malaysia-banks",
-  "commit": "c29e832640a71891bf80b0fd3fdbd16941aef7ed",
+  "article": "f35-singapore-rollout-malaysia-airspace-regional-balance",
+  "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
     "status": "UNAVAILABLE",
@@ -88,11 +88,11 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0109,
-    "promptTokens": 40386,
-    "completionTokens": 4991
+    "usd": 0.0138,
+    "promptTokens": 68908,
+    "completionTokens": 5477
   },
   "route": "script",
   "categoryActivity": {
@@ -100,7 +100,7 @@
     "world": 0,
     "success-cases": 3,
     "work-education-family": 1,
-    "economy": 1,
+    "economy": 2,
     "business-opportunities-risks": 1,
     "tech-ai": 0
   },
@@ -114,19 +114,19 @@
     }
   ],
   "qa": null,
-  "seconds": 20,
+  "seconds": 23,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "50392131342:1",
-  "finalizedAt": "2026-12-18T21:37:04.842Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/fed-threshold-update-banking-regulations-malaysia-banks/",
-  "executionConclusion": "success",
-  "verifyOutcome": "failure",
+  "finalizationKey": "50437978666:1",
+  "finalizedAt": "2026-12-19T03:34:14.758Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/f35-singapore-rollout-malaysia-airspace-regional-balance/",
+  "executionConclusion": "failure",
+  "verifyOutcome": "skipped",
   "liveChecks": {
-    "status": "failure"
+    "status": "skipped"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "NOT_APPLICABLE",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   },

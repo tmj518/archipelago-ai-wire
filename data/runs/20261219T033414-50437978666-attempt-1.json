@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-16T23:43:52Z",
-  "sha": "76bf1effda653e3f6612f993df07f2a3d604d9b5",
-  "run": "49933885558",
+  "at": "2026-12-19T03:34:14Z",
+  "sha": "7d6d4903aa69e985c20f4a9f71d8b0b7c1918c9b",
+  "run": "50437978666",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
+  "article": "f35-singapore-rollout-malaysia-airspace-regional-balance",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "skipped"

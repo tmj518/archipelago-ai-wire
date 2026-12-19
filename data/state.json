@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-18T21:37:04.842Z",
+  "lastRun": "2026-12-19T03:34:14.758Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "fed-threshold-update-banking-regulations-malaysia-banks",
-  "runs": 126,
+  "lastArticle": "f35-singapore-rollout-malaysia-airspace-regional-balance",
+  "runs": 127,
   "published": 0,
   "lastUsage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0109,
-    "promptTokens": 40386,
-    "completionTokens": 4991
+    "usd": 0.0138,
+    "promptTokens": 68908,
+    "completionTokens": 5477
   },
-  "lastFinalizedRunId": "50392131342",
+  "lastFinalizedRunId": "50437978666",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "50392131342:1",
+  "lastFinalizedKey": "50437978666:1",
   "finalizedRuns": {
-    "50392131342": {
+    "50437978666": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "50392131342:1"
+      "finalizationKey": "50437978666:1"
     }
   },
   "publishedRunIds": [],
@@ -32,7 +32,7 @@
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "NOT_APPLICABLE",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }
