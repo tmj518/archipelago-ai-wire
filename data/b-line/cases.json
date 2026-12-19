@@ -163,6 +163,18 @@
       "used": true,
       "usedAt": "2026-12-18",
       "articleSlug": "magnolia-free-post-quantum-ca-one-person"
+    },
+    {
+      "id": "quin-paperback-rust-paid-rss-reader-solo-developer",
+      "person": "Quin (pseudonymous solo developer; real identity not stated in the fetched source)",
+      "product": "Paperback — a paid desktop RSS reader written in Rust, published on the developer's site quin.fyi",
+      "data": "No revenue, user counts or funding are disclosed in the fetched documents; pricing is listed on the product page and must be read there (\"see official pricing\")",
+      "sources": [
+        "one-person paid RSS reader"
+      ],
+      "used": true,
+      "usedAt": "2026-12-19",
+      "articleSlug": "quin-paperback-rust-paid-rss-reader-solo-developer"
     }
   ]
 }
