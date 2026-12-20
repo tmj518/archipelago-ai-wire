@@ -175,6 +175,18 @@
       "used": true,
       "usedAt": "2026-12-19",
       "articleSlug": "quin-paperback-rust-paid-rss-reader-solo-developer"
+    },
+    {
+      "id": "quin-rss-reader-one-developer-rust",
+      "person": "",
+      "product": "",
+      "data": "",
+      "sources": [
+        "one-developer paid RSS reader"
+      ],
+      "used": true,
+      "usedAt": "2026-12-20",
+      "articleSlug": "quin-rss-reader-one-developer-rust"
     }
   ]
 }
