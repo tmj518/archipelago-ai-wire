@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-20T03:16:51.169Z",
+  "lastRun": "2026-12-20T11:32:24.331Z",
   "lastVerdict": "FAILED",
   "lastArticle": "kuala-perlis-ferry-terminal-collision-electric-berth-closure",
-  "runs": 132,
+  "runs": 133,
   "published": 0,
   "lastUsage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0255,
-    "promptTokens": 69177,
-    "completionTokens": 6226
+    "usd": 0.016,
+    "promptTokens": 76277,
+    "completionTokens": 7167
   },
-  "lastFinalizedRunId": "50574444874",
+  "lastFinalizedRunId": "50619254891",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "50574444874:1",
+  "lastFinalizedKey": "50619254891:1",
   "finalizedRuns": {
-    "50574444874": {
+    "50619254891": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "50574444874:1"
+      "finalizationKey": "50619254891:1"
     }
   },
   "publishedRunIds": [],
@@ -28,7 +28,7 @@
     "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",

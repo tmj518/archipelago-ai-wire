@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-20T03:15:35.281Z",
-  "runId": "50574444874",
+  "at": "2026-12-20T11:31:35.915Z",
+  "runId": "50619254891",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "44cf585e6c15f08e786d766039c977dc067df7fd",
+  "executionSha": "053dfe48bba28f415bfec8865e482c9f16bb2f83",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "131 previous run(s), last 2026-12-19T23:43:53.259Z (FAILED)"
+      "detail": "132 previous run(s), last 2026-12-20T03:16:51.169Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "10 of 25 net-new this week"
+      "detail": "11 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "kuala-perlis-ferry-terminal-collision-electric-berth-closure from /data/directive.json"
+      "detail": "perak-flood-evacuees-kurau-bidor-river-danger-levels-december-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "5 sourced figure(s)"
+      "detail": "8 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/kuala-perlis-ferry-terminal-collision-electric-berth-closure.md"
+      "detail": "draft at /data/drafts/perak-flood-evacuees-kurau-bidor-river-danger-levels-december-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,17 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/kuala-perlis-ferry-terminal-collision-electric-berth-closure.md"
+      "detail": "staged at src/content/blog/perak-flood-evacuees-kurau-bidor-river-danger-levels-december-2026.md"
     },
     {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
-    },
-    {
-      "name": "inbound links",
-      "ok": true,
-      "detail": "2 older article(s) now link here"
+      "name": "publish",
+      "ok": false,
+      "detail": "rolled back after the gate: a link this run never fetched          https://www.malaymail"
     },
     {
       "name": "state written",
@@ -75,9 +70,10 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "publication not finalized: independent reviewer approval is missing"
+    "the staged article failed qa-check as a published file: a link this run never fetched          https://www.malaymail",
+    "publication not finalized: registry rebuild is not confirmed"
   ],
-  "article": "kuala-perlis-ferry-terminal-collision-electric-berth-closure",
+  "article": null,
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -85,20 +81,20 @@
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "usage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0255,
-    "promptTokens": 69177,
-    "completionTokens": 6226
+    "usd": 0.016,
+    "promptTokens": 76277,
+    "completionTokens": 7167
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 2,
     "world": 0,
-    "success-cases": 4,
+    "success-cases": 5,
     "work-education-family": 1,
     "economy": 2,
     "business-opportunities-risks": 1,
@@ -114,11 +110,11 @@
     }
   ],
   "qa": null,
-  "seconds": 45,
+  "seconds": 21,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "50574444874:1",
-  "finalizedAt": "2026-12-20T03:16:51.169Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/kuala-perlis-ferry-terminal-collision-electric-berth-closure/",
+  "finalizationKey": "50619254891:1",
+  "finalizedAt": "2026-12-20T11:32:24.331Z",
+  "productionUrl": null,
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {
