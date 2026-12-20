@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-20T11:31:35.915Z",
-  "runId": "50619254891",
+  "at": "2026-12-20T16:40:33.228Z",
+  "runId": "50651544273",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "053dfe48bba28f415bfec8865e482c9f16bb2f83",
+  "executionSha": "712cf650732e981045a5a6fbccb754da825953eb",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "132 previous run(s), last 2026-12-20T03:16:51.169Z (FAILED)"
+      "detail": "133 previous run(s), last 2026-12-20T11:32:24.331Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "perak-flood-evacuees-kurau-bidor-river-danger-levels-december-2026 from /data/directive.json"
+      "detail": "national-cyber-threat-level-alert-dec-24-malaysia from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "8 sourced figure(s)"
+      "detail": "3 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/perak-flood-evacuees-kurau-bidor-river-danger-levels-december-2026.md"
+      "detail": "draft at /data/drafts/national-cyber-threat-level-alert-dec-24-malaysia.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,17 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/perak-flood-evacuees-kurau-bidor-river-danger-levels-december-2026.md"
+      "detail": "staged at src/content/blog/national-cyber-threat-level-alert-dec-24-malaysia.md"
     },
     {
-      "name": "publish",
-      "ok": false,
-      "detail": "rolled back after the gate: a link this run never fetched          https://www.malaymail"
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
@@ -70,10 +75,9 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: a link this run never fetched          https://www.malaymail",
-    "publication not finalized: registry rebuild is not confirmed"
+    "publication not verified live; verify step outcome=skipped"
   ],
-  "article": null,
+  "article": "national-cyber-threat-level-alert-dec-24-malaysia",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -81,14 +85,14 @@
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.016,
-    "promptTokens": 76277,
-    "completionTokens": 7167
+    "usd": 0.0096,
+    "promptTokens": 39543,
+    "completionTokens": 3681
   },
   "route": "script",
   "categoryActivity": {
@@ -110,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 21,
+  "seconds": 18,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "50619254891:1",
-  "finalizedAt": "2026-12-20T11:32:24.331Z",
-  "productionUrl": null,
+  "finalizationKey": "50651544273:1",
+  "finalizedAt": "2026-12-20T16:41:20.329Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/national-cyber-threat-level-alert-dec-24-malaysia/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {

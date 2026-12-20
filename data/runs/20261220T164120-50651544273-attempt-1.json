@@ -1,18 +1,19 @@
 {
-  "at": "2026-12-18T17:19:25Z",
-  "sha": "7f144faf47eb88b242cabd3a435dd807cbbd77d2",
-  "run": "50347180245",
+  "at": "2026-12-20T16:41:20Z",
+  "sha": "712cf650732e981045a5a6fbccb754da825953eb",
+  "run": "50651544273",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
+  "article": "national-cyber-threat-level-alert-dec-24-malaysia",
   "commit": null,
   "reviewer": {
-    "status": "NOT_RUN"
+    "status": "UNAVAILABLE",
+    "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "skipped"
