@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-19T23:42:55.216Z",
-  "runId": "50555049086",
+  "at": "2026-12-20T03:15:35.281Z",
+  "runId": "50574444874",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "f99c7d2d35f67b7cff29de5d75c1a87396c7961f",
+  "executionSha": "44cf585e6c15f08e786d766039c977dc067df7fd",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "130 previous run(s), last 2026-12-19T20:49:02.806Z (FAILED)"
+      "detail": "131 previous run(s), last 2026-12-19T23:43:53.259Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "aadk-191832-drug-cases-2025-northern-corridor-prevalence from /data/directive.json"
+      "detail": "kuala-perlis-ferry-terminal-collision-electric-berth-closure from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "8 sourced figure(s)"
+      "detail": "5 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/aadk-191832-drug-cases-2025-northern-corridor-prevalence.md"
+      "detail": "draft at /data/drafts/kuala-perlis-ferry-terminal-collision-electric-berth-closure.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/aadk-191832-drug-cases-2025-northern-corridor-prevalence.md"
+      "detail": "staged at src/content/blog/kuala-perlis-ferry-terminal-collision-electric-berth-closure.md"
     },
     {
       "name": "registry",
@@ -77,7 +77,7 @@
     "the reviewer did not approve",
     "publication not finalized: independent reviewer approval is missing"
   ],
-  "article": "aadk-191832-drug-cases-2025-northern-corridor-prevalence",
+  "article": "kuala-perlis-ferry-terminal-collision-electric-berth-closure",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -88,11 +88,11 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 4,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0374,
-    "promptTokens": 104028,
-    "completionTokens": 8426
+    "usd": 0.0255,
+    "promptTokens": 69177,
+    "completionTokens": 6226
   },
   "route": "script",
   "categoryActivity": {
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 18,
+  "seconds": 45,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "50555049086:1",
-  "finalizedAt": "2026-12-19T23:43:53.259Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/aadk-191832-drug-cases-2025-northern-corridor-prevalence/",
+  "finalizationKey": "50574444874:1",
+  "finalizedAt": "2026-12-20T03:16:51.169Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/kuala-perlis-ferry-terminal-collision-electric-berth-closure/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {

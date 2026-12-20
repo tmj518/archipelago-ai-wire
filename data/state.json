@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-19T23:43:53.259Z",
+  "lastRun": "2026-12-20T03:16:51.169Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "aadk-191832-drug-cases-2025-northern-corridor-prevalence",
-  "runs": 131,
+  "lastArticle": "kuala-perlis-ferry-terminal-collision-electric-berth-closure",
+  "runs": 132,
   "published": 0,
   "lastUsage": {
-    "calls": 4,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0374,
-    "promptTokens": 104028,
-    "completionTokens": 8426
+    "usd": 0.0255,
+    "promptTokens": 69177,
+    "completionTokens": 6226
   },
-  "lastFinalizedRunId": "50555049086",
+  "lastFinalizedRunId": "50574444874",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "50555049086:1",
+  "lastFinalizedKey": "50574444874:1",
   "finalizedRuns": {
-    "50555049086": {
+    "50574444874": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "50555049086:1"
+      "finalizationKey": "50574444874:1"
     }
   },
   "publishedRunIds": [],

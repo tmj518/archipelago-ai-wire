@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-18T03:39:49Z",
-  "sha": "80da282bacab5d6a81dd631a6facb3f12753d2db",
-  "run": "50218480721",
+  "at": "2026-12-20T03:16:51Z",
+  "sha": "44cf585e6c15f08e786d766039c977dc067df7fd",
+  "run": "50574444874",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
+  "article": "kuala-perlis-ferry-terminal-collision-electric-berth-closure",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "skipped"
