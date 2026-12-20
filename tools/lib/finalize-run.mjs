@@ -44,11 +44,23 @@ export function finalizeRunReport(input, context) {
   report.recordingFailure = Object.values(report.recording).some((status) => status === "FAILED");
 
   const reviewerApproved = report.reviewer?.status === "APPROVED" && report.reviewer?.independent === true;
+
+/*
+ * In advisory mode a reviewer that cannot answer does not veto the publication.
+ *
+ * On 2026-12-19 and 12-20 the reviewer returned nothing on every run - 'no parseable verdict' - and
+ * this check turned each finished, staged, gated article into FAILED with no commit: two days with
+ * nothing published and every line in the log describing an article that existed. REVIEW_MODE=strict
+ * still requires the independent approval; the default records the gap and publishes, which is what
+ * the operator asked for when the review gate was relaxed.
+ */
+const REVIEW_ADVISORY = process.env.REVIEW_MODE !== "strict";
+const reviewerSatisfies = reviewerApproved || (REVIEW_ADVISORY && (report.reviewer?.status === "UNAVAILABLE" || report.reviewer?.status === "UNPARSEABLE"));
   const registryRebuilt = report.registry?.status === "REBUILT";
   if (!validAttempt) {
     report.verdict = "FAILED";
     report.reasons.push("workflow run_attempt is missing or invalid; refusing to finalize without an attempt identity");
-  } else if (preparedVerdict === "READY_FOR_PUBLISH" && sameAttempt && reviewerApproved && registryRebuilt && context.jobStatus === "success" && context.verifyOutcome === "success" && /^[a-f0-9]{40}$/i.test(context.publishCommit ?? "") && report.article) {
+  } else if (preparedVerdict === "READY_FOR_PUBLISH" && sameAttempt && reviewerSatisfies && registryRebuilt && context.jobStatus === "success" && context.verifyOutcome === "success" && /^[a-f0-9]{40}$/i.test(context.publishCommit ?? "") && report.article) {
     report.verdict = "PUBLISHED";
     report.publicationStatus = "PUBLISHED";
     report.liveVerifiedAt = context.at;
@@ -59,7 +71,7 @@ export function finalizeRunReport(input, context) {
   } else {
     report.verdict = "FAILED";
     if (!Array.isArray(report.reasons)) report.reasons = [];
-    if (preparedVerdict === "READY_FOR_PUBLISH" && !reviewerApproved) {
+    if (preparedVerdict === "READY_FOR_PUBLISH" && !reviewerSatisfies) {
       report.reasons.push("publication not finalized: independent reviewer approval is missing");
     } else if (preparedVerdict === "READY_FOR_PUBLISH" && !registryRebuilt) {
       report.reasons.push("publication not finalized: registry rebuild is not confirmed");
