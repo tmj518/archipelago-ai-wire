@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-18T21:37:04Z",
-  "sha": "c76352fde374f755e3d886a6ff4ffeb796b499b6",
-  "run": "50392131342",
+  "at": "2026-12-20T21:01:02Z",
+  "sha": "f1cdd9530117d615d83ac9cca4a81b7a5773914a",
+  "run": "50679030225",
   "run_attempt": "1",
-  "workflow_status": "success",
+  "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "fed-threshold-update-banking-regulations-malaysia-banks",
-  "commit": "c29e832640a71891bf80b0fd3fdbd16941aef7ed",
+  "article": "malaysia-cyber-threat-level-alert-dec-24-2026",
+  "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
@@ -16,11 +16,11 @@
     "status": "REBUILT"
   },
   "live_checks": {
-    "status": "failure"
+    "status": "skipped"
   },
   "recording": {
     "rejectionReport": "RECORDED",
-    "feishuRelease": "RECORDED",
+    "feishuRelease": "NOT_APPLICABLE",
     "feishuRunLedger": "RECORDED",
     "githubRunLedger": "UNKNOWN (commit/push follows this finalization step)"
   }

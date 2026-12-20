@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-20T16:40:33.228Z",
-  "runId": "50651544273",
+  "at": "2026-12-20T21:00:09.702Z",
+  "runId": "50679030225",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "712cf650732e981045a5a6fbccb754da825953eb",
+  "executionSha": "f1cdd9530117d615d83ac9cca4a81b7a5773914a",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "133 previous run(s), last 2026-12-20T11:32:24.331Z (FAILED)"
+      "detail": "134 previous run(s), last 2026-12-20T16:41:20.329Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "national-cyber-threat-level-alert-dec-24-malaysia from /data/directive.json"
+      "detail": "malaysia-cyber-threat-level-alert-dec-24-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "3 sourced figure(s)"
+      "detail": "4 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/national-cyber-threat-level-alert-dec-24-malaysia.md"
+      "detail": "draft at /data/drafts/malaysia-cyber-threat-level-alert-dec-24-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/national-cyber-threat-level-alert-dec-24-malaysia.md"
+      "detail": "staged at src/content/blog/malaysia-cyber-threat-level-alert-dec-24-2026.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "national-cyber-threat-level-alert-dec-24-malaysia",
+  "article": "malaysia-cyber-threat-level-alert-dec-24-2026",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -87,11 +87,11 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0096,
-    "promptTokens": 39543,
-    "completionTokens": 3681
+    "usd": 0.0132,
+    "promptTokens": 70143,
+    "completionTokens": 4975
   },
   "route": "script",
   "categoryActivity": {
@@ -113,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 18
+  "seconds": 27
 }

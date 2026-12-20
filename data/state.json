@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-20T16:41:20.329Z",
+  "lastRun": "2026-12-20T21:01:02.389Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "national-cyber-threat-level-alert-dec-24-malaysia",
-  "runs": 134,
+  "lastArticle": "malaysia-cyber-threat-level-alert-dec-24-2026",
+  "runs": 135,
   "published": 0,
   "lastUsage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0096,
-    "promptTokens": 39543,
-    "completionTokens": 3681
+    "usd": 0.0132,
+    "promptTokens": 70143,
+    "completionTokens": 4975
   },
-  "lastFinalizedRunId": "50651544273",
+  "lastFinalizedRunId": "50679030225",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "50651544273:1",
+  "lastFinalizedKey": "50679030225:1",
   "finalizedRuns": {
-    "50651544273": {
+    "50679030225": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "50651544273:1"
+      "finalizationKey": "50679030225:1"
     }
   },
   "publishedRunIds": [],
