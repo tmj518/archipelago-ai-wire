@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-21T00:18:39.975Z",
-  "runId": "50699795903",
+  "at": "2026-12-21T10:00:02.774Z",
+  "runId": "50775313532",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "d72d082c84c261c0f30be10a74845f7d6c31aabd",
+  "executionSha": "d0d153769fbc5597cfd4a0cea1920b26dc92eb84",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "135 previous run(s), last 2026-12-20T21:01:02.389Z (FAILED)"
+      "detail": "136 previous run(s), last 2026-12-21T00:19:38.167Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "sara-rm100-credit-expiry-31-december-2026-electricity-afa-800kwh from /data/directive.json"
+      "detail": "fukushima-evacuation-lifted-futaba-sanaza-hatori-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/sara-rm100-credit-expiry-31-december-2026-electricity-afa-800kwh.md"
+      "detail": "draft at /data/drafts/fukushima-evacuation-lifted-futaba-sanaza-hatori-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,17 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/sara-rm100-credit-expiry-31-december-2026-electricity-afa-800kwh.md"
+      "detail": "staged at src/content/blog/fukushima-evacuation-lifted-futaba-sanaza-hatori-2026.md"
     },
     {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
-    },
-    {
-      "name": "inbound links",
-      "ok": true,
-      "detail": "2 older article(s) now link here"
+      "name": "publish",
+      "ok": false,
+      "detail": "rolled back after the gate: a link this run never fetched          https://www.freemalay"
     },
     {
       "name": "state written",
@@ -75,9 +70,10 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "publication not verified live; verify step outcome=skipped"
+    "the staged article failed qa-check as a published file: a link this run never fetched          https://www.freemalay",
+    "publication not finalized: registry rebuild is not confirmed"
   ],
-  "article": "sara-rm100-credit-expiry-31-december-2026-electricity-afa-800kwh",
+  "article": null,
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -85,14 +81,14 @@
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0178,
-    "promptTokens": 41371,
-    "completionTokens": 6013
+    "usd": 0.0116,
+    "promptTokens": 41064,
+    "completionTokens": 5715
   },
   "route": "script",
   "categoryActivity": {
@@ -114,11 +110,11 @@
     }
   ],
   "qa": null,
-  "seconds": 30,
+  "seconds": 37,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "50699795903:1",
-  "finalizedAt": "2026-12-21T00:19:38.167Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/sara-rm100-credit-expiry-31-december-2026-electricity-afa-800kwh/",
+  "finalizationKey": "50775313532:1",
+  "finalizedAt": "2026-12-21T10:01:12.343Z",
+  "productionUrl": null,
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {
