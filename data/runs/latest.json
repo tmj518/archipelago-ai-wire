@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-20T21:00:09.702Z",
-  "runId": "50679030225",
+  "at": "2026-12-21T00:18:39.975Z",
+  "runId": "50699795903",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "f1cdd9530117d615d83ac9cca4a81b7a5773914a",
+  "executionSha": "d72d082c84c261c0f30be10a74845f7d6c31aabd",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "134 previous run(s), last 2026-12-20T16:41:20.329Z (FAILED)"
+      "detail": "135 previous run(s), last 2026-12-20T21:01:02.389Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "11 of 25 net-new this week"
+      "detail": "0 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "malaysia-cyber-threat-level-alert-dec-24-2026 from /data/directive.json"
+      "detail": "sara-rm100-credit-expiry-31-december-2026-electricity-afa-800kwh from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "4 sourced figure(s)"
+      "detail": "7 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/malaysia-cyber-threat-level-alert-dec-24-2026.md"
+      "detail": "draft at /data/drafts/sara-rm100-credit-expiry-31-december-2026-electricity-afa-800kwh.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/malaysia-cyber-threat-level-alert-dec-24-2026.md"
+      "detail": "staged at src/content/blog/sara-rm100-credit-expiry-31-december-2026-electricity-afa-800kwh.md"
     },
     {
       "name": "registry",
@@ -77,7 +77,7 @@
     "the reviewer did not approve",
     "publication not verified live; verify step outcome=skipped"
   ],
-  "article": "malaysia-cyber-threat-level-alert-dec-24-2026",
+  "article": "sara-rm100-credit-expiry-31-december-2026-electricity-afa-800kwh",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -88,20 +88,20 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0132,
-    "promptTokens": 70143,
-    "completionTokens": 4975
+    "usd": 0.0178,
+    "promptTokens": 41371,
+    "completionTokens": 6013
   },
   "route": "script",
   "categoryActivity": {
-    "malaysia-impact": 2,
+    "malaysia-impact": 0,
     "world": 0,
-    "success-cases": 5,
-    "work-education-family": 1,
-    "economy": 2,
-    "business-opportunities-risks": 1,
+    "success-cases": 0,
+    "work-education-family": 0,
+    "economy": 0,
+    "business-opportunities-risks": 0,
     "tech-ai": 0
   },
   "uncoveredSections": [],
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 27,
+  "seconds": 30,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "50679030225:1",
-  "finalizedAt": "2026-12-20T21:01:02.389Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/malaysia-cyber-threat-level-alert-dec-24-2026/",
+  "finalizationKey": "50699795903:1",
+  "finalizedAt": "2026-12-21T00:19:38.167Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/sara-rm100-credit-expiry-31-december-2026-electricity-afa-800kwh/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {

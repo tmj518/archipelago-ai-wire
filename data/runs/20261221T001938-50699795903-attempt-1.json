@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-19T03:34:14Z",
-  "sha": "7d6d4903aa69e985c20f4a9f71d8b0b7c1918c9b",
-  "run": "50437978666",
+  "at": "2026-12-21T00:19:38Z",
+  "sha": "d72d082c84c261c0f30be10a74845f7d6c31aabd",
+  "run": "50699795903",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "f35-singapore-rollout-malaysia-airspace-regional-balance",
+  "article": "sara-rm100-credit-expiry-31-december-2026-electricity-afa-800kwh",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
