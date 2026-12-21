@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-21T10:00:02.774Z",
-  "runId": "50775313532",
+  "at": "2026-12-21T20:43:24.175Z",
+  "runId": "50894376670",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "d0d153769fbc5597cfd4a0cea1920b26dc92eb84",
+  "executionSha": "630ccadf71d665164e8cab06e128e34c25c536fd",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "136 previous run(s), last 2026-12-21T00:19:38.167Z (FAILED)"
+      "detail": "137 previous run(s), last 2026-12-21T10:01:12.343Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "fukushima-evacuation-lifted-futaba-sanaza-hatori-2026 from /data/directive.json"
+      "detail": "us-solar-robot-installation-malaysia-pv-jobs from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "7 sourced figure(s)"
+      "detail": "8 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/fukushima-evacuation-lifted-futaba-sanaza-hatori-2026.md"
+      "detail": "draft at /data/drafts/us-solar-robot-installation-malaysia-pv-jobs.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,17 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/fukushima-evacuation-lifted-futaba-sanaza-hatori-2026.md"
+      "detail": "staged at src/content/blog/us-solar-robot-installation-malaysia-pv-jobs.md"
     },
     {
-      "name": "publish",
-      "ok": false,
-      "detail": "rolled back after the gate: a link this run never fetched          https://www.freemalay"
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
@@ -70,10 +75,9 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: a link this run never fetched          https://www.freemalay",
-    "publication not finalized: registry rebuild is not confirmed"
+    "publication not verified live; verify step outcome=skipped"
   ],
-  "article": null,
+  "article": "us-solar-robot-installation-malaysia-pv-jobs",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -81,14 +85,14 @@
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0116,
-    "promptTokens": 41064,
-    "completionTokens": 5715
+    "usd": 0.0149,
+    "promptTokens": 69520,
+    "completionTokens": 6765
   },
   "route": "script",
   "categoryActivity": {
@@ -110,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 37,
+  "seconds": 23,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "50775313532:1",
-  "finalizedAt": "2026-12-21T10:01:12.343Z",
-  "productionUrl": null,
+  "finalizationKey": "50894376670:1",
+  "finalizedAt": "2026-12-21T20:44:23.846Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/us-solar-robot-installation-malaysia-pv-jobs/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {

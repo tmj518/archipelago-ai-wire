@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-19T16:26:18Z",
-  "sha": "76f063ba38c9cae076a2ba84192e23bba43e16df",
-  "run": "50510688299",
+  "at": "2026-12-21T20:44:23Z",
+  "sha": "630ccadf71d665164e8cab06e128e34c25c536fd",
+  "run": "50894376670",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "us-methane-rule-2026-lng-export-malaysia-gas",
+  "article": "us-solar-robot-installation-malaysia-pv-jobs",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",

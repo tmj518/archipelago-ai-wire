@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-21T10:01:12.343Z",
+  "lastRun": "2026-12-21T20:44:23.846Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "sara-rm100-credit-expiry-31-december-2026-electricity-afa-800kwh",
-  "runs": 137,
+  "lastArticle": "us-solar-robot-installation-malaysia-pv-jobs",
+  "runs": 138,
   "published": 0,
   "lastUsage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0116,
-    "promptTokens": 41064,
-    "completionTokens": 5715
+    "usd": 0.0149,
+    "promptTokens": 69520,
+    "completionTokens": 6765
   },
-  "lastFinalizedRunId": "50775313532",
+  "lastFinalizedRunId": "50894376670",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "50775313532:1",
+  "lastFinalizedKey": "50894376670:1",
   "finalizedRuns": {
-    "50775313532": {
+    "50894376670": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "50775313532:1"
+      "finalizationKey": "50894376670:1"
     }
   },
   "publishedRunIds": [],
@@ -28,7 +28,7 @@
     "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
