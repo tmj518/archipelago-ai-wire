@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-21T20:43:24.175Z",
-  "runId": "50894376670",
+  "at": "2026-12-21T23:58:55.643Z",
+  "runId": "50930140166",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "630ccadf71d665164e8cab06e128e34c25c536fd",
+  "executionSha": "dc9e0cbc60d8bb7916797f3d2d030e2d831b8cd3",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "137 previous run(s), last 2026-12-21T10:01:12.343Z (FAILED)"
+      "detail": "138 previous run(s), last 2026-12-21T20:44:23.846Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "us-solar-robot-installation-malaysia-pv-jobs from /data/directive.json"
+      "detail": "strava-year-in-sport-paywall-vibe-coders-malaysia from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "8 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/us-solar-robot-installation-malaysia-pv-jobs.md"
+      "detail": "draft at /data/drafts/strava-year-in-sport-paywall-vibe-coders-malaysia.md"
     },
     {
       "name": "reviewer",
@@ -53,17 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/us-solar-robot-installation-malaysia-pv-jobs.md"
+      "detail": "staged at src/content/blog/strava-year-in-sport-paywall-vibe-coders-malaysia.md"
     },
     {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
-    },
-    {
-      "name": "inbound links",
-      "ok": true,
-      "detail": "2 older article(s) now link here"
+      "name": "publish",
+      "ok": false,
+      "detail": "rolled back after the gate: a link this run never fetched          https://arstechnica.c"
     },
     {
       "name": "state written",
@@ -74,24 +69,25 @@
   "verdict": "READY_FOR_PUBLISH",
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
-    "the reviewer did not approve"
+    "the reviewer did not approve",
+    "the staged article failed qa-check as a published file: a link this run never fetched          https://arstechnica.c"
   ],
-  "article": "us-solar-robot-installation-malaysia-pv-jobs",
+  "article": null,
   "commit": null,
-  "publicationStatus": "DRAFT_STAGED",
+  "publicationStatus": "NOT_STAGED",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "usage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0149,
-    "promptTokens": 69520,
-    "completionTokens": 6765
+    "usd": 0.0102,
+    "promptTokens": 41304,
+    "completionTokens": 4412
   },
   "route": "script",
   "categoryActivity": {
@@ -113,5 +109,5 @@
     }
   ],
   "qa": null,
-  "seconds": 23
+  "seconds": 17
 }

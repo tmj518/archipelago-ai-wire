@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-21T20:44:23.846Z",
+  "lastRun": "2026-12-21T23:59:53.659Z",
   "lastVerdict": "FAILED",
   "lastArticle": "us-solar-robot-installation-malaysia-pv-jobs",
-  "runs": 138,
+  "runs": 139,
   "published": 0,
   "lastUsage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0149,
-    "promptTokens": 69520,
-    "completionTokens": 6765
+    "usd": 0.0102,
+    "promptTokens": 41304,
+    "completionTokens": 4412
   },
-  "lastFinalizedRunId": "50894376670",
+  "lastFinalizedRunId": "50930140166",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "50894376670:1",
+  "lastFinalizedKey": "50930140166:1",
   "finalizedRuns": {
-    "50894376670": {
+    "50930140166": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "50894376670:1"
+      "finalizationKey": "50930140166:1"
     }
   },
   "publishedRunIds": [],
@@ -28,7 +28,7 @@
     "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
