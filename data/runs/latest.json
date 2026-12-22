@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-22T11:18:33.045Z",
-  "runId": "51043709198",
+  "at": "2026-12-22T18:39:53.655Z",
+  "runId": "51138451392",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "workflow_dispatch",
-  "executionSha": "38dbaabedb977b674e018a02de256992e682cbe7",
+  "event": "schedule",
+  "executionSha": "e80447baf019724ccfcdb5eb060115bc78a8dd10",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "142 previous run(s), last 2026-12-22T09:48:36.034Z (FAILED)"
+      "detail": "143 previous run(s), last 2026-12-22T11:19:24.077Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "rts-link-fares-rm9-s9-johor-singapore-2026 from /data/directive.json"
+      "detail": "us-export-controls-match-act-malaysia-chip-supply-chain from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "5 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/rts-link-fares-rm9-s9-johor-singapore-2026.md"
+      "detail": "draft at /data/drafts/us-export-controls-match-act-malaysia-chip-supply-chain.md"
     },
     {
       "name": "reviewer",
@@ -53,17 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/rts-link-fares-rm9-s9-johor-singapore-2026.md"
+      "detail": "staged at src/content/blog/us-export-controls-match-act-malaysia-chip-supply-chain.md"
     },
     {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
-    },
-    {
-      "name": "inbound links",
-      "ok": true,
-      "detail": "2 older article(s) now link here"
+      "name": "publish",
+      "ok": false,
+      "detail": "rolled back after the gate: a link this run never fetched          https://arstechnica.c"
     },
     {
       "name": "state written",
@@ -75,9 +70,10 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "publication not verified live; verify step outcome=skipped"
+    "the staged article failed qa-check as a published file: a link this run never fetched          https://arstechnica.c",
+    "publication not finalized: registry rebuild is not confirmed"
   ],
-  "article": "rts-link-fares-rm9-s9-johor-singapore-2026",
+  "article": null,
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -85,14 +81,14 @@
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "usage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.011,
-    "promptTokens": 43034,
-    "completionTokens": 4893
+    "usd": 0.0117,
+    "promptTokens": 40813,
+    "completionTokens": 5247
   },
   "route": "script",
   "categoryActivity": {
@@ -114,11 +110,11 @@
     }
   ],
   "qa": null,
-  "seconds": 21,
+  "seconds": 20,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "51043709198:1",
-  "finalizedAt": "2026-12-22T11:19:24.077Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/rts-link-fares-rm9-s9-johor-singapore-2026/",
+  "finalizationKey": "51138451392:1",
+  "finalizedAt": "2026-12-22T18:40:47.462Z",
+  "productionUrl": null,
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {

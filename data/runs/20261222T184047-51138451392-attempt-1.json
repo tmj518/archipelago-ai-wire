@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-20T21:01:02Z",
-  "sha": "f1cdd9530117d615d83ac9cca4a81b7a5773914a",
-  "run": "50679030225",
+  "at": "2026-12-22T18:40:47Z",
+  "sha": "e80447baf019724ccfcdb5eb060115bc78a8dd10",
+  "run": "51138451392",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "malaysia-cyber-threat-level-alert-dec-24-2026",
+  "article": null,
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "live_checks": {
     "status": "skipped"
