@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-19T23:43:53Z",
-  "sha": "f99c7d2d35f67b7cff29de5d75c1a87396c7961f",
-  "run": "50555049086",
+  "at": "2026-12-22T02:04:46Z",
+  "sha": "bc5f63c05eb3583a48629f81e5287fcc9ab76350",
+  "run": "50950093955",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "aadk-191832-drug-cases-2025-northern-corridor-prevalence",
+  "article": "strava-year-in-sport-paywall-vibe-coder-tools-malaysia",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",

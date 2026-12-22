@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-21T23:58:55.643Z",
-  "runId": "50930140166",
+  "at": "2026-12-22T02:03:51.114Z",
+  "runId": "50950093955",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "schedule",
-  "executionSha": "dc9e0cbc60d8bb7916797f3d2d030e2d831b8cd3",
+  "event": "workflow_dispatch",
+  "executionSha": "bc5f63c05eb3583a48629f81e5287fcc9ab76350",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "138 previous run(s), last 2026-12-21T20:44:23.846Z (FAILED)"
+      "detail": "139 previous run(s), last 2026-12-21T23:59:53.659Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "strava-year-in-sport-paywall-vibe-coders-malaysia from /data/directive.json"
+      "detail": "strava-year-in-sport-paywall-vibe-coder-tools-malaysia from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/strava-year-in-sport-paywall-vibe-coders-malaysia.md"
+      "detail": "draft at /data/drafts/strava-year-in-sport-paywall-vibe-coder-tools-malaysia.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,17 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/strava-year-in-sport-paywall-vibe-coders-malaysia.md"
+      "detail": "staged at src/content/blog/strava-year-in-sport-paywall-vibe-coder-tools-malaysia.md"
     },
     {
-      "name": "publish",
-      "ok": false,
-      "detail": "rolled back after the gate: a link this run never fetched          https://arstechnica.c"
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
@@ -70,10 +75,9 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: a link this run never fetched          https://arstechnica.c",
-    "publication not finalized: registry rebuild is not confirmed"
+    "publication not verified live; verify step outcome=skipped"
   ],
-  "article": null,
+  "article": "strava-year-in-sport-paywall-vibe-coder-tools-malaysia",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -81,14 +85,14 @@
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0102,
-    "promptTokens": 41304,
-    "completionTokens": 4412
+    "usd": 0.0141,
+    "promptTokens": 69205,
+    "completionTokens": 6181
   },
   "route": "script",
   "categoryActivity": {
@@ -110,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 17,
+  "seconds": 23,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "50930140166:1",
-  "finalizedAt": "2026-12-21T23:59:53.659Z",
-  "productionUrl": null,
+  "finalizationKey": "50950093955:1",
+  "finalizedAt": "2026-12-22T02:04:46.943Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/strava-year-in-sport-paywall-vibe-coder-tools-malaysia/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {
