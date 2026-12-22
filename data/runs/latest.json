@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-22T09:47:29.608Z",
-  "runId": "51025678863",
+  "at": "2026-12-22T11:18:33.045Z",
+  "runId": "51043709198",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "schedule",
-  "executionSha": "24bc703bc6ddb221ee09f560f5d8b89d8e52e919",
+  "event": "workflow_dispatch",
+  "executionSha": "38dbaabedb977b674e018a02de256992e682cbe7",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "141 previous run(s), last 2026-12-22T02:34:04.012Z (FAILED)"
+      "detail": "142 previous run(s), last 2026-12-22T09:48:36.034Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "rts-link-fares-s9-rm9-johor-singapore-commuters from /data/directive.json"
+      "detail": "rts-link-fares-rm9-s9-johor-singapore-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "5 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/rts-link-fares-s9-rm9-johor-singapore-commuters.md"
+      "detail": "draft at /data/drafts/rts-link-fares-rm9-s9-johor-singapore-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/rts-link-fares-s9-rm9-johor-singapore-commuters.md"
+      "detail": "staged at src/content/blog/rts-link-fares-rm9-s9-johor-singapore-2026.md"
     },
     {
       "name": "registry",
@@ -77,7 +77,7 @@
     "the reviewer did not approve",
     "publication not verified live; verify step outcome=skipped"
   ],
-  "article": "rts-link-fares-s9-rm9-johor-singapore-commuters",
+  "article": "rts-link-fares-rm9-s9-johor-singapore-2026",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -90,9 +90,9 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0102,
-    "promptTokens": 40511,
-    "completionTokens": 4236
+    "usd": 0.011,
+    "promptTokens": 43034,
+    "completionTokens": 4893
   },
   "route": "script",
   "categoryActivity": {
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 25,
+  "seconds": 21,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "51025678863:1",
-  "finalizedAt": "2026-12-22T09:48:36.034Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/rts-link-fares-s9-rm9-johor-singapore-commuters/",
+  "finalizationKey": "51043709198:1",
+  "finalizedAt": "2026-12-22T11:19:24.077Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/rts-link-fares-rm9-s9-johor-singapore-2026/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {

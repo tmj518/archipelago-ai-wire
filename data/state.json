@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-22T09:48:36.034Z",
+  "lastRun": "2026-12-22T11:19:24.077Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "rts-link-fares-s9-rm9-johor-singapore-commuters",
-  "runs": 142,
+  "lastArticle": "rts-link-fares-rm9-s9-johor-singapore-2026",
+  "runs": 143,
   "published": 0,
   "lastUsage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0102,
-    "promptTokens": 40511,
-    "completionTokens": 4236
+    "usd": 0.011,
+    "promptTokens": 43034,
+    "completionTokens": 4893
   },
-  "lastFinalizedRunId": "51025678863",
+  "lastFinalizedRunId": "51043709198",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "51025678863:1",
+  "lastFinalizedKey": "51043709198:1",
   "finalizedRuns": {
-    "51025678863": {
+    "51043709198": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "51025678863:1"
+      "finalizationKey": "51043709198:1"
     }
   },
   "publishedRunIds": [],

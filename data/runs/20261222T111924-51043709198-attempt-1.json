@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-20T16:41:20Z",
-  "sha": "712cf650732e981045a5a6fbccb754da825953eb",
-  "run": "50651544273",
+  "at": "2026-12-22T11:19:24Z",
+  "sha": "38dbaabedb977b674e018a02de256992e682cbe7",
+  "run": "51043709198",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "national-cyber-threat-level-alert-dec-24-malaysia",
+  "article": "rts-link-fares-rm9-s9-johor-singapore-2026",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
