@@ -187,6 +187,18 @@
       "used": true,
       "usedAt": "2026-12-20",
       "articleSlug": "quin-rss-reader-one-developer-rust"
+    },
+    {
+      "id": "quin-paid-rss-reader-one-developer",
+      "person": "",
+      "product": "",
+      "data": "",
+      "sources": [
+        "Quin RSS reader one developer"
+      ],
+      "used": true,
+      "usedAt": "2026-12-22",
+      "articleSlug": "quin-paid-rss-reader-one-developer"
     }
   ]
 }
