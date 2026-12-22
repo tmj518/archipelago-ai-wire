@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-22T19:07:00.831Z",
-  "runId": "51144228522",
+  "at": "2026-12-22T22:42:02.121Z",
+  "runId": "51188774592",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "workflow_dispatch",
-  "executionSha": "f4df622af208290fb17987d92b5db175549ac194",
+  "event": "schedule",
+  "executionSha": "6d9fa9715b5e5b811612da938177d04c37898e83",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "144 previous run(s), last 2026-12-22T18:40:47.462Z (FAILED)"
+      "detail": "145 previous run(s), last 2026-12-22T19:07:55.769Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "0 of 25 net-new this week"
+      "detail": "1 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "rts-link-fares-rm9-sgd9-johor-singapore-december-2026 from /data/directive.json"
+      "detail": "spacex-starship-full-reusability-launch-costs-malaysia-satellite-industry from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "8 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/rts-link-fares-rm9-sgd9-johor-singapore-december-2026.md"
+      "detail": "draft at /data/drafts/spacex-starship-full-reusability-launch-costs-malaysia-satellite-industry.md"
     },
     {
       "name": "reviewer",
@@ -53,17 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/rts-link-fares-rm9-sgd9-johor-singapore-december-2026.md"
+      "detail": "staged at src/content/blog/spacex-starship-full-reusability-launch-costs-malaysia-satellite-industry.md"
     },
     {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
-    },
-    {
-      "name": "inbound links",
-      "ok": true,
-      "detail": "2 older article(s) now link here"
+      "name": "publish",
+      "ok": false,
+      "detail": "rolled back after the gate: AI summary 40-100 words                101 words"
     },
     {
       "name": "state written",
@@ -74,30 +69,31 @@
   "verdict": "READY_FOR_PUBLISH",
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
-    "the reviewer did not approve"
+    "the reviewer did not approve",
+    "the staged article failed qa-check as a published file: AI summary 40-100 words                101 words"
   ],
-  "article": "rts-link-fares-rm9-sgd9-johor-singapore-december-2026",
+  "article": null,
   "commit": null,
-  "publicationStatus": "DRAFT_STAGED",
+  "publicationStatus": "NOT_STAGED",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "usage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.017,
-    "promptTokens": 41240,
-    "completionTokens": 5330
+    "usd": 0.0119,
+    "promptTokens": 42262,
+    "completionTokens": 5652
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 0,
     "world": 0,
-    "success-cases": 0,
+    "success-cases": 1,
     "work-education-family": 0,
     "economy": 0,
     "business-opportunities-risks": 0,
@@ -113,5 +109,5 @@
     }
   ],
   "qa": null,
-  "seconds": 19
+  "seconds": 22
 }
