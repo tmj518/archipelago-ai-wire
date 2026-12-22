@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-22T02:34:04.012Z",
+  "lastRun": "2026-12-22T09:48:36.034Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "mida-nis-2026-rm350-4-billion-approved-investments-152090-jobs",
-  "runs": 141,
+  "lastArticle": "rts-link-fares-s9-rm9-johor-singapore-commuters",
+  "runs": 142,
   "published": 0,
   "lastUsage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0271,
-    "promptTokens": 69723,
-    "completionTokens": 7497
+    "usd": 0.0102,
+    "promptTokens": 40511,
+    "completionTokens": 4236
   },
-  "lastFinalizedRunId": "50954666758",
+  "lastFinalizedRunId": "51025678863",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "50954666758:1",
+  "lastFinalizedKey": "51025678863:1",
   "finalizedRuns": {
-    "50954666758": {
+    "51025678863": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "50954666758:1"
+      "finalizationKey": "51025678863:1"
     }
   },
   "publishedRunIds": [],

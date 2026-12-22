@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-20T11:32:24Z",
-  "sha": "053dfe48bba28f415bfec8865e482c9f16bb2f83",
-  "run": "50619254891",
+  "at": "2026-12-22T09:48:36Z",
+  "sha": "24bc703bc6ddb221ee09f560f5d8b89d8e52e919",
+  "run": "51025678863",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
+  "article": "rts-link-fares-s9-rm9-johor-singapore-commuters",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "skipped"

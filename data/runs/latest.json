@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-22T02:33:04.936Z",
-  "runId": "50954666758",
+  "at": "2026-12-22T09:47:29.608Z",
+  "runId": "51025678863",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "45976f0a57b593c8e35ebb9e23242ff3fbd8d7ce",
+  "executionSha": "24bc703bc6ddb221ee09f560f5d8b89d8e52e919",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "140 previous run(s), last 2026-12-22T02:04:46.943Z (FAILED)"
+      "detail": "141 previous run(s), last 2026-12-22T02:34:04.012Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "mida-nis-2026-rm350-4-billion-approved-investments-152090-jobs from /data/directive.json"
+      "detail": "rts-link-fares-s9-rm9-johor-singapore-commuters from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "8 sourced figure(s)"
+      "detail": "5 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/mida-nis-2026-rm350-4-billion-approved-investments-152090-jobs.md"
+      "detail": "draft at /data/drafts/rts-link-fares-s9-rm9-johor-singapore-commuters.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/mida-nis-2026-rm350-4-billion-approved-investments-152090-jobs.md"
+      "detail": "staged at src/content/blog/rts-link-fares-s9-rm9-johor-singapore-commuters.md"
     },
     {
       "name": "registry",
@@ -77,7 +77,7 @@
     "the reviewer did not approve",
     "publication not verified live; verify step outcome=skipped"
   ],
-  "article": "mida-nis-2026-rm350-4-billion-approved-investments-152090-jobs",
+  "article": "rts-link-fares-s9-rm9-johor-singapore-commuters",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -88,11 +88,11 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0271,
-    "promptTokens": 69723,
-    "completionTokens": 7497
+    "usd": 0.0102,
+    "promptTokens": 40511,
+    "completionTokens": 4236
   },
   "route": "script",
   "categoryActivity": {
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 22,
+  "seconds": 25,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "50954666758:1",
-  "finalizedAt": "2026-12-22T02:34:04.012Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/mida-nis-2026-rm350-4-billion-approved-investments-152090-jobs/",
+  "finalizationKey": "51025678863:1",
+  "finalizedAt": "2026-12-22T09:48:36.034Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/rts-link-fares-s9-rm9-johor-singapore-commuters/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {
