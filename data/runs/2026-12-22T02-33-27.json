@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-22T02:03:51.114Z",
-  "runId": "50950093955",
+  "at": "2026-12-22T02:33:04.936Z",
+  "runId": "50954666758",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "workflow_dispatch",
-  "executionSha": "bc5f63c05eb3583a48629f81e5287fcc9ab76350",
+  "event": "schedule",
+  "executionSha": "45976f0a57b593c8e35ebb9e23242ff3fbd8d7ce",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "139 previous run(s), last 2026-12-21T23:59:53.659Z (FAILED)"
+      "detail": "140 previous run(s), last 2026-12-22T02:04:46.943Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "strava-year-in-sport-paywall-vibe-coder-tools-malaysia from /data/directive.json"
+      "detail": "mida-nis-2026-rm350-4-billion-approved-investments-152090-jobs from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "8 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/strava-year-in-sport-paywall-vibe-coder-tools-malaysia.md"
+      "detail": "draft at /data/drafts/mida-nis-2026-rm350-4-billion-approved-investments-152090-jobs.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/strava-year-in-sport-paywall-vibe-coder-tools-malaysia.md"
+      "detail": "staged at src/content/blog/mida-nis-2026-rm350-4-billion-approved-investments-152090-jobs.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "strava-year-in-sport-paywall-vibe-coder-tools-malaysia",
+  "article": "mida-nis-2026-rm350-4-billion-approved-investments-152090-jobs",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -89,9 +89,9 @@
   "usage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0141,
-    "promptTokens": 69205,
-    "completionTokens": 6181
+    "usd": 0.0271,
+    "promptTokens": 69723,
+    "completionTokens": 7497
   },
   "route": "script",
   "categoryActivity": {
@@ -113,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 23
+  "seconds": 22
 }

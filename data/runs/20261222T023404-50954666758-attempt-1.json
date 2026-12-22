@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-20T03:16:51Z",
-  "sha": "44cf585e6c15f08e786d766039c977dc067df7fd",
-  "run": "50574444874",
+  "at": "2026-12-22T02:34:04Z",
+  "sha": "45976f0a57b593c8e35ebb9e23242ff3fbd8d7ce",
+  "run": "50954666758",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "kuala-perlis-ferry-terminal-collision-electric-berth-closure",
+  "article": "mida-nis-2026-rm350-4-billion-approved-investments-152090-jobs",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",

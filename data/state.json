@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-22T02:04:46.943Z",
+  "lastRun": "2026-12-22T02:34:04.012Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "strava-year-in-sport-paywall-vibe-coder-tools-malaysia",
-  "runs": 140,
+  "lastArticle": "mida-nis-2026-rm350-4-billion-approved-investments-152090-jobs",
+  "runs": 141,
   "published": 0,
   "lastUsage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0141,
-    "promptTokens": 69205,
-    "completionTokens": 6181
+    "usd": 0.0271,
+    "promptTokens": 69723,
+    "completionTokens": 7497
   },
-  "lastFinalizedRunId": "50950093955",
+  "lastFinalizedRunId": "50954666758",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "50950093955:1",
+  "lastFinalizedKey": "50954666758:1",
   "finalizedRuns": {
-    "50950093955": {
+    "50954666758": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "50950093955:1"
+      "finalizationKey": "50954666758:1"
     }
   },
   "publishedRunIds": [],
