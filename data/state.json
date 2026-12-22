@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-22T18:40:47.462Z",
+  "lastRun": "2026-12-22T19:07:55.769Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "rts-link-fares-rm9-s9-johor-singapore-2026",
-  "runs": 144,
+  "lastArticle": "rts-link-fares-rm9-sgd9-johor-singapore-december-2026",
+  "runs": 145,
   "published": 0,
   "lastUsage": {
     "calls": 3,
     "failed": 0,
-    "usd": 0.0117,
-    "promptTokens": 40813,
-    "completionTokens": 5247
+    "usd": 0.017,
+    "promptTokens": 41240,
+    "completionTokens": 5330
   },
-  "lastFinalizedRunId": "51138451392",
+  "lastFinalizedRunId": "51144228522",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "51138451392:1",
+  "lastFinalizedKey": "51144228522:1",
   "finalizedRuns": {
-    "51138451392": {
+    "51144228522": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "51138451392:1"
+      "finalizationKey": "51144228522:1"
     }
   },
   "publishedRunIds": [],
@@ -28,7 +28,7 @@
     "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
