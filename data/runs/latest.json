@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-23T09:29:30.656Z",
-  "runId": "51297847760",
+  "at": "2026-12-23T18:34:33.115Z",
+  "runId": "51407839691",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "45f431bf74e3307624734a203647aeefe13b74f1",
+  "executionSha": "ce7a19f1c9337f05b54817e55f209d980e2d2f65",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "147 previous run(s), last 2026-12-23T00:59:26.054Z (FAILED)"
+      "detail": "148 previous run(s), last 2026-12-23T09:30:54.164Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "mef-salary-survey-2026-2027-wage-growth-bonuses from /data/directive.json"
+      "detail": "ekve-section-2-ampang-ukay-perdana-toll-free-january-2027 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "8 sourced figure(s)"
+      "detail": "4 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/mef-salary-survey-2026-2027-wage-growth-bonuses.md"
+      "detail": "draft at /data/drafts/ekve-section-2-ampang-ukay-perdana-toll-free-january-2027.md"
     },
     {
       "name": "reviewer",
@@ -53,17 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/mef-salary-survey-2026-2027-wage-growth-bonuses.md"
+      "detail": "staged at src/content/blog/ekve-section-2-ampang-ukay-perdana-toll-free-january-2027.md"
     },
     {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
-    },
-    {
-      "name": "inbound links",
-      "ok": true,
-      "detail": "2 older article(s) now link here"
+      "name": "publish",
+      "ok": false,
+      "detail": "rolled back after the gate: a link this run never fetched          https://www.malaymail"
     },
     {
       "name": "state written",
@@ -75,9 +70,10 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "publication not verified live; verify step outcome=skipped"
+    "the staged article failed qa-check as a published file: a link this run never fetched          https://www.malaymail",
+    "publication not finalized: registry rebuild is not confirmed"
   ],
-  "article": "mef-salary-survey-2026-2027-wage-growth-bonuses",
+  "article": null,
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -85,14 +81,14 @@
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.018,
-    "promptTokens": 42278,
-    "completionTokens": 6021
+    "usd": 0.0163,
+    "promptTokens": 38957,
+    "completionTokens": 5301
   },
   "route": "script",
   "categoryActivity": {
@@ -114,11 +110,11 @@
     }
   ],
   "qa": null,
-  "seconds": 43,
+  "seconds": 21,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "51297847760:1",
-  "finalizedAt": "2026-12-23T09:30:54.164Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/mef-salary-survey-2026-2027-wage-growth-bonuses/",
+  "finalizationKey": "51407839691:1",
+  "finalizedAt": "2026-12-23T18:35:32.824Z",
+  "productionUrl": null,
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {

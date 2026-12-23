@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-22T02:04:46Z",
-  "sha": "bc5f63c05eb3583a48629f81e5287fcc9ab76350",
-  "run": "50950093955",
+  "at": "2026-12-23T18:35:32Z",
+  "sha": "ce7a19f1c9337f05b54817e55f209d980e2d2f65",
+  "run": "51407839691",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "strava-year-in-sport-paywall-vibe-coder-tools-malaysia",
+  "article": null,
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "live_checks": {
     "status": "skipped"

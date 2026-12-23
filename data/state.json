@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-23T09:30:54.164Z",
+  "lastRun": "2026-12-23T18:35:32.824Z",
   "lastVerdict": "FAILED",
   "lastArticle": "mef-salary-survey-2026-2027-wage-growth-bonuses",
-  "runs": 148,
+  "runs": 149,
   "published": 0,
   "lastUsage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.018,
-    "promptTokens": 42278,
-    "completionTokens": 6021
+    "usd": 0.0163,
+    "promptTokens": 38957,
+    "completionTokens": 5301
   },
-  "lastFinalizedRunId": "51297847760",
+  "lastFinalizedRunId": "51407839691",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "51297847760:1",
+  "lastFinalizedKey": "51407839691:1",
   "finalizedRuns": {
-    "51297847760": {
+    "51407839691": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "51297847760:1"
+      "finalizationKey": "51407839691:1"
     }
   },
   "publishedRunIds": [],
@@ -28,7 +28,7 @@
     "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
