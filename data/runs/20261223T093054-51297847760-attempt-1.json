@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-21T23:59:53Z",
-  "sha": "dc9e0cbc60d8bb7916797f3d2d030e2d831b8cd3",
-  "run": "50930140166",
+  "at": "2026-12-23T09:30:54Z",
+  "sha": "45f431bf74e3307624734a203647aeefe13b74f1",
+  "run": "51297847760",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
+  "article": "mef-salary-survey-2026-2027-wage-growth-bonuses",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "skipped"

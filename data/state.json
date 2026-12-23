@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-23T00:59:26.054Z",
+  "lastRun": "2026-12-23T09:30:54.164Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "dewan-rakyat-mp-attendance-85-percent-allowances-2026",
-  "runs": 147,
+  "lastArticle": "mef-salary-survey-2026-2027-wage-growth-bonuses",
+  "runs": 148,
   "published": 0,
   "lastUsage": {
-    "calls": 6,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0559,
-    "promptTokens": 152705,
-    "completionTokens": 13374
+    "usd": 0.018,
+    "promptTokens": 42278,
+    "completionTokens": 6021
   },
-  "lastFinalizedRunId": "51213325404",
+  "lastFinalizedRunId": "51297847760",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "51213325404:1",
+  "lastFinalizedKey": "51297847760:1",
   "finalizedRuns": {
-    "51213325404": {
+    "51297847760": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "51213325404:1"
+      "finalizationKey": "51297847760:1"
     }
   },
   "publishedRunIds": [],

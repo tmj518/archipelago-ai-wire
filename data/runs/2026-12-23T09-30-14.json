@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-23T00:58:22.825Z",
-  "runId": "51213325404",
+  "at": "2026-12-23T09:29:30.656Z",
+  "runId": "51297847760",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "061a317c79cc93c9342f9be15095f1a7d73b92ea",
+  "executionSha": "45f431bf74e3307624734a203647aeefe13b74f1",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "146 previous run(s), last 2026-12-22T22:42:57.641Z (FAILED)"
+      "detail": "147 previous run(s), last 2026-12-23T00:59:26.054Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "dewan-rakyat-mp-attendance-85-percent-allowances-2026 from /data/directive.json"
+      "detail": "mef-salary-survey-2026-2027-wage-growth-bonuses from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/dewan-rakyat-mp-attendance-85-percent-allowances-2026.md"
+      "detail": "draft at /data/drafts/mef-salary-survey-2026-2027-wage-growth-bonuses.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/dewan-rakyat-mp-attendance-85-percent-allowances-2026.md"
+      "detail": "staged at src/content/blog/mef-salary-survey-2026-2027-wage-growth-bonuses.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "dewan-rakyat-mp-attendance-85-percent-allowances-2026",
+  "article": "mef-salary-survey-2026-2027-wage-growth-bonuses",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -87,11 +87,11 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 6,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0559,
-    "promptTokens": 152705,
-    "completionTokens": 13374
+    "usd": 0.018,
+    "promptTokens": 42278,
+    "completionTokens": 6021
   },
   "route": "script",
   "categoryActivity": {
@@ -113,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 23
+  "seconds": 43
 }
