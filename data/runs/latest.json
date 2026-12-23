@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-22T22:42:02.121Z",
-  "runId": "51188774592",
+  "at": "2026-12-23T00:58:22.825Z",
+  "runId": "51213325404",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "6d9fa9715b5e5b811612da938177d04c37898e83",
+  "executionSha": "061a317c79cc93c9342f9be15095f1a7d73b92ea",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "145 previous run(s), last 2026-12-22T19:07:55.769Z (FAILED)"
+      "detail": "146 previous run(s), last 2026-12-22T22:42:57.641Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "spacex-starship-full-reusability-launch-costs-malaysia-satellite-industry from /data/directive.json"
+      "detail": "dewan-rakyat-mp-attendance-85-percent-allowances-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/spacex-starship-full-reusability-launch-costs-malaysia-satellite-industry.md"
+      "detail": "draft at /data/drafts/dewan-rakyat-mp-attendance-85-percent-allowances-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,17 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/spacex-starship-full-reusability-launch-costs-malaysia-satellite-industry.md"
+      "detail": "staged at src/content/blog/dewan-rakyat-mp-attendance-85-percent-allowances-2026.md"
     },
     {
-      "name": "publish",
-      "ok": false,
-      "detail": "rolled back after the gate: AI summary 40-100 words                101 words"
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
@@ -70,10 +75,9 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: AI summary 40-100 words                101 words",
-    "publication not finalized: registry rebuild is not confirmed"
+    "publication not verified live; verify step outcome=skipped"
   ],
-  "article": null,
+  "article": "dewan-rakyat-mp-attendance-85-percent-allowances-2026",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -81,14 +85,14 @@
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
-    "calls": 3,
+    "calls": 6,
     "failed": 0,
-    "usd": 0.0119,
-    "promptTokens": 42262,
-    "completionTokens": 5652
+    "usd": 0.0559,
+    "promptTokens": 152705,
+    "completionTokens": 13374
   },
   "route": "script",
   "categoryActivity": {
@@ -110,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 22,
+  "seconds": 23,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "51188774592:1",
-  "finalizedAt": "2026-12-22T22:42:57.641Z",
-  "productionUrl": null,
+  "finalizationKey": "51213325404:1",
+  "finalizedAt": "2026-12-23T00:59:26.054Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/dewan-rakyat-mp-attendance-85-percent-allowances-2026/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {

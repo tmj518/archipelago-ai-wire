@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-21T20:44:23Z",
-  "sha": "630ccadf71d665164e8cab06e128e34c25c536fd",
-  "run": "50894376670",
+  "at": "2026-12-23T00:59:26Z",
+  "sha": "061a317c79cc93c9342f9be15095f1a7d73b92ea",
+  "run": "51213325404",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "us-solar-robot-installation-malaysia-pv-jobs",
+  "article": "dewan-rakyat-mp-attendance-85-percent-allowances-2026",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",

@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-22T22:42:57.641Z",
+  "lastRun": "2026-12-23T00:59:26.054Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "rts-link-fares-rm9-sgd9-johor-singapore-december-2026",
-  "runs": 146,
+  "lastArticle": "dewan-rakyat-mp-attendance-85-percent-allowances-2026",
+  "runs": 147,
   "published": 0,
   "lastUsage": {
-    "calls": 3,
+    "calls": 6,
     "failed": 0,
-    "usd": 0.0119,
-    "promptTokens": 42262,
-    "completionTokens": 5652
+    "usd": 0.0559,
+    "promptTokens": 152705,
+    "completionTokens": 13374
   },
-  "lastFinalizedRunId": "51188774592",
+  "lastFinalizedRunId": "51213325404",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "51188774592:1",
+  "lastFinalizedKey": "51213325404:1",
   "finalizedRuns": {
-    "51188774592": {
+    "51213325404": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "51188774592:1"
+      "finalizationKey": "51213325404:1"
     }
   },
   "publishedRunIds": [],
@@ -28,7 +28,7 @@
     "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
