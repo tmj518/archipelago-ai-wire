@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-24T18:13:44.717Z",
+  "lastRun": "2026-12-24T22:27:18.679Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "desac-gita-gite-closure-december-2026-malaysia-data-centres-solar",
-  "runs": 155,
+  "lastArticle": "desac-co-location-scheme-closes-31-december-2026",
+  "runs": 156,
   "published": 0,
   "lastUsage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0118,
-    "promptTokens": 40334,
-    "completionTokens": 6038
+    "usd": 0.0157,
+    "promptTokens": 39887,
+    "completionTokens": 4467
   },
-  "lastFinalizedRunId": "51641194733",
+  "lastFinalizedRunId": "51677844955",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "51641194733:1",
+  "lastFinalizedKey": "51677844955:1",
   "finalizedRuns": {
-    "51641194733": {
+    "51677844955": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "51641194733:1"
+      "finalizationKey": "51677844955:1"
     }
   },
   "publishedRunIds": [],

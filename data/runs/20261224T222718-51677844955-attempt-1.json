@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-23T00:59:26Z",
-  "sha": "061a317c79cc93c9342f9be15095f1a7d73b92ea",
-  "run": "51213325404",
+  "at": "2026-12-24T22:27:18Z",
+  "sha": "030b78b87b3bc9072212bd5071e60a13914ee824",
+  "run": "51677844955",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "dewan-rakyat-mp-attendance-85-percent-allowances-2026",
+  "article": "desac-co-location-scheme-closes-31-december-2026",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
