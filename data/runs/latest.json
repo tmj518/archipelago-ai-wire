@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-23T22:29:29.750Z",
-  "runId": "51453277643",
+  "at": "2026-12-24T00:10:43.941Z",
+  "runId": "51470080469",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "schedule",
-  "executionSha": "5fcdbf524d11d92cbdfd27d4ec8a1e99fbdca9d4",
+  "event": "workflow_dispatch",
+  "executionSha": "d256e70eaf7547689b292ba6a6562be0764db1bd",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "149 previous run(s), last 2026-12-23T18:35:32.824Z (FAILED)"
+      "detail": "150 previous run(s), last 2026-12-23T22:30:18.827Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "ekve-section-2-ampang-ukay-perdana-toll-free-december-2026 from /data/directive.json"
+      "detail": "macc-diplomat-nepal-bms-fees-rm46m-remand from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "4 sourced figure(s)"
+      "detail": "8 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/ekve-section-2-ampang-ukay-perdana-toll-free-december-2026.md"
+      "detail": "draft at /data/drafts/macc-diplomat-nepal-bms-fees-rm46m-remand.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/ekve-section-2-ampang-ukay-perdana-toll-free-december-2026.md"
+      "detail": "staged at src/content/blog/macc-diplomat-nepal-bms-fees-rm46m-remand.md"
     },
     {
       "name": "publish",
       "ok": false,
-      "detail": "rolled back after the gate: a link this run never fetched          https://www.malaymail"
+      "detail": "rolled back after the gate: no hedging words                       reportedly — in: Nepa"
     },
     {
       "name": "state written",
@@ -70,7 +70,7 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: a link this run never fetched          https://www.malaymail",
+    "the staged article failed qa-check as a published file: no hedging words                       reportedly — in: Nepa",
     "publication not finalized: registry rebuild is not confirmed"
   ],
   "article": null,
@@ -84,11 +84,11 @@
     "status": "NOT_RUN"
   },
   "usage": {
-    "calls": 2,
+    "calls": 6,
     "failed": 0,
-    "usd": 0.0099,
-    "promptTokens": 39384,
-    "completionTokens": 4121
+    "usd": 0.0229,
+    "promptTokens": 131231,
+    "completionTokens": 9276
   },
   "route": "script",
   "categoryActivity": {
@@ -110,10 +110,10 @@
     }
   ],
   "qa": null,
-  "seconds": 17,
+  "seconds": 21,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "51453277643:1",
-  "finalizedAt": "2026-12-23T22:30:18.827Z",
+  "finalizationKey": "51470080469:1",
+  "finalizedAt": "2026-12-24T00:11:46.627Z",
   "productionUrl": null,
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
