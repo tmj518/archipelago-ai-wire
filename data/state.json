@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-24T09:47:22.331Z",
+  "lastRun": "2026-12-24T11:22:27.895Z",
   "lastVerdict": "FAILED",
   "lastArticle": "spacex-starlink-ukraine-speed-cap-80mph-malaysia-satellite",
-  "runs": 153,
+  "runs": 154,
   "published": 0,
   "lastUsage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0104,
-    "promptTokens": 42331,
-    "completionTokens": 4303
+    "usd": 0.0181,
+    "promptTokens": 40457,
+    "completionTokens": 6522
   },
-  "lastFinalizedRunId": "51558371727",
+  "lastFinalizedRunId": "51574050593",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "51558371727:1",
+  "lastFinalizedKey": "51574050593:1",
   "finalizedRuns": {
-    "51558371727": {
+    "51574050593": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "51558371727:1"
+      "finalizationKey": "51574050593:1"
     }
   },
   "publishedRunIds": [],

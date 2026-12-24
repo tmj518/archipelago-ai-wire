@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-22T19:07:55Z",
-  "sha": "f4df622af208290fb17987d92b5db175549ac194",
-  "run": "51144228522",
+  "at": "2026-12-24T11:22:27Z",
+  "sha": "65ff240ad441bd57b02be7f73b24fdb2a8dd6a25",
+  "run": "51574050593",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "rts-link-fares-rm9-sgd9-johor-singapore-december-2026",
+  "article": null,
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "live_checks": {
     "status": "skipped"

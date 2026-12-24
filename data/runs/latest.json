@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-24T09:46:13.288Z",
-  "runId": "51558371727",
+  "at": "2026-12-24T11:21:26.055Z",
+  "runId": "51574050593",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "schedule",
-  "executionSha": "0cf2689894304ac76456ddcbb24b0543707e5039",
+  "event": "workflow_dispatch",
+  "executionSha": "65ff240ad441bd57b02be7f73b24fdb2a8dd6a25",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "152 previous run(s), last 2026-12-24T01:08:17.948Z (FAILED)"
+      "detail": "153 previous run(s), last 2026-12-24T09:47:22.331Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "desac-colocation-scheme-closure-december-2026-data-centres from /data/directive.json"
+      "detail": "kudat-pulau-banggi-ferry-diesel-subsidy-rm188-january-2027 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "4 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/desac-colocation-scheme-closure-december-2026-data-centres.md"
+      "detail": "draft at /data/drafts/kudat-pulau-banggi-ferry-diesel-subsidy-rm188-january-2027.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/desac-colocation-scheme-closure-december-2026-data-centres.md"
+      "detail": "staged at src/content/blog/kudat-pulau-banggi-ferry-diesel-subsidy-rm188-january-2027.md"
     },
     {
       "name": "publish",
       "ok": false,
-      "detail": "rolled back after the gate: AI summary 40-100 words                103 words"
+      "detail": "rolled back after the gate: a link this run never fetched          https://www.mida.gov."
     },
     {
       "name": "state written",
@@ -70,7 +70,7 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: AI summary 40-100 words                103 words",
+    "the staged article failed qa-check as a published file: a link this run never fetched          https://www.mida.gov.",
     "publication not finalized: registry rebuild is not confirmed"
   ],
   "article": null,
@@ -86,9 +86,9 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0104,
-    "promptTokens": 42331,
-    "completionTokens": 4303
+    "usd": 0.0181,
+    "promptTokens": 40457,
+    "completionTokens": 6522
   },
   "route": "script",
   "categoryActivity": {
@@ -110,10 +110,10 @@
     }
   ],
   "qa": null,
-  "seconds": 30,
+  "seconds": 23,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "51558371727:1",
-  "finalizedAt": "2026-12-24T09:47:22.331Z",
+  "finalizationKey": "51574050593:1",
+  "finalizedAt": "2026-12-24T11:22:27.895Z",
   "productionUrl": null,
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
