@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-24T11:21:26.055Z",
-  "runId": "51574050593",
+  "at": "2026-12-24T18:12:50.664Z",
+  "runId": "51641194733",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "workflow_dispatch",
-  "executionSha": "65ff240ad441bd57b02be7f73b24fdb2a8dd6a25",
+  "event": "schedule",
+  "executionSha": "c6ddeed3cf848b287f29736ef598f10151fa7c5a",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "153 previous run(s), last 2026-12-24T09:47:22.331Z (FAILED)"
+      "detail": "154 previous run(s), last 2026-12-24T11:22:27.895Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "1 of 25 net-new this week"
+      "detail": "2 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "kudat-pulau-banggi-ferry-diesel-subsidy-rm188-january-2027 from /data/directive.json"
+      "detail": "desac-gita-gite-closure-december-2026-malaysia-data-centres-solar from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "7 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/kudat-pulau-banggi-ferry-diesel-subsidy-rm188-january-2027.md"
+      "detail": "draft at /data/drafts/desac-gita-gite-closure-december-2026-malaysia-data-centres-solar.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,17 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/kudat-pulau-banggi-ferry-diesel-subsidy-rm188-january-2027.md"
+      "detail": "staged at src/content/blog/desac-gita-gite-closure-december-2026-malaysia-data-centres-solar.md"
     },
     {
-      "name": "publish",
-      "ok": false,
-      "detail": "rolled back after the gate: a link this run never fetched          https://www.mida.gov."
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
@@ -69,31 +74,30 @@
   "verdict": "READY_FOR_PUBLISH",
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
-    "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: a link this run never fetched          https://www.mida.gov."
+    "the reviewer did not approve"
   ],
-  "article": null,
+  "article": "desac-gita-gite-closure-december-2026-malaysia-data-centres-solar",
   "commit": null,
-  "publicationStatus": "NOT_STAGED",
+  "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0181,
-    "promptTokens": 40457,
-    "completionTokens": 6522
+    "usd": 0.0118,
+    "promptTokens": 40334,
+    "completionTokens": 6038
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 0,
     "world": 0,
-    "success-cases": 1,
+    "success-cases": 2,
     "work-education-family": 0,
     "economy": 0,
     "business-opportunities-risks": 0,

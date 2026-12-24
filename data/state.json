@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-24T11:22:27.895Z",
+  "lastRun": "2026-12-24T18:13:44.717Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "spacex-starlink-ukraine-speed-cap-80mph-malaysia-satellite",
-  "runs": 154,
+  "lastArticle": "desac-gita-gite-closure-december-2026-malaysia-data-centres-solar",
+  "runs": 155,
   "published": 0,
   "lastUsage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0181,
-    "promptTokens": 40457,
-    "completionTokens": 6522
+    "usd": 0.0118,
+    "promptTokens": 40334,
+    "completionTokens": 6038
   },
-  "lastFinalizedRunId": "51574050593",
+  "lastFinalizedRunId": "51641194733",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "51574050593:1",
+  "lastFinalizedKey": "51641194733:1",
   "finalizedRuns": {
-    "51574050593": {
+    "51641194733": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "51574050593:1"
+      "finalizationKey": "51641194733:1"
     }
   },
   "publishedRunIds": [],
@@ -28,7 +28,7 @@
     "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",

@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-22T22:42:57Z",
-  "sha": "6d9fa9715b5e5b811612da938177d04c37898e83",
-  "run": "51188774592",
+  "at": "2026-12-24T18:13:44Z",
+  "sha": "c6ddeed3cf848b287f29736ef598f10151fa7c5a",
+  "run": "51641194733",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
+  "article": "desac-gita-gite-closure-december-2026-malaysia-data-centres-solar",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "skipped"
