@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-24T00:10:43.941Z",
-  "runId": "51470080469",
+  "at": "2026-12-24T01:07:19.053Z",
+  "runId": "51478764648",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "workflow_dispatch",
-  "executionSha": "d256e70eaf7547689b292ba6a6562be0764db1bd",
+  "event": "schedule",
+  "executionSha": "fccbb7173f0e80d8269020fc419b16f4484edbf0",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "150 previous run(s), last 2026-12-23T22:30:18.827Z (FAILED)"
+      "detail": "151 previous run(s), last 2026-12-24T00:11:46.627Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "macc-diplomat-nepal-bms-fees-rm46m-remand from /data/directive.json"
+      "detail": "spacex-starlink-ukraine-speed-cap-80mph-malaysia-satellite from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "8 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/macc-diplomat-nepal-bms-fees-rm46m-remand.md"
+      "detail": "draft at /data/drafts/spacex-starlink-ukraine-speed-cap-80mph-malaysia-satellite.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,17 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/macc-diplomat-nepal-bms-fees-rm46m-remand.md"
+      "detail": "staged at src/content/blog/spacex-starlink-ukraine-speed-cap-80mph-malaysia-satellite.md"
     },
     {
-      "name": "publish",
-      "ok": false,
-      "detail": "rolled back after the gate: no hedging words                       reportedly — in: Nepa"
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
@@ -70,10 +75,9 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: no hedging words                       reportedly — in: Nepa",
-    "publication not finalized: registry rebuild is not confirmed"
+    "publication not verified live; verify step outcome=skipped"
   ],
-  "article": null,
+  "article": "spacex-starlink-ukraine-speed-cap-80mph-malaysia-satellite",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -81,14 +85,14 @@
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
-    "calls": 6,
+    "calls": 11,
     "failed": 0,
-    "usd": 0.0229,
-    "promptTokens": 131231,
-    "completionTokens": 9276
+    "usd": 0.0436,
+    "promptTokens": 317362,
+    "completionTokens": 13398
   },
   "route": "script",
   "categoryActivity": {
@@ -112,9 +116,9 @@
   "qa": null,
   "seconds": 21,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "51470080469:1",
-  "finalizedAt": "2026-12-24T00:11:46.627Z",
-  "productionUrl": null,
+  "finalizationKey": "51478764648:1",
+  "finalizedAt": "2026-12-24T01:08:17.948Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/spacex-starlink-ukraine-speed-cap-80mph-malaysia-satellite/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {

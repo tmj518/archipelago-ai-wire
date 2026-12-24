@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-24T00:11:46.627Z",
+  "lastRun": "2026-12-24T01:08:17.948Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "mef-salary-survey-2026-2027-wage-growth-bonuses",
-  "runs": 151,
+  "lastArticle": "spacex-starlink-ukraine-speed-cap-80mph-malaysia-satellite",
+  "runs": 152,
   "published": 0,
   "lastUsage": {
-    "calls": 6,
+    "calls": 11,
     "failed": 0,
-    "usd": 0.0229,
-    "promptTokens": 131231,
-    "completionTokens": 9276
+    "usd": 0.0436,
+    "promptTokens": 317362,
+    "completionTokens": 13398
   },
-  "lastFinalizedRunId": "51470080469",
+  "lastFinalizedRunId": "51478764648",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "51470080469:1",
+  "lastFinalizedKey": "51478764648:1",
   "finalizedRuns": {
-    "51470080469": {
+    "51478764648": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "51470080469:1"
+      "finalizationKey": "51478764648:1"
     }
   },
   "publishedRunIds": [],
@@ -28,7 +28,7 @@
     "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",

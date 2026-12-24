@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-22T11:19:24Z",
-  "sha": "38dbaabedb977b674e018a02de256992e682cbe7",
-  "run": "51043709198",
+  "at": "2026-12-24T01:08:17Z",
+  "sha": "fccbb7173f0e80d8269020fc419b16f4484edbf0",
+  "run": "51478764648",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "rts-link-fares-rm9-s9-johor-singapore-2026",
+  "article": "spacex-starlink-ukraine-speed-cap-80mph-malaysia-satellite",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
