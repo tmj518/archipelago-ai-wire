@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-24T22:27:18.679Z",
+  "lastRun": "2026-12-25T01:02:52.452Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "desac-co-location-scheme-closes-31-december-2026",
-  "runs": 156,
+  "lastArticle": "mida-desac-colocation-scheme-closes-31-december-2026",
+  "runs": 157,
   "published": 0,
   "lastUsage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0157,
-    "promptTokens": 39887,
-    "completionTokens": 4467
+    "usd": 0.0163,
+    "promptTokens": 39910,
+    "completionTokens": 4981
   },
-  "lastFinalizedRunId": "51677844955",
+  "lastFinalizedRunId": "51698159463",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "51677844955:1",
+  "lastFinalizedKey": "51698159463:1",
   "finalizedRuns": {
-    "51677844955": {
+    "51698159463": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "51677844955:1"
+      "finalizationKey": "51698159463:1"
     }
   },
   "publishedRunIds": [],

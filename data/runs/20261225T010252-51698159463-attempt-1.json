@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-23T09:30:54Z",
-  "sha": "45f431bf74e3307624734a203647aeefe13b74f1",
-  "run": "51297847760",
+  "at": "2026-12-25T01:02:52Z",
+  "sha": "cfc7aba4070aff9739a891bf28bcb988b38145d3",
+  "run": "51698159463",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "mef-salary-survey-2026-2027-wage-growth-bonuses",
+  "article": "mida-desac-colocation-scheme-closes-31-december-2026",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
