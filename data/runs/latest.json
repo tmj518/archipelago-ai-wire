@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-25T01:01:51.162Z",
-  "runId": "51698159463",
+  "at": "2026-12-25T09:48:04.088Z",
+  "runId": "51765286339",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "cfc7aba4070aff9739a891bf28bcb988b38145d3",
+  "executionSha": "15877dfa7d14bfd018b449637dbd30af02b080e9",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "156 previous run(s), last 2026-12-24T22:27:18.679Z (FAILED)"
+      "detail": "157 previous run(s), last 2026-12-25T01:02:52.452Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "mida-desac-colocation-scheme-closes-31-december-2026 from /data/directive.json"
+      "detail": "mida-desac-co-location-scheme-closes-31-december-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/mida-desac-colocation-scheme-closes-31-december-2026.md"
+      "detail": "draft at /data/drafts/mida-desac-co-location-scheme-closes-31-december-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/mida-desac-colocation-scheme-closes-31-december-2026.md"
+      "detail": "staged at src/content/blog/mida-desac-co-location-scheme-closes-31-december-2026.md"
     },
     {
       "name": "registry",
@@ -77,7 +77,7 @@
     "the reviewer did not approve",
     "publication not verified live; verify step outcome=skipped"
   ],
-  "article": "mida-desac-colocation-scheme-closes-31-december-2026",
+  "article": "mida-desac-co-location-scheme-closes-31-december-2026",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -90,9 +90,9 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0163,
-    "promptTokens": 39910,
-    "completionTokens": 4981
+    "usd": 0.0168,
+    "promptTokens": 41614,
+    "completionTokens": 5065
   },
   "route": "script",
   "categoryActivity": {
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 21,
+  "seconds": 19,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "51698159463:1",
-  "finalizedAt": "2026-12-25T01:02:52.452Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/mida-desac-colocation-scheme-closes-31-december-2026/",
+  "finalizationKey": "51765286339:1",
+  "finalizedAt": "2026-12-25T09:48:56.324Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/mida-desac-co-location-scheme-closes-31-december-2026/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {

@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-23T18:35:32Z",
-  "sha": "ce7a19f1c9337f05b54817e55f209d980e2d2f65",
-  "run": "51407839691",
+  "at": "2026-12-25T09:48:56Z",
+  "sha": "15877dfa7d14bfd018b449637dbd30af02b080e9",
+  "run": "51765286339",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
+  "article": "mida-desac-co-location-scheme-closes-31-december-2026",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "skipped"
