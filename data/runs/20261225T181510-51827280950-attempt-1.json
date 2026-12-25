@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-23T22:30:18Z",
-  "sha": "5fcdbf524d11d92cbdfd27d4ec8a1e99fbdca9d4",
-  "run": "51453277643",
+  "at": "2026-12-25T18:15:10Z",
+  "sha": "ffd1ad47aa68b8a6bb664ada82cd4cd766386f52",
+  "run": "51827280950",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
+  "article": "mida-gita-gite-closure-31-december-2026-solar-leasing",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "skipped"
