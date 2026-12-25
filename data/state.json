@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-25T18:15:10.519Z",
+  "lastRun": "2026-12-25T22:23:58.904Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "mida-gita-gite-closure-31-december-2026-solar-leasing",
-  "runs": 159,
+  "lastArticle": "desac-co-location-scheme-closure-december-2026-data-centres",
+  "runs": 160,
   "published": 0,
   "lastUsage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0174,
-    "promptTokens": 40217,
-    "completionTokens": 5991
+    "usd": 0.0099,
+    "promptTokens": 42106,
+    "completionTokens": 3742
   },
-  "lastFinalizedRunId": "51827280950",
+  "lastFinalizedRunId": "51856713889",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "51827280950:1",
+  "lastFinalizedKey": "51856713889:1",
   "finalizedRuns": {
-    "51827280950": {
+    "51856713889": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "51827280950:1"
+      "finalizationKey": "51856713889:1"
     }
   },
   "publishedRunIds": [],

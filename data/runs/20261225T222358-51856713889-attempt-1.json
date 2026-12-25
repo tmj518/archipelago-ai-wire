@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-24T00:11:46Z",
-  "sha": "d256e70eaf7547689b292ba6a6562be0764db1bd",
-  "run": "51470080469",
+  "at": "2026-12-25T22:23:58Z",
+  "sha": "9876497343b7b3c9d71f5698bd20f9e4dd7a340b",
+  "run": "51856713889",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
+  "article": "desac-co-location-scheme-closure-december-2026-data-centres",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "skipped"
