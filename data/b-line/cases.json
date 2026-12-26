@@ -211,6 +211,18 @@
       "used": true,
       "usedAt": "2026-12-24",
       "articleSlug": "quin-paid-rss-reader-one-developer-rust"
+    },
+    {
+      "id": "cory-zue-goodbye-indie-hacking-one-person-saas",
+      "person": "Cory Zue",
+      "product": "Place Card Me",
+      "data": "Solo founder; indie hacking write-up dated 26 Dec 2026",
+      "sources": [
+        "one person SaaS business case study"
+      ],
+      "used": true,
+      "usedAt": "2026-12-26",
+      "articleSlug": "cory-zue-goodbye-indie-hacking-one-person-saas"
     }
   ]
 }
