@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-26T05:35:43.418Z",
-  "runId": "51903554833",
+  "at": "2026-12-26T09:21:11.929Z",
+  "runId": "51927256335",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "workflow_dispatch",
-  "executionSha": "ad9355ab627fcca88b0fe8c24c028ba1885fbdaf",
+  "event": "schedule",
+  "executionSha": "5ce82ff3f21c4c319f926455b2876df4ec8fed89",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "161 previous run(s), last 2026-12-26T00:51:19.061Z (FAILED)"
+      "detail": "162 previous run(s), last 2026-12-26T05:36:46.206Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "desac-colocation-scheme-closure-december-2026-data-centres from /data/directive.json"
+      "detail": "desac-co-location-scheme-closure-december-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/desac-colocation-scheme-closure-december-2026-data-centres.md"
+      "detail": "draft at /data/drafts/desac-co-location-scheme-closure-december-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,17 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/desac-colocation-scheme-closure-december-2026-data-centres.md"
+      "detail": "staged at src/content/blog/desac-co-location-scheme-closure-december-2026.md"
     },
     {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
-    },
-    {
-      "name": "inbound links",
-      "ok": true,
-      "detail": "2 older article(s) now link here"
+      "name": "publish",
+      "ok": false,
+      "detail": "rolled back after the gate: 3R review                              race, religion or roy"
     },
     {
       "name": "state written",
@@ -75,9 +70,10 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "publication not verified live; verify step outcome=skipped"
+    "the staged article failed qa-check as a published file: 3R review                              race, religion or roy",
+    "publication not finalized: registry rebuild is not confirmed"
   ],
-  "article": "desac-colocation-scheme-closure-december-2026-data-centres",
+  "article": null,
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -85,14 +81,14 @@
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "usage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0096,
-    "promptTokens": 42106,
-    "completionTokens": 3417
+    "usd": 0.0102,
+    "promptTokens": 41085,
+    "completionTokens": 3724
   },
   "route": "script",
   "categoryActivity": {
@@ -114,11 +110,11 @@
     }
   ],
   "qa": null,
-  "seconds": 25,
+  "seconds": 18,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "51903554833:1",
-  "finalizedAt": "2026-12-26T05:36:46.206Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/desac-colocation-scheme-closure-december-2026-data-centres/",
+  "finalizationKey": "51927256335:1",
+  "finalizedAt": "2026-12-26T09:22:02.961Z",
+  "productionUrl": null,
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {
