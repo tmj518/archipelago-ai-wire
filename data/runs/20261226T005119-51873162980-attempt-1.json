@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-24T01:08:17Z",
-  "sha": "fccbb7173f0e80d8269020fc419b16f4484edbf0",
-  "run": "51478764648",
+  "at": "2026-12-26T00:51:19Z",
+  "sha": "047ee4275ecdc65ec8cb41f0679df147a945e47e",
+  "run": "51873162980",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "spacex-starlink-ukraine-speed-cap-80mph-malaysia-satellite",
+  "article": "desac-co-location-application-closure-december-2026",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
