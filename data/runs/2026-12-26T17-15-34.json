@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-26T09:21:11.929Z",
-  "runId": "51927256335",
+  "at": "2026-12-26T17:15:17.099Z",
+  "runId": "51980818486",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "5ce82ff3f21c4c319f926455b2876df4ec8fed89",
+  "executionSha": "a1a5d71d6dbc38e32c23596cc38db6ee975573b9",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "162 previous run(s), last 2026-12-26T05:36:46.206Z (FAILED)"
+      "detail": "163 previous run(s), last 2026-12-26T09:22:02.961Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "2 of 25 net-new this week"
+      "detail": "3 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "desac-co-location-scheme-closure-december-2026 from /data/directive.json"
+      "detail": "desac-co-location-closure-december-2026-data-centre-incentives from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "2 sourced figure(s)"
+      "detail": "5 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/desac-co-location-scheme-closure-december-2026.md"
+      "detail": "draft at /data/drafts/desac-co-location-closure-december-2026-data-centre-incentives.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,17 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/desac-co-location-scheme-closure-december-2026.md"
+      "detail": "staged at src/content/blog/desac-co-location-closure-december-2026-data-centre-incentives.md"
     },
     {
-      "name": "publish",
-      "ok": false,
-      "detail": "rolled back after the gate: 3R review                              race, religion or roy"
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
@@ -69,31 +74,30 @@
   "verdict": "READY_FOR_PUBLISH",
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
-    "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: 3R review                              race, religion or roy"
+    "the reviewer did not approve"
   ],
-  "article": null,
+  "article": "desac-co-location-closure-december-2026-data-centre-incentives",
   "commit": null,
-  "publicationStatus": "NOT_STAGED",
+  "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0102,
-    "promptTokens": 41085,
-    "completionTokens": 3724
+    "usd": 0.0107,
+    "promptTokens": 41036,
+    "completionTokens": 4748
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 0,
     "world": 0,
-    "success-cases": 2,
+    "success-cases": 3,
     "work-education-family": 0,
     "economy": 0,
     "business-opportunities-risks": 0,
@@ -109,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 18
+  "seconds": 17
 }

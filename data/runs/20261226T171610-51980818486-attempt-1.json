@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-24T18:13:44Z",
-  "sha": "c6ddeed3cf848b287f29736ef598f10151fa7c5a",
-  "run": "51641194733",
+  "at": "2026-12-26T17:16:10Z",
+  "sha": "a1a5d71d6dbc38e32c23596cc38db6ee975573b9",
+  "run": "51980818486",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "desac-gita-gite-closure-december-2026-malaysia-data-centres-solar",
+  "article": "desac-co-location-closure-december-2026-data-centre-incentives",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
