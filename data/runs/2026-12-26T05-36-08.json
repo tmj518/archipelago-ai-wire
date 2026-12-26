@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-26T00:50:26.773Z",
-  "runId": "51873162980",
+  "at": "2026-12-26T05:35:43.418Z",
+  "runId": "51903554833",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "schedule",
-  "executionSha": "047ee4275ecdc65ec8cb41f0679df147a945e47e",
+  "event": "workflow_dispatch",
+  "executionSha": "ad9355ab627fcca88b0fe8c24c028ba1885fbdaf",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "160 previous run(s), last 2026-12-25T22:23:58.904Z (FAILED)"
+      "detail": "161 previous run(s), last 2026-12-26T00:51:19.061Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "desac-co-location-application-closure-december-2026 from /data/directive.json"
+      "detail": "desac-colocation-scheme-closure-december-2026-data-centres from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/desac-co-location-application-closure-december-2026.md"
+      "detail": "draft at /data/drafts/desac-colocation-scheme-closure-december-2026-data-centres.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/desac-co-location-application-closure-december-2026.md"
+      "detail": "staged at src/content/blog/desac-colocation-scheme-closure-december-2026-data-centres.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "desac-co-location-application-closure-december-2026",
+  "article": "desac-colocation-scheme-closure-december-2026-data-centres",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -89,9 +89,9 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.01,
-    "promptTokens": 40795,
-    "completionTokens": 3934
+    "usd": 0.0096,
+    "promptTokens": 42106,
+    "completionTokens": 3417
   },
   "route": "script",
   "categoryActivity": {
@@ -113,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 21
+  "seconds": 25
 }
