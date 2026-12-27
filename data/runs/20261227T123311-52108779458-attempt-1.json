@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-25T09:48:56Z",
-  "sha": "15877dfa7d14bfd018b449637dbd30af02b080e9",
-  "run": "51765286339",
+  "at": "2026-12-27T12:33:11Z",
+  "sha": "85bed99e27a61f7c542c8065134b1cdd4804bf5c",
+  "run": "52108779458",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "mida-desac-co-location-scheme-closes-31-december-2026",
+  "article": "desac-co-location-scheme-closure-december-2026-data-centres",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",

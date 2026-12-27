@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-27T03:53:34.519Z",
-  "runId": "52053087275",
+  "at": "2026-12-27T12:32:22.161Z",
+  "runId": "52108779458",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "1979e08647914a13c73ea43df8be5148d0a12ee7",
+  "executionSha": "85bed99e27a61f7c542c8065134b1cdd4804bf5c",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "165 previous run(s), last 2026-12-26T21:18:41.228Z (FAILED)"
+      "detail": "166 previous run(s), last 2026-12-27T03:54:33.520Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -90,9 +90,9 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0095,
-    "promptTokens": 39381,
-    "completionTokens": 3599
+    "usd": 0.0093,
+    "promptTokens": 38892,
+    "completionTokens": 3401
   },
   "route": "script",
   "categoryActivity": {
@@ -116,8 +116,8 @@
   "qa": null,
   "seconds": 19,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "52053087275:1",
-  "finalizedAt": "2026-12-27T03:54:33.520Z",
+  "finalizationKey": "52108779458:1",
+  "finalizedAt": "2026-12-27T12:33:11.745Z",
   "productionUrl": "https://www.ghiblistyled.com/blog/desac-co-location-scheme-closure-december-2026-data-centres/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
