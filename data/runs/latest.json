@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-27T19:24:01.227Z",
-  "runId": "52159048128",
+  "at": "2026-12-27T21:47:23.251Z",
+  "runId": "52176141862",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "0fb4016405ddfd4cf987a2120c81f26075b2045c",
+  "executionSha": "fa05d263419dd7e488c81dc6f09d5c102c8ada52",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "167 previous run(s), last 2026-12-27T12:33:11.745Z (FAILED)"
+      "detail": "168 previous run(s), last 2026-12-27T19:24:56.357Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,7 +33,7 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "desac-co-location-scheme-closure-december-2026 from /data/directive.json"
+      "detail": "desac-co-location-scheme-closure-december-2026-data-centres from /data/directive.json"
     },
     {
       "name": "directive figures",
@@ -43,7 +43,7 @@
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/desac-co-location-scheme-closure-december-2026.md"
+      "detail": "draft at /data/drafts/desac-co-location-scheme-closure-december-2026-data-centres.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/desac-co-location-scheme-closure-december-2026.md"
+      "detail": "staged at src/content/blog/desac-co-location-scheme-closure-december-2026-data-centres.md"
     },
     {
       "name": "registry",
@@ -77,7 +77,7 @@
     "the reviewer did not approve",
     "publication not verified live; verify step outcome=skipped"
   ],
-  "article": "desac-co-location-scheme-closure-december-2026",
+  "article": "desac-co-location-scheme-closure-december-2026-data-centres",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -90,9 +90,9 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0097,
-    "promptTokens": 40008,
-    "completionTokens": 3709
+    "usd": 0.0093,
+    "promptTokens": 40216,
+    "completionTokens": 3321
   },
   "route": "script",
   "categoryActivity": {
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 19,
+  "seconds": 17,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "52159048128:1",
-  "finalizedAt": "2026-12-27T19:24:56.357Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/desac-co-location-scheme-closure-december-2026/",
+  "finalizationKey": "52176141862:1",
+  "finalizedAt": "2026-12-27T21:48:18.347Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/desac-co-location-scheme-closure-december-2026-data-centres/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {

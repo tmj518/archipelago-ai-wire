@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-27T19:24:56.357Z",
+  "lastRun": "2026-12-27T21:48:18.347Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "desac-co-location-scheme-closure-december-2026",
-  "runs": 168,
+  "lastArticle": "desac-co-location-scheme-closure-december-2026-data-centres",
+  "runs": 169,
   "published": 0,
   "lastUsage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0097,
-    "promptTokens": 40008,
-    "completionTokens": 3709
+    "usd": 0.0093,
+    "promptTokens": 40216,
+    "completionTokens": 3321
   },
-  "lastFinalizedRunId": "52159048128",
+  "lastFinalizedRunId": "52176141862",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "52159048128:1",
+  "lastFinalizedKey": "52176141862:1",
   "finalizedRuns": {
-    "52159048128": {
+    "52176141862": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "52159048128:1"
+      "finalizationKey": "52176141862:1"
     }
   },
   "publishedRunIds": [],
