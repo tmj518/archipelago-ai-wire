@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-25T18:15:10Z",
-  "sha": "ffd1ad47aa68b8a6bb664ada82cd4cd766386f52",
-  "run": "51827280950",
+  "at": "2026-12-27T19:24:56Z",
+  "sha": "0fb4016405ddfd4cf987a2120c81f26075b2045c",
+  "run": "52159048128",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "mida-gita-gite-closure-31-december-2026-solar-leasing",
+  "article": "desac-co-location-scheme-closure-december-2026",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
