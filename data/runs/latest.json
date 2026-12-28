@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-28T10:46:23.217Z",
-  "runId": "52278433460",
+  "at": "2026-12-28T21:55:39.976Z",
+  "runId": "52393492899",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "19becfabccca722bbc9fe0f722c541ae7a940dfb",
+  "executionSha": "a184fe6882083cff74864f8dca679248a5bb432e",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "171 previous run(s), last 2026-12-28T05:56:33.294Z (FAILED)"
+      "detail": "172 previous run(s), last 2026-12-28T10:47:18.832Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "0 of 25 net-new this week"
+      "detail": "1 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "mida-desac-co-location-scheme-closes-31-december-2026 from /data/directive.json"
+      "detail": "mida-desac-colocation-scheme-closes-31-december-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "4 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/mida-desac-co-location-scheme-closes-31-december-2026.md"
+      "detail": "draft at /data/drafts/mida-desac-colocation-scheme-closes-31-december-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,12 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/mida-desac-co-location-scheme-closes-31-december-2026.md"
+      "detail": "staged at src/content/blog/mida-desac-colocation-scheme-closes-31-december-2026.md"
     },
     {
       "name": "publish",
       "ok": false,
-      "detail": "rolled back after the gate: 3R review                              race, religion or roy"
+      "detail": "rolled back after the gate: a link this run never fetched          https://www.malaymail"
     },
     {
       "name": "state written",
@@ -70,7 +70,7 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: 3R review                              race, religion or roy",
+    "the staged article failed qa-check as a published file: a link this run never fetched          https://www.malaymail",
     "publication not finalized: registry rebuild is not confirmed"
   ],
   "article": null,
@@ -84,17 +84,17 @@
     "status": "NOT_RUN"
   },
   "usage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0155,
-    "promptTokens": 39474,
-    "completionTokens": 4447
+    "usd": 0.0179,
+    "promptTokens": 44453,
+    "completionTokens": 5386
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 0,
     "world": 0,
-    "success-cases": 0,
+    "success-cases": 1,
     "work-education-family": 0,
     "economy": 0,
     "business-opportunities-risks": 0,
@@ -110,10 +110,10 @@
     }
   ],
   "qa": null,
-  "seconds": 18,
+  "seconds": 21,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "52278433460:1",
-  "finalizedAt": "2026-12-28T10:47:18.832Z",
+  "finalizationKey": "52393492899:1",
+  "finalizedAt": "2026-12-28T21:56:41.370Z",
   "productionUrl": null,
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",

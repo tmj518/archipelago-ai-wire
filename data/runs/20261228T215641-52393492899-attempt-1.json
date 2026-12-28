@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-26T17:16:10Z",
-  "sha": "a1a5d71d6dbc38e32c23596cc38db6ee975573b9",
-  "run": "51980818486",
+  "at": "2026-12-28T21:56:41Z",
+  "sha": "a184fe6882083cff74864f8dca679248a5bb432e",
+  "run": "52393492899",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "desac-co-location-closure-december-2026-data-centre-incentives",
+  "article": null,
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "live_checks": {
     "status": "skipped"
