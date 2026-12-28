@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-26T05:36:46Z",
-  "sha": "ad9355ab627fcca88b0fe8c24c028ba1885fbdaf",
-  "run": "51903554833",
+  "at": "2026-12-28T05:56:33Z",
+  "sha": "ca701ee3d23bb43a7bf9f65ad7a4b25ec9647c26",
+  "run": "52235067489",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "desac-colocation-scheme-closure-december-2026-data-centres",
+  "article": "desac-co-location-scheme-closure-december-2026-data-centres",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",

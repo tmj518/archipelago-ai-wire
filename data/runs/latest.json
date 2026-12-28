@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-28T00:31:10.655Z",
-  "runId": "52195265784",
+  "at": "2026-12-28T05:55:36.754Z",
+  "runId": "52235067489",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "schedule",
-  "executionSha": "276bf71cae69a37ba1ea2d0c3d33ce70cb39385c",
+  "event": "workflow_dispatch",
+  "executionSha": "ca701ee3d23bb43a7bf9f65ad7a4b25ec9647c26",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "169 previous run(s), last 2026-12-27T21:48:18.347Z (FAILED)"
+      "detail": "170 previous run(s), last 2026-12-28T00:32:23.012Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,53 +33,66 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "adoption-act-1952-age-limit-21-to-18-peninsular-malaysia from /data/directive.json"
+      "detail": "desac-co-location-scheme-closure-december-2026-data-centres from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "7 sourced figure(s)"
+      "detail": "2 sourced figure(s)"
     },
     {
       "name": "writer",
-      "ok": false,
-      "detail": "refused: the draft violates the content schema and would fail the whole build"
+      "ok": true,
+      "detail": "draft at /data/drafts/desac-co-location-scheme-closure-december-2026-data-centres.md"
     },
     {
-      "name": "writer (revision 1)",
+      "name": "reviewer",
       "ok": false,
-      "detail": "refused: the draft violates the content schema and would fail the whole build"
+      "detail": "no parseable verdict"
     },
     {
-      "name": "writer (revision 2)",
-      "ok": false,
-      "detail": "refused: the draft violates the content schema and would fail the whole build"
+      "name": "publish",
+      "ok": true,
+      "detail": "staged at src/content/blog/desac-co-location-scheme-closure-december-2026-data-centres.md"
+    },
+    {
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
       "ok": true,
-      "detail": "verdict WRITE-FAILED"
+      "detail": "verdict READY_FOR_PUBLISH"
     }
   ],
   "verdict": "FAILED",
   "reasons": [
-    "the writer's draft violates the content schema on every attempt (3), so the limits are not reaching the model"
+    "review unavailable and published anyway: no usable reviewer result",
+    "the reviewer did not approve",
+    "publication not verified live; verify step outcome=skipped"
   ],
-  "article": null,
+  "article": "desac-co-location-scheme-closure-december-2026-data-centres",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
-    "status": "NOT_RUN"
+    "status": "UNAVAILABLE",
+    "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
-    "calls": 4,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0337,
-    "promptTokens": 62993,
-    "completionTokens": 15146
+    "usd": 0.0101,
+    "promptTokens": 41333,
+    "completionTokens": 3960
   },
   "route": "script",
   "categoryActivity": {
@@ -92,11 +105,20 @@
     "tech-ai": 0
   },
   "uncoveredSections": [],
-  "seconds": 65,
-  "orchestratorVerdict": "WRITE-FAILED",
-  "finalizationKey": "52195265784:1",
-  "finalizedAt": "2026-12-28T00:32:23.012Z",
-  "productionUrl": null,
+  "attempts": [
+    {
+      "attempt": 1,
+      "score": null,
+      "verdict": null,
+      "issues": []
+    }
+  ],
+  "qa": null,
+  "seconds": 25,
+  "orchestratorVerdict": "READY_FOR_PUBLISH",
+  "finalizationKey": "52235067489:1",
+  "finalizedAt": "2026-12-28T05:56:33.294Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/desac-co-location-scheme-closure-december-2026-data-centres/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {
