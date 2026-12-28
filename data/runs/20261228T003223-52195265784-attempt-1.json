@@ -1,19 +1,18 @@
 {
-  "at": "2026-12-26T00:51:19Z",
-  "sha": "047ee4275ecdc65ec8cb41f0679df147a945e47e",
-  "run": "51873162980",
+  "at": "2026-12-28T00:32:23Z",
+  "sha": "276bf71cae69a37ba1ea2d0c3d33ce70cb39385c",
+  "run": "52195265784",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "desac-co-location-application-closure-december-2026",
+  "article": null,
   "commit": null,
   "reviewer": {
-    "status": "UNAVAILABLE",
-    "detail": "no usable reviewer result"
+    "status": "NOT_RUN"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "live_checks": {
     "status": "skipped"

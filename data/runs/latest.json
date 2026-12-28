@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-27T21:47:23.251Z",
-  "runId": "52176141862",
+  "at": "2026-12-28T00:31:10.655Z",
+  "runId": "52195265784",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "fa05d263419dd7e488c81dc6f09d5c102c8ada52",
+  "executionSha": "276bf71cae69a37ba1ea2d0c3d33ce70cb39385c",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "168 previous run(s), last 2026-12-27T19:24:56.357Z (FAILED)"
+      "detail": "169 previous run(s), last 2026-12-27T21:48:18.347Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "3 of 25 net-new this week"
+      "detail": "0 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,92 +33,70 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "desac-co-location-scheme-closure-december-2026-data-centres from /data/directive.json"
+      "detail": "adoption-act-1952-age-limit-21-to-18-peninsular-malaysia from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "2 sourced figure(s)"
+      "detail": "7 sourced figure(s)"
     },
     {
       "name": "writer",
-      "ok": true,
-      "detail": "draft at /data/drafts/desac-co-location-scheme-closure-december-2026-data-centres.md"
-    },
-    {
-      "name": "reviewer",
       "ok": false,
-      "detail": "no parseable verdict"
+      "detail": "refused: the draft violates the content schema and would fail the whole build"
     },
     {
-      "name": "publish",
-      "ok": true,
-      "detail": "staged at src/content/blog/desac-co-location-scheme-closure-december-2026-data-centres.md"
+      "name": "writer (revision 1)",
+      "ok": false,
+      "detail": "refused: the draft violates the content schema and would fail the whole build"
     },
     {
-      "name": "registry",
-      "ok": true,
-      "detail": "rebuilt"
-    },
-    {
-      "name": "inbound links",
-      "ok": true,
-      "detail": "2 older article(s) now link here"
+      "name": "writer (revision 2)",
+      "ok": false,
+      "detail": "refused: the draft violates the content schema and would fail the whole build"
     },
     {
       "name": "state written",
       "ok": true,
-      "detail": "verdict READY_FOR_PUBLISH"
+      "detail": "verdict WRITE-FAILED"
     }
   ],
   "verdict": "FAILED",
   "reasons": [
-    "review unavailable and published anyway: no usable reviewer result",
-    "the reviewer did not approve",
-    "publication not verified live; verify step outcome=skipped"
+    "the writer's draft violates the content schema on every attempt (3), so the limits are not reaching the model"
   ],
-  "article": "desac-co-location-scheme-closure-december-2026-data-centres",
+  "article": null,
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
-    "status": "UNAVAILABLE",
-    "detail": "no usable reviewer result"
+    "status": "NOT_RUN"
   },
   "registry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "usage": {
-    "calls": 2,
+    "calls": 4,
     "failed": 0,
-    "usd": 0.0093,
-    "promptTokens": 40216,
-    "completionTokens": 3321
+    "usd": 0.0337,
+    "promptTokens": 62993,
+    "completionTokens": 15146
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 0,
     "world": 0,
-    "success-cases": 3,
+    "success-cases": 0,
     "work-education-family": 0,
     "economy": 0,
     "business-opportunities-risks": 0,
     "tech-ai": 0
   },
   "uncoveredSections": [],
-  "attempts": [
-    {
-      "attempt": 1,
-      "score": null,
-      "verdict": null,
-      "issues": []
-    }
-  ],
-  "qa": null,
-  "seconds": 17,
-  "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "52176141862:1",
-  "finalizedAt": "2026-12-27T21:48:18.347Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/desac-co-location-scheme-closure-december-2026-data-centres/",
+  "seconds": 65,
+  "orchestratorVerdict": "WRITE-FAILED",
+  "finalizationKey": "52195265784:1",
+  "finalizedAt": "2026-12-28T00:32:23.012Z",
+  "productionUrl": null,
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {

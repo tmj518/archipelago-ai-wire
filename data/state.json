@@ -1,34 +1,33 @@
 {
-  "lastRun": "2026-12-27T21:48:18.347Z",
+  "lastRun": "2026-12-28T00:32:23.012Z",
   "lastVerdict": "FAILED",
   "lastArticle": "desac-co-location-scheme-closure-december-2026-data-centres",
-  "runs": 169,
+  "runs": 170,
   "published": 0,
   "lastUsage": {
-    "calls": 2,
+    "calls": 4,
     "failed": 0,
-    "usd": 0.0093,
-    "promptTokens": 40216,
-    "completionTokens": 3321
+    "usd": 0.0337,
+    "promptTokens": 62993,
+    "completionTokens": 15146
   },
-  "lastFinalizedRunId": "52176141862",
+  "lastFinalizedRunId": "52195265784",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "52176141862:1",
+  "lastFinalizedKey": "52195265784:1",
   "finalizedRuns": {
-    "52176141862": {
+    "52195265784": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "52176141862:1"
+      "finalizationKey": "52195265784:1"
     }
   },
   "publishedRunIds": [],
   "lastCommit": null,
   "lastReviewer": {
-    "status": "UNAVAILABLE",
-    "detail": "no usable reviewer result"
+    "status": "NOT_RUN"
   },
   "lastRegistry": {
-    "status": "REBUILT"
+    "status": "NOT_RUN"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
