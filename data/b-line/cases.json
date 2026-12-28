@@ -223,6 +223,18 @@
       "used": true,
       "usedAt": "2026-12-26",
       "articleSlug": "cory-zue-goodbye-indie-hacking-one-person-saas"
+    },
+    {
+      "id": "my-little-software-factory-one-person",
+      "person": "(not stated in the fetched documents — author of obryant.dev newsletter)",
+      "product": "My Little Software Factory (solo software studio; products not enumerated in the fetched feed)",
+      "data": "HN submission 2026-12-28, points 90, 36 comments; no revenue, user or pricing figures appear in the fetched documents",
+      "sources": [
+        "one person software studio"
+      ],
+      "used": true,
+      "usedAt": "2026-12-28",
+      "articleSlug": "my-little-software-factory-one-person"
     }
   ]
 }
