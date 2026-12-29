@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-29T05:37:19.175Z",
-  "runId": "52457599980",
+  "at": "2026-12-29T14:25:51.259Z",
+  "runId": "52540638043",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "92fb5e7f05bec738fb250125ecfa0b4ef8597594",
+  "executionSha": "f1e99dae18f97df2601b4d3c769b4479d4b888ee",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "174 previous run(s), last 2026-12-29T01:26:42.014Z (FAILED)"
+      "detail": "175 previous run(s), last 2026-12-29T05:38:18.720Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "desac-co-location-scheme-closure-december-2026-data-centres from /data/directive.json"
+      "detail": "mida-gita-gite-closure-31-december-2026-solar-leasing from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "2 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/desac-co-location-scheme-closure-december-2026-data-centres.md"
+      "detail": "draft at /data/drafts/mida-gita-gite-closure-31-december-2026-solar-leasing.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/desac-co-location-scheme-closure-december-2026-data-centres.md"
+      "detail": "staged at src/content/blog/mida-gita-gite-closure-31-december-2026-solar-leasing.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "desac-co-location-scheme-closure-december-2026-data-centres",
+  "article": "mida-gita-gite-closure-31-december-2026-solar-leasing",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -87,11 +87,11 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0104,
-    "promptTokens": 40833,
-    "completionTokens": 3930
+    "usd": 0.017,
+    "promptTokens": 39933,
+    "completionTokens": 5646
   },
   "route": "script",
   "categoryActivity": {
