@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-29T01:25:51.506Z",
-  "runId": "52424779644",
+  "at": "2026-12-29T05:37:19.175Z",
+  "runId": "52457599980",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "e46d4c581cb47908a3519d27b513764449343f23",
+  "executionSha": "92fb5e7f05bec738fb250125ecfa0b4ef8597594",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "173 previous run(s), last 2026-12-28T21:56:41.370Z (FAILED)"
+      "detail": "174 previous run(s), last 2026-12-29T01:26:42.014Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -38,7 +38,7 @@
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "4 sourced figure(s)"
+      "detail": "2 sourced figure(s)"
     },
     {
       "name": "writer",
@@ -88,11 +88,11 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0105,
-    "promptTokens": 42898,
-    "completionTokens": 4350
+    "usd": 0.0104,
+    "promptTokens": 40833,
+    "completionTokens": 3930
   },
   "route": "script",
   "categoryActivity": {
@@ -114,10 +114,10 @@
     }
   ],
   "qa": null,
-  "seconds": 22,
+  "seconds": 23,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "52424779644:1",
-  "finalizedAt": "2026-12-29T01:26:42.014Z",
+  "finalizationKey": "52457599980:1",
+  "finalizedAt": "2026-12-29T05:38:18.720Z",
   "productionUrl": "https://www.ghiblistyled.com/blog/desac-co-location-scheme-closure-december-2026-data-centres/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
