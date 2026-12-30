@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-30T04:37:31.209Z",
-  "runId": "52680114299",
+  "at": "2026-12-30T05:57:53.810Z",
+  "runId": "52690503104",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "schedule",
-  "executionSha": "7c11ab369ba528acf56402fe3a82e77c87f5ef3f",
+  "event": "workflow_dispatch",
+  "executionSha": "ac513dafeebade99b4fa46ec7ca90a333e337b43",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "178 previous run(s), last 2026-12-29T23:01:22.607Z (FAILED)"
+      "detail": "179 previous run(s), last 2026-12-30T04:38:18.767Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "desac-co-location-scheme-closure-december-2026-data-centres from /data/directive.json"
+      "detail": "mida-desac-co-location-scheme-closes-31-december-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "2 sourced figure(s)"
+      "detail": "4 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/desac-co-location-scheme-closure-december-2026-data-centres.md"
+      "detail": "draft at /data/drafts/mida-desac-co-location-scheme-closes-31-december-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/desac-co-location-scheme-closure-december-2026-data-centres.md"
+      "detail": "staged at src/content/blog/mida-desac-co-location-scheme-closes-31-december-2026.md"
     },
     {
       "name": "publish",
@@ -85,9 +85,9 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0098,
-    "promptTokens": 41752,
-    "completionTokens": 3607
+    "usd": 0.0153,
+    "promptTokens": 38784,
+    "completionTokens": 4425
   },
   "route": "script",
   "categoryActivity": {
@@ -109,5 +109,5 @@
     }
   ],
   "qa": null,
-  "seconds": 18
+  "seconds": 22
 }
