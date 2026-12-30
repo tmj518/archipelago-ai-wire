@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-30T05:57:53.810Z",
-  "runId": "52690503104",
+  "at": "2026-12-30T13:33:21.604Z",
+  "runId": "52760346013",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "workflow_dispatch",
-  "executionSha": "ac513dafeebade99b4fa46ec7ca90a333e337b43",
+  "event": "schedule",
+  "executionSha": "3d9608c6013c3f416fb82318bff70b8f2b11b596",
   "providers": [
     "volces",
     "deepseek"
@@ -18,12 +18,12 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "179 previous run(s), last 2026-12-30T04:38:18.767Z (FAILED)"
+      "detail": "180 previous run(s), last 2026-12-30T05:58:53.660Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
       "ok": true,
-      "detail": "1 of 25 net-new this week"
+      "detail": "2 of 25 net-new this week"
     },
     {
       "name": "sections covered this week",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "mida-desac-co-location-scheme-closes-31-december-2026 from /data/directive.json"
+      "detail": "mida-gita-gite-closure-31-december-2026-green-investment-tax-allowance from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "4 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/mida-desac-co-location-scheme-closes-31-december-2026.md"
+      "detail": "draft at /data/drafts/mida-gita-gite-closure-31-december-2026-green-investment-tax-allowance.md"
     },
     {
       "name": "reviewer",
@@ -53,12 +53,17 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/mida-desac-co-location-scheme-closes-31-december-2026.md"
+      "detail": "staged at src/content/blog/mida-gita-gite-closure-31-december-2026-green-investment-tax-allowance.md"
     },
     {
-      "name": "publish",
-      "ok": false,
-      "detail": "rolled back after the gate: a link this run never fetched          https://arstechnica.c"
+      "name": "registry",
+      "ok": true,
+      "detail": "rebuilt"
+    },
+    {
+      "name": "inbound links",
+      "ok": true,
+      "detail": "2 older article(s) now link here"
     },
     {
       "name": "state written",
@@ -70,10 +75,9 @@
   "reasons": [
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve",
-    "the staged article failed qa-check as a published file: a link this run never fetched          https://arstechnica.c",
-    "publication not finalized: registry rebuild is not confirmed"
+    "publication not verified live; verify step outcome=skipped"
   ],
-  "article": null,
+  "article": "mida-gita-gite-closure-31-december-2026-green-investment-tax-allowance",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -81,20 +85,20 @@
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0153,
-    "promptTokens": 38784,
-    "completionTokens": 4425
+    "usd": 0.0174,
+    "promptTokens": 40853,
+    "completionTokens": 5768
   },
   "route": "script",
   "categoryActivity": {
     "malaysia-impact": 0,
     "world": 0,
-    "success-cases": 1,
+    "success-cases": 2,
     "work-education-family": 0,
     "economy": 0,
     "business-opportunities-risks": 0,
@@ -110,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 22,
+  "seconds": 33,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "52690503104:1",
-  "finalizedAt": "2026-12-30T05:58:53.660Z",
-  "productionUrl": null,
+  "finalizationKey": "52760346013:1",
+  "finalizedAt": "2026-12-30T13:34:25.568Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/mida-gita-gite-closure-31-december-2026-green-investment-tax-allowance/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {

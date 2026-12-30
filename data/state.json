@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-30T05:58:53.660Z",
+  "lastRun": "2026-12-30T13:34:25.568Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "desac-co-location-scheme-closure-december-2026-data-centres",
-  "runs": 180,
+  "lastArticle": "mida-gita-gite-closure-31-december-2026-green-investment-tax-allowance",
+  "runs": 181,
   "published": 0,
   "lastUsage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0153,
-    "promptTokens": 38784,
-    "completionTokens": 4425
+    "usd": 0.0174,
+    "promptTokens": 40853,
+    "completionTokens": 5768
   },
-  "lastFinalizedRunId": "52690503104",
+  "lastFinalizedRunId": "52760346013",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "52690503104:1",
+  "lastFinalizedKey": "52760346013:1",
   "finalizedRuns": {
-    "52690503104": {
+    "52760346013": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "52690503104:1"
+      "finalizationKey": "52760346013:1"
     }
   },
   "publishedRunIds": [],
@@ -28,7 +28,7 @@
     "detail": "no usable reviewer result"
   },
   "lastRegistry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "lastRecording": {
     "rejectionReport": "RECORDED",
