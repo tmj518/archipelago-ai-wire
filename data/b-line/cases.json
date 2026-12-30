@@ -235,6 +235,18 @@
       "used": true,
       "usedAt": "2026-12-28",
       "articleSlug": "my-little-software-factory-one-person"
+    },
+    {
+      "id": "magnolia-post-quantum-ca-one-person",
+      "person": "not documented in the fetched material",
+      "product": "Magnolia, a free post-quantum certificate authority",
+      "data": "disclosed in the fetched material — free to use, run by one person, post-quantum certificates; no revenue, user count, or pricing figures are given",
+      "sources": [
+        "one person post-quantum certificate authority"
+      ],
+      "used": true,
+      "usedAt": "2026-12-30",
+      "articleSlug": "magnolia-post-quantum-ca-one-person"
     }
   ]
 }
