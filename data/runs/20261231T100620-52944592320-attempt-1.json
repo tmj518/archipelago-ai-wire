@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-29T14:26:54Z",
-  "sha": "f1e99dae18f97df2601b4d3c769b4479d4b888ee",
-  "run": "52540638043",
+  "at": "2026-12-31T10:06:20Z",
+  "sha": "04d5cb2f40631bacc9b9309238cefc9816b9a1ba",
+  "run": "52944592320",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "mida-gita-gite-closure-31-december-2026-solar-leasing",
+  "article": "mida-desac-colocation-tax-incentive-closes-31-december-2026",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",

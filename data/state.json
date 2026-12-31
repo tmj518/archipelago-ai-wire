@@ -1,24 +1,24 @@
 {
-  "lastRun": "2026-12-31T01:37:56.148Z",
+  "lastRun": "2026-12-31T10:06:20.931Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "desac-co-location-scheme-closure-december-2026-data-centres",
-  "runs": 184,
+  "lastArticle": "mida-desac-colocation-tax-incentive-closes-31-december-2026",
+  "runs": 185,
   "published": 0,
   "lastUsage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.01,
-    "promptTokens": 42259,
-    "completionTokens": 4000
+    "usd": 0.0172,
+    "promptTokens": 39400,
+    "completionTokens": 5933
   },
-  "lastFinalizedRunId": "52879616604",
+  "lastFinalizedRunId": "52944592320",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "52879616604:1",
+  "lastFinalizedKey": "52944592320:1",
   "finalizedRuns": {
-    "52879616604": {
+    "52944592320": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "52879616604:1"
+      "finalizationKey": "52944592320:1"
     }
   },
   "publishedRunIds": [],
