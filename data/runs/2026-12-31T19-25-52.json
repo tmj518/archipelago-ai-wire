@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-31T10:05:22.227Z",
-  "runId": "52944592320",
+  "at": "2026-12-31T19:25:33.028Z",
+  "runId": "53024761476",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "04d5cb2f40631bacc9b9309238cefc9816b9a1ba",
+  "executionSha": "c417fba0abbed5bba77551a912fc446c9e1ea64c",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "184 previous run(s), last 2026-12-31T01:37:56.148Z (FAILED)"
+      "detail": "185 previous run(s), last 2026-12-31T10:06:20.931Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "mida-desac-colocation-tax-incentive-closes-31-december-2026 from /data/directive.json"
+      "detail": "mida-desac-colocation-scheme-closes-31-december-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "5 sourced figure(s)"
+      "detail": "3 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/mida-desac-colocation-tax-incentive-closes-31-december-2026.md"
+      "detail": "draft at /data/drafts/mida-desac-colocation-scheme-closes-31-december-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/mida-desac-colocation-tax-incentive-closes-31-december-2026.md"
+      "detail": "staged at src/content/blog/mida-desac-colocation-scheme-closes-31-december-2026.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "mida-desac-colocation-tax-incentive-closes-31-december-2026",
+  "article": "mida-desac-colocation-scheme-closes-31-december-2026",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -89,9 +89,9 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0172,
-    "promptTokens": 39400,
-    "completionTokens": 5933
+    "usd": 0.0159,
+    "promptTokens": 42114,
+    "completionTokens": 4141
   },
   "route": "script",
   "categoryActivity": {
@@ -113,5 +113,5 @@
     }
   ],
   "qa": null,
-  "seconds": 23
+  "seconds": 20
 }
