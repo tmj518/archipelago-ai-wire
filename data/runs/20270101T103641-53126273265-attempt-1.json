@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-30T23:12:05Z",
-  "sha": "f70f7385c6683726b7bdc8a3890fc2d25fb73e8a",
-  "run": "52859330527",
+  "at": "2027-01-01T10:36:41Z",
+  "sha": "84371a3d533a1fc1b9b620a57c8addc57b3df612",
+  "run": "53126273265",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "mida-desac-colocation-scheme-closes-31-december-2026",
+  "article": "desac-co-location-closure-data-centre-incentives-malaysia",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",

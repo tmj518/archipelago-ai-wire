@@ -1,24 +1,24 @@
 {
-  "lastRun": "2027-01-01T01:48:39.061Z",
+  "lastRun": "2027-01-01T10:36:41.096Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "mida-desac-co-location-scheme-closure-31-december-2026",
-  "runs": 189,
+  "lastArticle": "desac-co-location-closure-data-centre-incentives-malaysia",
+  "runs": 190,
   "published": 0,
   "lastUsage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0161,
-    "promptTokens": 43019,
-    "completionTokens": 4080
+    "usd": 0.0103,
+    "promptTokens": 39810,
+    "completionTokens": 4482
   },
-  "lastFinalizedRunId": "53071263774",
+  "lastFinalizedRunId": "53126273265",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "53071263774:1",
+  "lastFinalizedKey": "53126273265:1",
   "finalizedRuns": {
-    "53071263774": {
+    "53126273265": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "53071263774:1"
+      "finalizationKey": "53126273265:1"
     }
   },
   "publishedRunIds": [],
