@@ -1,24 +1,24 @@
 {
-  "lastRun": "2027-01-01T10:36:41.096Z",
+  "lastRun": "2027-01-01T12:32:42.573Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "desac-co-location-closure-data-centre-incentives-malaysia",
-  "runs": 190,
+  "lastArticle": "desac-co-location-scheme-closure-malaysia-data-centres",
+  "runs": 191,
   "published": 0,
   "lastUsage": {
-    "calls": 2,
+    "calls": 3,
     "failed": 0,
-    "usd": 0.0103,
-    "promptTokens": 39810,
-    "completionTokens": 4482
+    "usd": 0.0104,
+    "promptTokens": 40957,
+    "completionTokens": 3919
   },
-  "lastFinalizedRunId": "53126273265",
+  "lastFinalizedRunId": "53138591233",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "53126273265:1",
+  "lastFinalizedKey": "53138591233:1",
   "finalizedRuns": {
-    "53126273265": {
+    "53138591233": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "53126273265:1"
+      "finalizationKey": "53138591233:1"
     }
   },
   "publishedRunIds": [],
