@@ -1,10 +1,10 @@
 {
-  "at": "2027-01-01T19:22:36.777Z",
-  "runId": "53186959381",
+  "at": "2027-01-01T22:06:20.854Z",
+  "runId": "53206575940",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "schedule",
-  "executionSha": "eed877db6fc2d1772af8199b22c14a9b0bd01622",
+  "event": "workflow_dispatch",
+  "executionSha": "41002f7b1fb7e156c832f8e52008cd6d0868ee51",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "191 previous run(s), last 2027-01-01T12:32:42.573Z (FAILED)"
+      "detail": "192 previous run(s), last 2027-01-01T19:23:33.082Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -38,7 +38,7 @@
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "4 sourced figure(s)"
+      "detail": "2 sourced figure(s)"
     },
     {
       "name": "writer",
@@ -90,9 +90,9 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.01,
-    "promptTokens": 39525,
-    "completionTokens": 4257
+    "usd": 0.0095,
+    "promptTokens": 39012,
+    "completionTokens": 3605
   },
   "route": "script",
   "categoryActivity": {
@@ -114,10 +114,10 @@
     }
   ],
   "qa": null,
-  "seconds": 20,
+  "seconds": 21,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "53186959381:1",
-  "finalizedAt": "2027-01-01T19:23:33.082Z",
+  "finalizationKey": "53206575940:1",
+  "finalizedAt": "2027-01-01T22:07:21.481Z",
   "productionUrl": "https://www.ghiblistyled.com/blog/desac-co-location-scheme-closure-data-centres-malaysia/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
