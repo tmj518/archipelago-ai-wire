@@ -1,10 +1,10 @@
 {
-  "at": "2027-01-01T12:31:44.140Z",
-  "runId": "53138591233",
+  "at": "2027-01-01T19:22:36.777Z",
+  "runId": "53186959381",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "workflow_dispatch",
-  "executionSha": "c7ca84eb1e2aa62d4ef1c28988e2fc185e80a368",
+  "event": "schedule",
+  "executionSha": "eed877db6fc2d1772af8199b22c14a9b0bd01622",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "190 previous run(s), last 2027-01-01T10:36:41.096Z (FAILED)"
+      "detail": "191 previous run(s), last 2027-01-01T12:32:42.573Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "desac-co-location-scheme-closure-malaysia-data-centres from /data/directive.json"
+      "detail": "desac-co-location-scheme-closure-data-centres-malaysia from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "2 sourced figure(s)"
+      "detail": "4 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/desac-co-location-scheme-closure-malaysia-data-centres.md"
+      "detail": "draft at /data/drafts/desac-co-location-scheme-closure-data-centres-malaysia.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/desac-co-location-scheme-closure-malaysia-data-centres.md"
+      "detail": "staged at src/content/blog/desac-co-location-scheme-closure-data-centres-malaysia.md"
     },
     {
       "name": "registry",
@@ -77,7 +77,7 @@
     "the reviewer did not approve",
     "publication not verified live; verify step outcome=skipped"
   ],
-  "article": "desac-co-location-scheme-closure-malaysia-data-centres",
+  "article": "desac-co-location-scheme-closure-data-centres-malaysia",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -88,11 +88,11 @@
     "status": "REBUILT"
   },
   "usage": {
-    "calls": 3,
+    "calls": 2,
     "failed": 0,
-    "usd": 0.0104,
-    "promptTokens": 40957,
-    "completionTokens": 3919
+    "usd": 0.01,
+    "promptTokens": 39525,
+    "completionTokens": 4257
   },
   "route": "script",
   "categoryActivity": {
@@ -116,9 +116,9 @@
   "qa": null,
   "seconds": 20,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "53138591233:1",
-  "finalizedAt": "2027-01-01T12:32:42.573Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/desac-co-location-scheme-closure-malaysia-data-centres/",
+  "finalizationKey": "53186959381:1",
+  "finalizedAt": "2027-01-01T19:23:33.082Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/desac-co-location-scheme-closure-data-centres-malaysia/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {
