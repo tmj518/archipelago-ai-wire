@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-31T23:01:35.187Z",
-  "runId": "53052207028",
+  "at": "2027-01-01T01:21:46.241Z",
+  "runId": "53068288313",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "schedule",
-  "executionSha": "256c29d4a38bd0272bb746c7931ed89c15439683",
+  "event": "workflow_dispatch",
+  "executionSha": "7ec372a6c52824c6d9c663f7a16c6c9867a78ff9",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "186 previous run(s), last 2026-12-31T19:26:24.012Z (FAILED)"
+      "detail": "187 previous run(s), last 2026-12-31T23:02:30.484Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "mida-desac-colocation-tax-incentive-closure-31-december-2026 from /data/directive.json"
+      "detail": "desac-colocation-scheme-closure-data-centres-malaysia from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "6 sourced figure(s)"
+      "detail": "2 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/mida-desac-colocation-tax-incentive-closure-31-december-2026.md"
+      "detail": "draft at /data/drafts/desac-colocation-scheme-closure-data-centres-malaysia.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/mida-desac-colocation-tax-incentive-closure-31-december-2026.md"
+      "detail": "staged at src/content/blog/desac-colocation-scheme-closure-data-centres-malaysia.md"
     },
     {
       "name": "registry",
@@ -77,7 +77,7 @@
     "the reviewer did not approve",
     "publication not verified live; verify step outcome=skipped"
   ],
-  "article": "mida-desac-colocation-tax-incentive-closure-31-december-2026",
+  "article": "desac-colocation-scheme-closure-data-centres-malaysia",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -90,9 +90,9 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0156,
-    "promptTokens": 37898,
-    "completionTokens": 4852
+    "usd": 0.0096,
+    "promptTokens": 41886,
+    "completionTokens": 3479
   },
   "route": "script",
   "categoryActivity": {
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 21,
+  "seconds": 19,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "53052207028:1",
-  "finalizedAt": "2026-12-31T23:02:30.484Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/mida-desac-colocation-tax-incentive-closure-31-december-2026/",
+  "finalizationKey": "53068288313:1",
+  "finalizedAt": "2027-01-01T01:22:44.901Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/desac-colocation-scheme-closure-data-centres-malaysia/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {

@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-30T04:38:18Z",
-  "sha": "7c11ab369ba528acf56402fe3a82e77c87f5ef3f",
-  "run": "52680114299",
+  "at": "2027-01-01T01:22:44Z",
+  "sha": "7ec372a6c52824c6d9c663f7a16c6c9867a78ff9",
+  "run": "53068288313",
   "run_attempt": "1",
   "workflow_status": "failure",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": null,
+  "article": "desac-colocation-scheme-closure-data-centres-malaysia",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",
     "detail": "no usable reviewer result"
   },
   "registry": {
-    "status": "NOT_RUN"
+    "status": "REBUILT"
   },
   "live_checks": {
     "status": "skipped"
