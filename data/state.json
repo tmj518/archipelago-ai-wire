@@ -1,24 +1,24 @@
 {
-  "lastRun": "2027-01-01T01:22:44.901Z",
+  "lastRun": "2027-01-01T01:48:39.061Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "desac-colocation-scheme-closure-data-centres-malaysia",
-  "runs": 188,
+  "lastArticle": "mida-desac-co-location-scheme-closure-31-december-2026",
+  "runs": 189,
   "published": 0,
   "lastUsage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0096,
-    "promptTokens": 41886,
-    "completionTokens": 3479
+    "usd": 0.0161,
+    "promptTokens": 43019,
+    "completionTokens": 4080
   },
-  "lastFinalizedRunId": "53068288313",
+  "lastFinalizedRunId": "53071263774",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "53068288313:1",
+  "lastFinalizedKey": "53071263774:1",
   "finalizedRuns": {
-    "53068288313": {
+    "53071263774": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "53068288313:1"
+      "finalizationKey": "53071263774:1"
     }
   },
   "publishedRunIds": [],
