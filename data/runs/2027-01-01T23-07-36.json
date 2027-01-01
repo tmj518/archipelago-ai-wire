@@ -1,10 +1,10 @@
 {
-  "at": "2027-01-01T10:35:44.908Z",
-  "runId": "53126273265",
+  "at": "2027-01-01T23:07:18.251Z",
+  "runId": "53213673142",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "84371a3d533a1fc1b9b620a57c8addc57b3df612",
+  "executionSha": "e20176b4b457d55339bdc9f981b029e53c83bae9",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "189 previous run(s), last 2027-01-01T01:48:39.061Z (FAILED)"
+      "detail": "193 previous run(s), last 2027-01-01T22:07:21.481Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "desac-co-location-closure-data-centre-incentives-malaysia from /data/directive.json"
+      "detail": "desac-co-location-scheme-closure-data-centres-malaysia from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "5 sourced figure(s)"
+      "detail": "2 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/desac-co-location-closure-data-centre-incentives-malaysia.md"
+      "detail": "draft at /data/drafts/desac-co-location-scheme-closure-data-centres-malaysia.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/desac-co-location-closure-data-centre-incentives-malaysia.md"
+      "detail": "staged at src/content/blog/desac-co-location-scheme-closure-data-centres-malaysia.md"
     },
     {
       "name": "registry",
@@ -76,7 +76,7 @@
     "review unavailable and published anyway: no usable reviewer result",
     "the reviewer did not approve"
   ],
-  "article": "desac-co-location-closure-data-centre-incentives-malaysia",
+  "article": "desac-co-location-scheme-closure-data-centres-malaysia",
   "commit": null,
   "publicationStatus": "DRAFT_STAGED",
   "reviewer": {
@@ -89,9 +89,9 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0103,
-    "promptTokens": 39810,
-    "completionTokens": 4482
+    "usd": 0.0091,
+    "promptTokens": 39476,
+    "completionTokens": 3228
   },
   "route": "script",
   "categoryActivity": {
