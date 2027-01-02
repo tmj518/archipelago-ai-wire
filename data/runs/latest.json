@@ -1,10 +1,10 @@
 {
-  "at": "2027-01-02T01:49:42.502Z",
-  "runId": "53231617028",
+  "at": "2027-01-02T05:49:08.922Z",
+  "runId": "53256128567",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "schedule",
-  "executionSha": "1ae82f06a4f358af7a07c2fd0bc2d805263c54fa",
+  "event": "workflow_dispatch",
+  "executionSha": "70a84eb8ab866ad6beb41805d9696b997f17c9b3",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "194 previous run(s), last 2027-01-01T23:08:17.839Z (FAILED)"
+      "detail": "195 previous run(s), last 2027-01-02T01:50:34.555Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "spm-leak-resit-january-2027-420000-candidates from /data/directive.json"
+      "detail": "desac-co-location-tax-incentive-closed-31-december-2026 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "8 sourced figure(s)"
+      "detail": "5 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/spm-leak-resit-january-2027-420000-candidates.md"
+      "detail": "draft at /data/drafts/desac-co-location-tax-incentive-closed-31-december-2026.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/spm-leak-resit-january-2027-420000-candidates.md"
+      "detail": "staged at src/content/blog/desac-co-location-tax-incentive-closed-31-december-2026.md"
     },
     {
       "name": "registry",
@@ -77,7 +77,7 @@
     "the reviewer did not approve",
     "publication not verified live; verify step outcome=skipped"
   ],
-  "article": "spm-leak-resit-january-2027-420000-candidates",
+  "article": "desac-co-location-tax-incentive-closed-31-december-2026",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -90,9 +90,9 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0108,
-    "promptTokens": 40533,
-    "completionTokens": 5057
+    "usd": 0.0157,
+    "promptTokens": 39922,
+    "completionTokens": 4493
   },
   "route": "script",
   "categoryActivity": {
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 20,
+  "seconds": 21,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "53231617028:1",
-  "finalizedAt": "2027-01-02T01:50:34.555Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/spm-leak-resit-january-2027-420000-candidates/",
+  "finalizationKey": "53256128567:1",
+  "finalizedAt": "2027-01-02T05:49:58.466Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/desac-co-location-tax-incentive-closed-31-december-2026/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {

@@ -1,24 +1,24 @@
 {
-  "lastRun": "2027-01-02T01:50:34.555Z",
+  "lastRun": "2027-01-02T05:49:58.466Z",
   "lastVerdict": "FAILED",
-  "lastArticle": "spm-leak-resit-january-2027-420000-candidates",
-  "runs": 195,
+  "lastArticle": "desac-co-location-tax-incentive-closed-31-december-2026",
+  "runs": 196,
   "published": 0,
   "lastUsage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0108,
-    "promptTokens": 40533,
-    "completionTokens": 5057
+    "usd": 0.0157,
+    "promptTokens": 39922,
+    "completionTokens": 4493
   },
-  "lastFinalizedRunId": "53231617028",
+  "lastFinalizedRunId": "53256128567",
   "lastFinalizedRunAttempt": 1,
-  "lastFinalizedKey": "53231617028:1",
+  "lastFinalizedKey": "53256128567:1",
   "finalizedRuns": {
-    "53231617028": {
+    "53256128567": {
       "runAttempt": 1,
       "verdict": "FAILED",
-      "finalizationKey": "53231617028:1"
+      "finalizationKey": "53256128567:1"
     }
   },
   "publishedRunIds": [],
