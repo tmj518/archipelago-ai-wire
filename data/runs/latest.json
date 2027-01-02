@@ -1,10 +1,10 @@
 {
-  "at": "2027-01-01T23:07:18.251Z",
-  "runId": "53213673142",
+  "at": "2027-01-02T01:49:42.502Z",
+  "runId": "53231617028",
   "runAttempt": 1,
   "workflow": "Content day",
   "event": "schedule",
-  "executionSha": "e20176b4b457d55339bdc9f981b029e53c83bae9",
+  "executionSha": "1ae82f06a4f358af7a07c2fd0bc2d805263c54fa",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "193 previous run(s), last 2027-01-01T22:07:21.481Z (FAILED)"
+      "detail": "194 previous run(s), last 2027-01-01T23:08:17.839Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "desac-co-location-scheme-closure-data-centres-malaysia from /data/directive.json"
+      "detail": "spm-leak-resit-january-2027-420000-candidates from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "2 sourced figure(s)"
+      "detail": "8 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/desac-co-location-scheme-closure-data-centres-malaysia.md"
+      "detail": "draft at /data/drafts/spm-leak-resit-january-2027-420000-candidates.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/desac-co-location-scheme-closure-data-centres-malaysia.md"
+      "detail": "staged at src/content/blog/spm-leak-resit-january-2027-420000-candidates.md"
     },
     {
       "name": "registry",
@@ -77,7 +77,7 @@
     "the reviewer did not approve",
     "publication not verified live; verify step outcome=skipped"
   ],
-  "article": "desac-co-location-scheme-closure-data-centres-malaysia",
+  "article": "spm-leak-resit-january-2027-420000-candidates",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -90,9 +90,9 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0091,
-    "promptTokens": 39476,
-    "completionTokens": 3228
+    "usd": 0.0108,
+    "promptTokens": 40533,
+    "completionTokens": 5057
   },
   "route": "script",
   "categoryActivity": {
@@ -114,11 +114,11 @@
     }
   ],
   "qa": null,
-  "seconds": 18,
+  "seconds": 20,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "53213673142:1",
-  "finalizedAt": "2027-01-01T23:08:17.839Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/desac-co-location-scheme-closure-data-centres-malaysia/",
+  "finalizationKey": "53231617028:1",
+  "finalizedAt": "2027-01-02T01:50:34.555Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/spm-leak-resit-january-2027-420000-candidates/",
   "executionConclusion": "failure",
   "verifyOutcome": "skipped",
   "liveChecks": {
