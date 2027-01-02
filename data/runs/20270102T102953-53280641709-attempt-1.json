@@ -1,12 +1,12 @@
 {
-  "at": "2027-01-01T01:22:44Z",
-  "sha": "7ec372a6c52824c6d9c663f7a16c6c9867a78ff9",
-  "run": "53068288313",
+  "at": "2027-01-02T10:29:53Z",
+  "sha": "670d95c016be6c7a64479b95dec09dc52370d5fe",
+  "run": "53280641709",
   "run_attempt": "1",
-  "workflow_status": "failure",
+  "workflow_status": "cancelled",
   "verdict": "FAILED",
   "publication_status": "FAILED",
-  "article": "desac-colocation-scheme-closure-data-centres-malaysia",
+  "article": "mida-gita-gite-closure-31-december-2026-solar-leasing-reopens-2027",
   "commit": null,
   "reviewer": {
     "status": "UNAVAILABLE",

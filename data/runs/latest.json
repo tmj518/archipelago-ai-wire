@@ -1,10 +1,10 @@
 {
-  "at": "2027-01-02T05:49:08.922Z",
-  "runId": "53256128567",
+  "at": "2027-01-02T09:51:09.186Z",
+  "runId": "53280641709",
   "runAttempt": 1,
   "workflow": "Content day",
-  "event": "workflow_dispatch",
-  "executionSha": "70a84eb8ab866ad6beb41805d9696b997f17c9b3",
+  "event": "schedule",
+  "executionSha": "670d95c016be6c7a64479b95dec09dc52370d5fe",
   "providers": [
     "volces",
     "deepseek"
@@ -18,7 +18,7 @@
     {
       "name": "state",
       "ok": true,
-      "detail": "195 previous run(s), last 2027-01-02T01:50:34.555Z (FAILED)"
+      "detail": "196 previous run(s), last 2027-01-02T05:49:58.466Z (FAILED)"
     },
     {
       "name": "weekly ceiling",
@@ -33,17 +33,17 @@
     {
       "name": "directive",
       "ok": true,
-      "detail": "desac-co-location-tax-incentive-closed-31-december-2026 from /data/directive.json"
+      "detail": "mida-gita-gite-closure-31-december-2026-solar-leasing-reopens-2027 from /data/directive.json"
     },
     {
       "name": "directive figures",
       "ok": true,
-      "detail": "5 sourced figure(s)"
+      "detail": "6 sourced figure(s)"
     },
     {
       "name": "writer",
       "ok": true,
-      "detail": "draft at /data/drafts/desac-co-location-tax-incentive-closed-31-december-2026.md"
+      "detail": "draft at /data/drafts/mida-gita-gite-closure-31-december-2026-solar-leasing-reopens-2027.md"
     },
     {
       "name": "reviewer",
@@ -53,7 +53,7 @@
     {
       "name": "publish",
       "ok": true,
-      "detail": "staged at src/content/blog/desac-co-location-tax-incentive-closed-31-december-2026.md"
+      "detail": "staged at src/content/blog/mida-gita-gite-closure-31-december-2026-solar-leasing-reopens-2027.md"
     },
     {
       "name": "registry",
@@ -77,7 +77,7 @@
     "the reviewer did not approve",
     "publication not verified live; verify step outcome=skipped"
   ],
-  "article": "desac-co-location-tax-incentive-closed-31-december-2026",
+  "article": "mida-gita-gite-closure-31-december-2026-solar-leasing-reopens-2027",
   "commit": null,
   "publicationStatus": "FAILED",
   "reviewer": {
@@ -90,9 +90,9 @@
   "usage": {
     "calls": 2,
     "failed": 0,
-    "usd": 0.0157,
-    "promptTokens": 39922,
-    "completionTokens": 4493
+    "usd": 0.0168,
+    "promptTokens": 39889,
+    "completionTokens": 5509
   },
   "route": "script",
   "categoryActivity": {
@@ -114,12 +114,12 @@
     }
   ],
   "qa": null,
-  "seconds": 21,
+  "seconds": 22,
   "orchestratorVerdict": "READY_FOR_PUBLISH",
-  "finalizationKey": "53256128567:1",
-  "finalizedAt": "2027-01-02T05:49:58.466Z",
-  "productionUrl": "https://www.ghiblistyled.com/blog/desac-co-location-tax-incentive-closed-31-december-2026/",
-  "executionConclusion": "failure",
+  "finalizationKey": "53280641709:1",
+  "finalizedAt": "2027-01-02T10:29:53.672Z",
+  "productionUrl": "https://www.ghiblistyled.com/blog/mida-gita-gite-closure-31-december-2026-solar-leasing-reopens-2027/",
+  "executionConclusion": "cancelled",
   "verifyOutcome": "skipped",
   "liveChecks": {
     "status": "skipped"
